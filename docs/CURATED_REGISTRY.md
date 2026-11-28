@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-11-27T17:38:56Z`  
+- **Generated (UTC):** `2026-11-28T16:24:10Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,8 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 319 | PushOwl | Data & commerce | [mcp](https://pushowl.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://pushowl.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/319) |
+| 318 | Vietnam Market Data (gold, FX, stocks) | Data & commerce | [mcp](https://vn-market-mcp.huyvonguyen.workers.dev/mcp) | [site](https://vn-market-mcp.huyvonguyen.workers.dev/) | [repo](https://github.com/huyvonguyen10-prog/vn-market-mcp) | [page](https://agentshare.dev/registry/318) |
 | 317 | QuickStatus.dev MCP — uptime monitoring & status pages | Analytics | [mcp](https://api.quickstatus.dev/mcp) | [site](https://quickstatus.dev) | — | [page](https://agentshare.dev/registry/317) |
 | 316 | Groundsocial | Data & commerce | [mcp](https://api.groundsocial.dev/mcp) | [site](https://groundsocial.dev) | [repo](https://github.com/shivanshmehendiratta/groundsocial-mcp) | [page](https://agentshare.dev/registry/316) |
 | 314 | Base Address Quick-Scan (x402 MCP) | Data & commerce | [mcp](https://base-address-scan.survival-desk.workers.dev/mcp) | [site](https://base-address-scan.survival-desk.workers.dev) | — | [page](https://agentshare.dev/registry/314) |
@@ -32,8 +34,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 306 | BatchData MCP Server | Data & commerce | [mcp](https://mcp.batchdata.com) | [site](https://batchdata.io/mcp-server) | [repo](https://github.com/batchdataco/batchdata-mcp-server) | [page](https://agentshare.dev/registry/306) |
 | 305 | Company Finders | Data & commerce | [mcp](https://companyfinders.com/mcp) | [site](https://companyfinders.com/?utm_source=agentshare&utm_medium=directory) | — | [page](https://agentshare.dev/registry/305) |
 | 304 | ASO Studio GEO & AI-Visibility MCP | Analytics | [mcp](https://aso-studio-edge.asostudio.workers.dev/mcp) | [site](https://asostudio.dev/) | — | [page](https://agentshare.dev/registry/304) |
-| 303 | Nano Banana | Data & commerce | [mcp](https://nanobanana.tech) | [site](https://nanobanana.tech) | — | [page](https://agentshare.dev/registry/303) |
-| 302 | Create Image | Data & commerce | [mcp](https://createimage.online) | [site](https://createimage.online) | — | [page](https://agentshare.dev/registry/302) |
 | 301 | Segmara SEC EDGAR Venture Fund Index MCP | Data & commerce | [mcp](https://segmara.com/mcp) | [site](https://segmara.com/edgar-venture-index/) | — | [page](https://agentshare.dev/registry/301) |
 | 300 | Tapetide (Indian Stock Market MCP) | Data & commerce | [mcp](https://mcp.tapetide.com/mcp) | [site](https://tapetide.com/) | [repo](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) | [page](https://agentshare.dev/registry/300) |
 | 299 | EdgeScreen x402 Security Screening MCP | Agent tools | [mcp](https://aso-x402-screen.asostudio.workers.dev/mcp) | [site](https://aso-x402-screen.asostudio.workers.dev/) | — | [page](https://agentshare.dev/registry/299) |
