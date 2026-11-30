@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-11-29T16:30:09Z`  
+- **Generated (UTC):** `2026-11-30T20:30:01Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,8 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 327 | Makify AI MCP | Agent tools | [mcp](https://makifyai.com/api/mcp) | [site](https://makifyai.com/mcp) | — | [page](https://agentshare.dev/registry/327) |
+| 326 | Lissin | Agent tools | [mcp](https://api.lissin.com/api/v1/mcp) | [site](https://lissin.com) | — | [page](https://agentshare.dev/registry/326) |
 | 325 | Commentify | Agent tools | [mcp](https://www.commentify.co/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.commentify.co/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/325) |
 | 324 | zato — wallet reports & crypto security | Data & commerce | [mcp](https://api.zato.org/mcp) | [site](https://api.zato.org) | — | [page](https://agentshare.dev/registry/324) |
 | 323 | AgentMsgr | Agent tools | [mcp](https://app.agentmsgr.com/mcp/shared) | [site](https://agentmsgr.com) | [repo](https://github.com/agentmsgr/agentmsgr-mcp) | [page](https://agentshare.dev/registry/323) |
@@ -109,7 +111,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 233 | OpenAxia MCP — blind, shutter & awning motor specs | Data & commerce | [mcp](https://openaxia.com/api/mcp) | [site](https://openaxia.com) | — | [page](https://agentshare.dev/registry/233) |
 | 232 | Surface | Agent tools | [mcp](https://nova-otter-delta-cloud.grok.me/mcp) | [site](https://otter-sand-wolf-spring.grok.me) | — | [page](https://agentshare.dev/registry/232) |
 | 231 | Kling AI MCP (Global) | Agent tools | [mcp](https://kling.ai/mcp/plugin) | [site](https://kling.ai/) | [repo](https://github.com/klingai-tech/claude-plugin) | [page](https://agentshare.dev/registry/231) |
-| 227 | Swaplume | Agent tools | [mcp](https://api.swaplume.com/mcp) | [site](https://swaplume.com) | — | [page](https://agentshare.dev/registry/227) |
 | 225 | BlockVectra Docs MCP | Agent tools | [mcp](https://docs.blockvectra.com/mcp/docs) | [site](https://docs.blockvectra.com/en/guides/mcp-server/?ref=agentshare-docs) | [repo](https://github.com/blockvectra/mcp) | [page](https://agentshare.dev/registry/225) |
 | 216 | Loice | Data & commerce | [mcp](https://app.loice.ai/mcp) | [site](https://loice.ai/) | [repo](https://github.com/loice-ai/loice-mcp-server) | [page](https://agentshare.dev/registry/216) |
 | 215 | GoVisit Tools MCP | Data & commerce | [mcp](https://govisit.ai/mcp) | [site](https://govisit.ai/en/docs/developers/mcp/overview) | — | [page](https://agentshare.dev/registry/215) |
@@ -217,7 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 100 | Hugging Face MCP | Agent tools | [mcp](https://huggingface.co/mcp) | [site](https://huggingface.co) | [repo](https://github.com/huggingface/hf-mcp-server) | [page](https://agentshare.dev/registry/100) |
 | 99 | Neon MCP | Storage | [mcp](https://mcp.neon.tech/mcp) | [site](https://neon.tech/docs) | [repo](https://github.com/neondatabase/mcp-server-neon) | [page](https://agentshare.dev/registry/99) |
 | 98 | Supabase MCP | Storage | [mcp](https://mcp.supabase.com/mcp) | [site](https://supabase.com/docs) | [repo](https://github.com/supabase-community/supabase-mcp) | [page](https://agentshare.dev/registry/98) |
-| 96 | Atlassian MCP | Integrations | [mcp](https://mcp.atlassian.com/v1/mcp) | [site](https://www.atlassian.com) | — | [page](https://agentshare.dev/registry/96) |
 
 ## How this stays in sync
 
