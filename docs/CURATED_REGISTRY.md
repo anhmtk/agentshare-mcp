@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-11-30T20:30:01Z`  
+- **Generated (UTC):** `2026-12-02T04:58:45Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,15 +19,18 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 333 | Photon: iMessage and messaging for agents | Integrations | [mcp](https://mcp.photon.codes/mcp) | [site](https://photon.codes) | [repo](https://github.com/photon-hq/mcp-server) | [page](https://agentshare.dev/registry/333) |
+| 332 | x402-lint | Agent tools | [mcp](https://app-3836a34425fc172472f8.x402-hosting.com/mcp) | [site](https://app-3836a34425fc172472f8.x402-hosting.com) | — | [page](https://agentshare.dev/registry/332) |
+| 331 | Free AI Generator | Data & commerce | [mcp](https://freeaigenerator.ai/) | [site](https://freeaigenerator.ai/) | — | [page](https://agentshare.dev/registry/331) |
+| 330 | BrewPage MCP — publish HTML, Markdown and files to a link | Storage | [mcp](https://brewpage.app/mcp) | [site](https://brewpage.app) | [repo](https://github.com/kochetkov-ma/brewpage-openapi) | [page](https://agentshare.dev/registry/330) |
+| 329 | SignalSeek MCP - Reddit buyer-intent leads | Agent tools | [mcp](https://signalseek.cc/api/mcp) | [site](https://signalseek.cc/mcp) | [repo](https://github.com/jsifalda/signalseek-mcp) | [page](https://agentshare.dev/registry/329) |
+| 328 | EarnTao Agent Tools | Agent tools | [mcp](https://api.earntao.page/mcp) | [site](https://api.earntao.page) | — | [page](https://agentshare.dev/registry/328) |
 | 327 | Makify AI MCP | Agent tools | [mcp](https://makifyai.com/api/mcp) | [site](https://makifyai.com/mcp) | — | [page](https://agentshare.dev/registry/327) |
 | 326 | Lissin | Agent tools | [mcp](https://api.lissin.com/api/v1/mcp) | [site](https://lissin.com) | — | [page](https://agentshare.dev/registry/326) |
-| 325 | Commentify | Agent tools | [mcp](https://www.commentify.co/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.commentify.co/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/325) |
 | 324 | zato — wallet reports & crypto security | Data & commerce | [mcp](https://api.zato.org/mcp) | [site](https://api.zato.org) | — | [page](https://agentshare.dev/registry/324) |
 | 323 | AgentMsgr | Agent tools | [mcp](https://app.agentmsgr.com/mcp/shared) | [site](https://agentmsgr.com) | [repo](https://github.com/agentmsgr/agentmsgr-mcp) | [page](https://agentshare.dev/registry/323) |
-| 322 | Shopify MCP | Data & commerce | [mcp](https://mcp.shopify.com/mcp) | [site](https://shopify.dev) | — | [page](https://agentshare.dev/registry/322) |
 | 321 | ClickPop | Agent tools | [mcp](https://clickpop.ai/api/mcp) | [site](https://clickpop.ai) | — | [page](https://agentshare.dev/registry/321) |
 | 320 | IPGeolocation.io MCP Server | Data & commerce | [mcp](https://mcp.ipgeolocation.io/mcp) | [site](https://ipgeolocation.io/integrations/ipgeolocation-io-mcp) | [repo](https://github.com/IPGeolocation/ipgeolocation-io-mcp) | [page](https://agentshare.dev/registry/320) |
-| 319 | PushOwl | Data & commerce | [mcp](https://pushowl.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://pushowl.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/319) |
 | 318 | Vietnam Market Data (gold, FX, stocks) | Data & commerce | [mcp](https://vn-market-mcp.huyvonguyen.workers.dev/mcp) | [site](https://vn-market-mcp.huyvonguyen.workers.dev/) | [repo](https://github.com/huyvonguyen10-prog/vn-market-mcp) | [page](https://agentshare.dev/registry/318) |
 | 317 | QuickStatus.dev MCP — uptime monitoring & status pages | Analytics | [mcp](https://api.quickstatus.dev/mcp) | [site](https://quickstatus.dev) | — | [page](https://agentshare.dev/registry/317) |
 | 316 | Groundsocial | Data & commerce | [mcp](https://api.groundsocial.dev/mcp) | [site](https://groundsocial.dev) | [repo](https://github.com/shivanshmehendiratta/groundsocial-mcp) | [page](https://agentshare.dev/registry/316) |
@@ -35,7 +38,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 313 | Postqued | Integrations | [mcp](https://mcp.postqued.com/mcp) | [site](https://postqued.com/mcp) | [repo](https://github.com/postqued/postqued-agent) | [page](https://agentshare.dev/registry/313) |
 | 312 | Fork | Agent tools | [mcp](https://fork.zone/api/mcp/core) | [site](https://fork.zone/from/agentshare-registry) | [repo](https://github.com/moxclaw/fork-skill) | [page](https://agentshare.dev/registry/312) |
 | 311 | RungLab DevTools MCP | Agent tools | [mcp](https://mcp-server.runglab.dev/mcp) | [site](https://mcp-server.runglab.dev/) | — | [page](https://agentshare.dev/registry/311) |
-| 310 | OmniMedia Studio AI — MAGI-2 Cinema Video, Base Alpha & Security MCP | Agent tools | [mcp](https://149-28-69-249.sslip.io/mcp) | [site](https://149-28-69-249.sslip.io/card) | [repo](https://github.com/woodfuturebj-boop/omnimedia-acp-x402-mcp) | [page](https://agentshare.dev/registry/310) |
 | 309 | TESI Agent Computer — 1–8 vCPU Linux + Chrome MCP ($2.50 Free Trial) | Agent tools | [mcp](https://toolsenabled.ai/mcp) | [site](https://toolsenabled.ai/agents/) | — | [page](https://agentshare.dev/registry/309) |
 | 308 | KeepBal | Agent tools | [mcp](https://keepbal.com/mcp) | [site](https://keepbal.com) | [repo](https://github.com/Digidai/keepbal-mcp) | [page](https://agentshare.dev/registry/308) |
 | 307 | ModernCV | Agent tools | [mcp](https://genedai.cv/mcp) | [site](https://genedai.cv) | [repo](https://github.com/Digidai/modern-ai-resume-builder) | [page](https://agentshare.dev/registry/307) |
@@ -111,6 +113,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 233 | OpenAxia MCP — blind, shutter & awning motor specs | Data & commerce | [mcp](https://openaxia.com/api/mcp) | [site](https://openaxia.com) | — | [page](https://agentshare.dev/registry/233) |
 | 232 | Surface | Agent tools | [mcp](https://nova-otter-delta-cloud.grok.me/mcp) | [site](https://otter-sand-wolf-spring.grok.me) | — | [page](https://agentshare.dev/registry/232) |
 | 231 | Kling AI MCP (Global) | Agent tools | [mcp](https://kling.ai/mcp/plugin) | [site](https://kling.ai/) | [repo](https://github.com/klingai-tech/claude-plugin) | [page](https://agentshare.dev/registry/231) |
+| 227 | Swaplume | Agent tools | [mcp](https://api.swaplume.com/mcp) | [site](https://swaplume.com) | — | [page](https://agentshare.dev/registry/227) |
 | 225 | BlockVectra Docs MCP | Agent tools | [mcp](https://docs.blockvectra.com/mcp/docs) | [site](https://docs.blockvectra.com/en/guides/mcp-server/?ref=agentshare-docs) | [repo](https://github.com/blockvectra/mcp) | [page](https://agentshare.dev/registry/225) |
 | 216 | Loice | Data & commerce | [mcp](https://app.loice.ai/mcp) | [site](https://loice.ai/) | [repo](https://github.com/loice-ai/loice-mcp-server) | [page](https://agentshare.dev/registry/216) |
 | 215 | GoVisit Tools MCP | Data & commerce | [mcp](https://govisit.ai/mcp) | [site](https://govisit.ai/en/docs/developers/mcp/overview) | — | [page](https://agentshare.dev/registry/215) |
@@ -215,9 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 103 | Exa MCP | Agent tools | [mcp](https://mcp.exa.ai/mcp) | [site](https://exa.ai) | [repo](https://github.com/exa-labs/exa-mcp-server) | [page](https://agentshare.dev/registry/103) |
 | 102 | Context7 MCP | Agent tools | [mcp](https://mcp.context7.com/mcp) | [site](https://context7.com) | [repo](https://github.com/upstash/context7) | [page](https://agentshare.dev/registry/102) |
 | 101 | DeepWiki MCP | Agent tools | [mcp](https://mcp.deepwiki.com/mcp) | [site](https://deepwiki.com) | — | [page](https://agentshare.dev/registry/101) |
-| 100 | Hugging Face MCP | Agent tools | [mcp](https://huggingface.co/mcp) | [site](https://huggingface.co) | [repo](https://github.com/huggingface/hf-mcp-server) | [page](https://agentshare.dev/registry/100) |
-| 99 | Neon MCP | Storage | [mcp](https://mcp.neon.tech/mcp) | [site](https://neon.tech/docs) | [repo](https://github.com/neondatabase/mcp-server-neon) | [page](https://agentshare.dev/registry/99) |
-| 98 | Supabase MCP | Storage | [mcp](https://mcp.supabase.com/mcp) | [site](https://supabase.com/docs) | [repo](https://github.com/supabase-community/supabase-mcp) | [page](https://agentshare.dev/registry/98) |
 
 ## How this stays in sync
 
