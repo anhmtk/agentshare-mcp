@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-02T04:58:45Z`  
+- **Generated (UTC):** `2026-12-03T09:25:33Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,14 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 341 | Hexby | Agent tools | [mcp](https://hexby.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://hexby.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/341) |
+| 340 | Bal-Check: wallet balance MCP (Base + Polygon) | Data & commerce | [mcp](https://bal-check.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/340) |
+| 339 | ChessMoveCalc MCP | Agent tools | [mcp](https://chessmovecalc.com/api/mcp) | [site](https://chessmovecalc.com/mcp/) | [repo](https://github.com/chessmovecalc-spec/chessmovecalc-mcp) | [page](https://agentshare.dev/registry/339) |
+| 338 | Token Risk Score MCP (Base) | Data & commerce | [mcp](https://token-risk.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/338) |
+| 337 | x402 SEO API MCP (keyword ideas, SERP snippets) | Analytics | [mcp](https://x402-seo-api.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/337) |
+| 336 | Token Safety MCP (Base) - pay-per-call token risk & rug checks | Data & commerce | [mcp](https://token-safety-mcp.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/336) |
+| 335 | Arteon Tools | Agent tools | [mcp](https://arteontools.com/mcp) | [site](https://arteontools.com/ai-assistants) | [repo](https://github.com/OskarWiktor/arteontools) | [page](https://agentshare.dev/registry/335) |
+| 334 | EffectHub MCP — search and compare 3,393 AI tools | Data & commerce | [mcp](https://effecthub.net/api/mcp) | [site](https://effecthub.net) | — | [page](https://agentshare.dev/registry/334) |
 | 333 | Photon: iMessage and messaging for agents | Integrations | [mcp](https://mcp.photon.codes/mcp) | [site](https://photon.codes) | [repo](https://github.com/photon-hq/mcp-server) | [page](https://agentshare.dev/registry/333) |
 | 332 | x402-lint | Agent tools | [mcp](https://app-3836a34425fc172472f8.x402-hosting.com/mcp) | [site](https://app-3836a34425fc172472f8.x402-hosting.com) | — | [page](https://agentshare.dev/registry/332) |
 | 331 | Free AI Generator | Data & commerce | [mcp](https://freeaigenerator.ai/) | [site](https://freeaigenerator.ai/) | — | [page](https://agentshare.dev/registry/331) |
@@ -159,7 +167,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 167 | LinkedNav: LinkedIn outreach MCP server | Integrations | [mcp](https://mcp.linkednav.com/) | [site](https://www.linkednav.com/mcp?utm_source=agentshare&utm_medium=listing) | [repo](https://github.com/linglistack/linkednav-mcp) | [page](https://agentshare.dev/registry/167) |
 | 166 | LifeVerse Product Discovery MCP | Agent tools | [mcp](https://lifeverse.gufreelancer.com/api/mcp) | [site](https://lifeverse.gufreelancer.com/mcp) | [repo](https://github.com/lifeversegu/lifeverse-mcp) | [page](https://agentshare.dev/registry/166) |
 | 165 | Locus Pro | Data & commerce | [mcp](https://api.paywithlocus.com/api/credits/mcp) | [site](https://paywithlocus.com) | [repo](https://github.com/locus-technologies/locus-pro-plugin) | [page](https://agentshare.dev/registry/165) |
-| 164 | BRIJ | Data & commerce | [mcp](https://travel.brij.fi/mcp) | [site](https://brij.fi) | — | [page](https://agentshare.dev/registry/164) |
+| 164 | BRIJ | Data & commerce | [mcp](https://buy.espressocash.com/mcp) | [site](https://buy.espressocash.com) | — | [page](https://agentshare.dev/registry/164) |
 | 163 | OMOPHub | Data & commerce | [mcp](https://mcp.omophub.com) | [site](https://omophub.com) | [repo](https://github.com/OMOPHub/omophub-mcp) | [page](https://agentshare.dev/registry/163) |
 | 162 | Objective Trust | Agent tools | [mcp](https://agentshare.dev/mcp/objective-trust) | [site](https://agentshare.dev/docs#objective-trust) | [repo](https://github.com/anhmtk/agentshare-mcp) | [page](https://agentshare.dev/registry/162) |
 | 161 | Waveleta Market Data MCP | Data & commerce | [mcp](https://api.waveleta.com/mcp) | [site](https://waveleta.com) | — | [page](https://agentshare.dev/registry/161) |
@@ -210,14 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 111 | AIData.Broker | Data & commerce | [mcp](https://aidata.broker/mcp) | [site](https://aidata.broker/?utm_source=agentshare&utm_medium=listing&utm_campaign=directories-oct26) | — | [page](https://agentshare.dev/registry/111) |
 | 110 | 出口单 chukoudan | Data & commerce | [mcp](https://chukoudan.com/mcp) | [site](https://chukoudan.com) | — | [page](https://agentshare.dev/registry/110) |
 | 109 | Costory FinOps MCP | Agent tools | [mcp](https://app-api.costory.io/mcp) | [site](https://www.costory.io) | [repo](https://github.com/costory-io/costory-finops-mcp-skills) | [page](https://agentshare.dev/registry/109) |
-| 108 | Prisma MCP | Storage | [mcp](https://mcp.prisma.io/mcp) | [site](https://www.prisma.io) | [repo](https://github.com/prisma/mcp) | [page](https://agentshare.dev/registry/108) |
-| 107 | PostHog MCP | Analytics | [mcp](https://mcp.posthog.com/mcp) | [site](https://posthog.com) | [repo](https://github.com/PostHog/mcp) | [page](https://agentshare.dev/registry/107) |
-| 106 | Grafana MCP | Analytics | [mcp](https://mcp.grafana.com/mcp) | [site](https://grafana.com) | [repo](https://github.com/grafana/mcp-grafana) | [page](https://agentshare.dev/registry/106) |
-| 105 | PayPal MCP | Integrations | [mcp](https://mcp.paypal.com/mcp) | [site](https://developer.paypal.com) | — | [page](https://agentshare.dev/registry/105) |
-| 104 | Firecrawl MCP | Agent tools | [mcp](https://mcp.firecrawl.dev/mcp) | [site](https://www.firecrawl.dev) | [repo](https://github.com/mendableai/firecrawl-mcp-server) | [page](https://agentshare.dev/registry/104) |
-| 103 | Exa MCP | Agent tools | [mcp](https://mcp.exa.ai/mcp) | [site](https://exa.ai) | [repo](https://github.com/exa-labs/exa-mcp-server) | [page](https://agentshare.dev/registry/103) |
-| 102 | Context7 MCP | Agent tools | [mcp](https://mcp.context7.com/mcp) | [site](https://context7.com) | [repo](https://github.com/upstash/context7) | [page](https://agentshare.dev/registry/102) |
-| 101 | DeepWiki MCP | Agent tools | [mcp](https://mcp.deepwiki.com/mcp) | [site](https://deepwiki.com) | — | [page](https://agentshare.dev/registry/101) |
 
 ## How this stays in sync
 
