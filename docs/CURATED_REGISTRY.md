@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-04T16:24:07Z`  
+- **Generated (UTC):** `2026-12-05T16:34:48Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,13 +19,15 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 351 | MSP Software | Data & commerce | [mcp](https://mspsoftware.net/mcp) | [site](https://mspsoftware.net) | — | [page](https://agentshare.dev/registry/351) |
+| 350 | Obsidian Matrix Website Check | Agent tools | [mcp](https://audit.obsidianmatrixllc.com/mcp) | [site](https://obsidianmatrixllc.com) | — | [page](https://agentshare.dev/registry/350) |
+| 349 | Improvado MCP | Analytics | [mcp](https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/) | [site](https://improvado.io/docs-section-topic/improvado-mcp) | [repo](https://github.com/tekliner/improvado-mcp) | [page](https://agentshare.dev/registry/349) |
 | 347 | Recordful | Agent tools | [mcp](https://recordful.app/mcp) | [site](https://recordful.app) | — | [page](https://agentshare.dev/registry/347) |
 | 346 | Agent Risk token safety tools MCP | Agent tools | [mcp](https://agent-risk-x402.linholiday.workers.dev/mcp) | [site](https://agent-risk-x402.linholiday.workers.dev) | — | [page](https://agentshare.dev/registry/346) |
 | 345 | Weather for prediction-market agents MCP | Analytics | [mcp](https://weather-x402.linholiday.workers.dev/mcp) | [site](https://weather-x402.linholiday.workers.dev) | — | [page](https://agentshare.dev/registry/345) |
 | 344 | China Calendar workday and holiday lookup MCP | Analytics | [mcp](https://cn-holiday-x402.linholiday.workers.dev/mcp) | [site](https://cn-holiday-x402.linholiday.workers.dev) | — | [page](https://agentshare.dev/registry/344) |
 | 343 | BadgeBeacon | Agent tools | [mcp](https://api.badgebeacon.com/api/mcp) | [site](https://badgebeacon.com) | [repo](https://github.com/Nineeee1223rr/badgebeacon-agent-kit) | [page](https://agentshare.dev/registry/343) |
 | 342 | TestedMCP | Agent tools | [mcp](https://testedmcp.com/mcp) | [site](https://testedmcp.com) | — | [page](https://agentshare.dev/registry/342) |
-| 341 | Hexby | Agent tools | [mcp](https://hexby.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://hexby.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/341) |
 | 340 | Bal-Check: wallet balance MCP (Base + Polygon) | Data & commerce | [mcp](https://bal-check.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/340) |
 | 339 | ChessMoveCalc MCP | Agent tools | [mcp](https://chessmovecalc.com/api/mcp) | [site](https://chessmovecalc.com/mcp/) | [repo](https://github.com/chessmovecalc-spec/chessmovecalc-mcp) | [page](https://agentshare.dev/registry/339) |
 | 338 | Token Risk Score MCP (Base) | Data & commerce | [mcp](https://token-risk.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/338) |
@@ -165,7 +167,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 174 | Ecommerce Data API MCP — Amazon research data | Data & commerce | [mcp](https://ecommercedataapi.com/mcp) | [site](https://ecommercedataapi.com) | — | [page](https://agentshare.dev/registry/174) |
 | 173 | Workmode MCP | Data & commerce | [mcp](https://api.workmode.co/mcp) | [site](https://workmode.co/mcp) | — | [page](https://agentshare.dev/registry/173) |
 | 172 | Jev Agent MCP - typed judgment tools | Agent tools | [mcp](https://jev-agent.com/api/mcp) | [site](https://jev-agent.com/jev-mcp) | — | [page](https://agentshare.dev/registry/172) |
-| 171 | GatePay — ScriptMasterLabs | Data & commerce | [mcp](https://gatepay.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/171) |
 | 169 | FlashCrafter Growth Briefs | Analytics | [mcp](https://briefs.flashcrafter.ai/mcp) | [site](https://www.flashcrafter.ai/growth-brief) | — | [page](https://agentshare.dev/registry/169) |
 | 167 | LinkedNav: LinkedIn outreach MCP server | Integrations | [mcp](https://mcp.linkednav.com/) | [site](https://www.linkednav.com/mcp?utm_source=agentshare&utm_medium=listing) | [repo](https://github.com/linglistack/linkednav-mcp) | [page](https://agentshare.dev/registry/167) |
 | 166 | LifeVerse Product Discovery MCP | Agent tools | [mcp](https://lifeverse.gufreelancer.com/api/mcp) | [site](https://lifeverse.gufreelancer.com/mcp) | [repo](https://github.com/lifeversegu/lifeverse-mcp) | [page](https://agentshare.dev/registry/166) |
@@ -177,7 +178,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 160 | Provider Trust — ScriptMasterLabs | Agent tools | [mcp](https://provider-trust-mcp.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/160) |
 | 159 | Triple-Trigger — ScriptMasterLabs | Analytics | [mcp](https://squeezeos-api.onrender.com/triple-trigger/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/159) |
 | 157 | x402 Gateway (OMNIGATE) — ScriptMasterLabs | Agent tools | [mcp](https://mcp-x402.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/157) |
-| 156 | B20 Truth — ScriptMasterLabs | Agent tools | [mcp](https://b20.scriptmasterlabs.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/156) |
 | 153 | MNEMOS — ScriptMasterLabs | Storage | [mcp](https://mnemos-agent.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/153) |
 | 152 | SqueezeOS — ScriptMasterLabs | Data & commerce | [mcp](https://squeezeos-api.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/152) |
 | 151 | Verdict Protocol — ScriptMasterLabs | Agent tools | [mcp](https://verdict.scriptmasterlabs.com/mcp) | [site](https://scriptmasterlabs.com/verdict-protocol) | — | [page](https://agentshare.dev/registry/151) |
