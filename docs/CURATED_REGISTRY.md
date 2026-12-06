@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-05T16:34:48Z`  
+- **Generated (UTC):** `2026-12-06T16:35:27Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,9 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 354 | AppScreenshots MCP | Agent tools | [mcp](https://appscreenshots.net/api/mcp) | [site](https://appscreenshots.net) | [repo](https://github.com/horace68/appscreenshots-mcp) | [page](https://agentshare.dev/registry/354) |
+| 353 | Poptin - Email Marketing & Pop Ups | Integrations | [mcp](https://mcp.popt.in/mcp) | [site](https://developers.poptin.com/docs/mcp) | [repo](https://github.com/Poptin-LTD/Poptin-MCP) | [page](https://agentshare.dev/registry/353) |
+| 352 | Telo Health by BlynkAI | Integrations | [mcp](https://api.incubator.blynkai.app/v1/health/mcp) | [site](https://telo.blynkai.app/apple-health-mcp/) | [repo](https://github.com/weiweiwang/telo-claude-plugin) | [page](https://agentshare.dev/registry/352) |
 | 351 | MSP Software | Data & commerce | [mcp](https://mspsoftware.net/mcp) | [site](https://mspsoftware.net) | — | [page](https://agentshare.dev/registry/351) |
 | 350 | Obsidian Matrix Website Check | Agent tools | [mcp](https://audit.obsidianmatrixllc.com/mcp) | [site](https://obsidianmatrixllc.com) | — | [page](https://agentshare.dev/registry/350) |
 | 349 | Improvado MCP | Analytics | [mcp](https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/) | [site](https://improvado.io/docs-section-topic/improvado-mcp) | [repo](https://github.com/tekliner/improvado-mcp) | [page](https://agentshare.dev/registry/349) |
@@ -215,9 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 118 | Celestio | Agent tools | [mcp](https://celestio.ai/mcp) | [site](https://celestio.ai/?utm_source=agentshare&utm_medium=referral&utm_campaign=directory_listings) | — | [page](https://agentshare.dev/registry/118) |
 | 116 | Grey Ridge Signals (x402 DeFi/market data) | Integrations | [mcp](https://api.greyridgesignals.ai/mcp) | [site](https://api.greyridgesignals.ai) | [repo](https://github.com/rezearcher/x402-data-api) | [page](https://agentshare.dev/registry/116) |
 | 114 | Trades With AI + SaaS Price Watch | Data & commerce | [mcp](https://tradeswithai.com/mcp) | [site](https://tradeswithai.com/agents/?utm_source=agentshare&utm_medium=directory&utm_campaign=twa_mcp) | [repo](https://github.com/jeremyanichols/tradeswithai-mcp) | [page](https://agentshare.dev/registry/114) |
-| 113 | SkillsPicker | Agent tools | [mcp](https://skillspicker.com/mcp) | [site](https://skillspicker.com/?utm_source=agentshare&utm_medium=directory&utm_campaign=skp) | — | [page](https://agentshare.dev/registry/113) |
-| 112 | Bottally | Analytics | [mcp](https://www.bottally.com/api/mcp) | [site](https://www.bottally.com) | — | [page](https://agentshare.dev/registry/112) |
-| 111 | AIData.Broker | Data & commerce | [mcp](https://aidata.broker/mcp) | [site](https://aidata.broker/?utm_source=agentshare&utm_medium=listing&utm_campaign=directories-oct26) | — | [page](https://agentshare.dev/registry/111) |
 
 ## How this stays in sync
 
