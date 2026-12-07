@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-06T16:35:27Z`  
+- **Generated (UTC):** `2026-12-07T20:59:49Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,13 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 361 | Joblumi MCP | Agent tools | [mcp](https://joblumi.com/api/mcp) | [site](https://joblumi.com/mcp/?utm_source=agentshare&utm_medium=directory) | [repo](https://github.com/Joblumi/career-mcp) | [page](https://agentshare.dev/registry/361) |
+| 360 | ABC Remonty Oleba MCP | Data & commerce | [mcp](https://oleba.pl/mcp) | [site](https://oleba.pl/) | — | [page](https://agentshare.dev/registry/360) |
+| 359 | iGaming Operators | Analytics | [mcp](https://app.igamingoperators.com/api/mcp) | [site](https://igamingoperators.com) | — | [page](https://agentshare.dev/registry/359) |
+| 358 | IOConnex Price Tracker | Data & commerce | [mcp](https://prices.ioconnex.dev/mcp) | [site](https://ioconnex.dev) | [repo](https://github.com/Anon2052/price-tracker-mcp) | [page](https://agentshare.dev/registry/358) |
+| 357 | IOConnex Document Converter | Agent tools | [mcp](https://convert.ioconnex.dev/mcp) | [site](https://ioconnex.dev) | [repo](https://github.com/Anon2052/doc-convert-mcp) | [page](https://agentshare.dev/registry/357) |
+| 356 | IOConnex Web Search | Agent tools | [mcp](https://search.ioconnex.dev/mcp) | [site](https://ioconnex.dev) | [repo](https://github.com/Anon2052/search-mcp) | [page](https://agentshare.dev/registry/356) |
+| 355 | BluePostr MCP | Integrations | [mcp](https://bluepostr.com/mcp) | [site](https://bluepostr.com) | — | [page](https://agentshare.dev/registry/355) |
 | 354 | AppScreenshots MCP | Agent tools | [mcp](https://appscreenshots.net/api/mcp) | [site](https://appscreenshots.net) | [repo](https://github.com/horace68/appscreenshots-mcp) | [page](https://agentshare.dev/registry/354) |
 | 353 | Poptin - Email Marketing & Pop Ups | Integrations | [mcp](https://mcp.popt.in/mcp) | [site](https://developers.poptin.com/docs/mcp) | [repo](https://github.com/Poptin-LTD/Poptin-MCP) | [page](https://agentshare.dev/registry/353) |
 | 352 | Telo Health by BlynkAI | Integrations | [mcp](https://api.incubator.blynkai.app/v1/health/mcp) | [site](https://telo.blynkai.app/apple-health-mcp/) | [repo](https://github.com/weiweiwang/telo-claude-plugin) | [page](https://agentshare.dev/registry/352) |
@@ -211,13 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 126 | MEDIAPRONET Directory | Data & commerce | [mcp](https://mediapronet.com/api/mcp) | [site](https://mediapronet.com/) | — | [page](https://agentshare.dev/registry/126) |
 | 125 | CodeTrendy Directory | Data & commerce | [mcp](https://codetrendy.com/api/mcp) | [site](https://codetrendy.com/) | — | [page](https://agentshare.dev/registry/125) |
 | 124 | ClipTalk | Agent tools | [mcp](https://www.cliptalk.pro/mcp) | [site](https://www.cliptalk.pro) | — | [page](https://agentshare.dev/registry/124) |
-| 123 | Stivio | Agent tools | [mcp](https://stivio.ai/api/mcp) | [site](https://stivio.ai) | — | [page](https://agentshare.dev/registry/123) |
-| 122 | Vellm | Integrations | [mcp](https://api.vellm.app/mcp) | [site](https://vellm.app/mcp) | — | [page](https://agentshare.dev/registry/122) |
-| 121 | Seonix | Analytics | [mcp](https://api.seonix.ai/mcp) | [site](https://seonix.ai/mcp) | — | [page](https://agentshare.dev/registry/121) |
-| 120 | NeverApply | Agent tools | [mcp](https://neverapply.co/mcp) | [site](https://neverapply.co) | [repo](https://github.com/kasovy/neverapply-mcp) | [page](https://agentshare.dev/registry/120) |
-| 118 | Celestio | Agent tools | [mcp](https://celestio.ai/mcp) | [site](https://celestio.ai/?utm_source=agentshare&utm_medium=referral&utm_campaign=directory_listings) | — | [page](https://agentshare.dev/registry/118) |
-| 116 | Grey Ridge Signals (x402 DeFi/market data) | Integrations | [mcp](https://api.greyridgesignals.ai/mcp) | [site](https://api.greyridgesignals.ai) | [repo](https://github.com/rezearcher/x402-data-api) | [page](https://agentshare.dev/registry/116) |
-| 114 | Trades With AI + SaaS Price Watch | Data & commerce | [mcp](https://tradeswithai.com/mcp) | [site](https://tradeswithai.com/agents/?utm_source=agentshare&utm_medium=directory&utm_campaign=twa_mcp) | [repo](https://github.com/jeremyanichols/tradeswithai-mcp) | [page](https://agentshare.dev/registry/114) |
 
 ## How this stays in sync
 
