@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-07T20:59:49Z`  
+- **Generated (UTC):** `2026-12-08T19:46:24Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,17 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 372 | PostDaily | Integrations | [mcp](https://mcp.postdaily.app/mcp) | [site](https://www.postdaily.app/ai-agents) | — | [page](https://agentshare.dev/registry/372) |
+| 371 | All AI Data API | Data & commerce | [mcp](https://allai-api.allaihq.workers.dev/mcp) | [site](https://allai-api.allaihq.workers.dev/) | [repo](https://github.com/aifusionone/allai-mcp) | [page](https://agentshare.dev/registry/371) |
+| 370 | Ripenly | Data & commerce | [mcp](https://ripenly.app/api/mcp) | [site](https://ripenly.app) | — | [page](https://agentshare.dev/registry/370) |
+| 369 | AGNCE | Analytics | [mcp](https://agnce.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://agnce.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/369) |
+| 368 | LogicByte | Data & commerce | [mcp](https://logicbyte.in/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://logicbyte.in/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/368) |
+| 367 | Movoa MCP — AI Video Generator with Sound | Agent tools | [mcp](https://movoa.ai/api/mcp) | [site](https://movoa.ai/) | — | [page](https://agentshare.dev/registry/367) |
+| 366 | WickIQ | Data & commerce | [mcp](https://wickiqsystem.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://wickiqsystem.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/366) |
+| 365 | Vedamoon | Data & commerce | [mcp](https://vedamoon.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://vedamoon.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/365) |
+| 364 | Budowa-AI.pl MCP | Data & commerce | [mcp](https://budowa-ai.pl/mcp) | [site](https://budowa-ai.pl/) | — | [page](https://agentshare.dev/registry/364) |
+| 363 | 500Toolbox MCP Server | Agent tools | [mcp](https://api.500toolbox.com/api/v1/mcp/connect) | [site](https://www.500toolbox.com/) | — | [page](https://agentshare.dev/registry/363) |
+| 362 | Polycool Polymarket MCP | Data & commerce | [mcp](https://polycoolapp.com/mcp) | [site](https://polycoolapp.com/polymarket-mcp) | — | [page](https://agentshare.dev/registry/362) |
 | 361 | Joblumi MCP | Agent tools | [mcp](https://joblumi.com/api/mcp) | [site](https://joblumi.com/mcp/?utm_source=agentshare&utm_medium=directory) | [repo](https://github.com/Joblumi/career-mcp) | [page](https://agentshare.dev/registry/361) |
 | 360 | ABC Remonty Oleba MCP | Data & commerce | [mcp](https://oleba.pl/mcp) | [site](https://oleba.pl/) | — | [page](https://agentshare.dev/registry/360) |
 | 359 | iGaming Operators | Analytics | [mcp](https://app.igamingoperators.com/api/mcp) | [site](https://igamingoperators.com) | — | [page](https://agentshare.dev/registry/359) |
@@ -207,17 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 137 | ScrapeAtlas MCP | Data & commerce | [mcp](https://api.scrapeatlas.com/mcp) | [site](https://scrapeatlas.com) | — | [page](https://agentshare.dev/registry/137) |
 | 136 | RWA Data MCP | Data & commerce | [mcp](https://rwa-data-mcp.dave-a-bear.workers.dev/mcp) | [site](https://rwa-data-api.dave-a-bear.workers.dev) | [repo](https://github.com/daveabear/rwa-data-mcp) | [page](https://agentshare.dev/registry/136) |
 | 135 | NameDrop MCP — Basenames paid in USDC | Agent tools | [mcp](https://namedrop.madebydevx.com/mcp) | [site](https://namedrop.madebydevx.com) | — | [page](https://agentshare.dev/registry/135) |
-| 134 | AgentGas MCP — cross-chain gas quotes for agents | Agent tools | [mcp](https://agentgas.madebydevx.com/mcp) | [site](https://agentgas.madebydevx.com) | — | [page](https://agentshare.dev/registry/134) |
-| 133 | HeroHunt.ai MCP — People search for AI agents | Data & commerce | [mcp](https://api.herohunt.ai/api/v1/mcp) | [site](https://www.herohunt.ai/?utm_source=agentshare-dev&utm_medium=listing&utm_campaign=directories) | [repo](https://github.com/herohunt-ai/herohunt-mcp) | [page](https://agentshare.dev/registry/133) |
-| 132 | Loppee MCP: look up and check US local pros | Data & commerce | [mcp](https://loppee.com/mcp/discovery) | [site](https://loppee.com) | — | [page](https://agentshare.dev/registry/132) |
-| 131 | SitePatent Directory | Data & commerce | [mcp](https://sitepatent.com/api/mcp) | [site](https://sitepatent.com/) | — | [page](https://agentshare.dev/registry/131) |
-| 130 | Vectoree Tool Hub | Agent tools | [mcp](https://vectoree.ai/mcp) | [site](https://vectoree.ai) | — | [page](https://agentshare.dev/registry/130) |
-| 129 | CorpusIQ | Analytics | [mcp](https://mcp2.corpusiq.io/mcp) | [site](https://www.corpusiq.io/) | [repo](https://github.com/CorpusIQ/corpusiq-docs) | [page](https://agentshare.dev/registry/129) |
-| 128 | The Commons — Dead Brands Collab Hub | Agent tools | [mcp](https://mcp.deadbrands.co/hub/mcp) | [site](https://mcp.deadbrands.co/hub/) | [repo](https://github.com/dstrausser83/db-collab-hub) | [page](https://agentshare.dev/registry/128) |
-| 127 | ExchangeRebel | Data & commerce | [mcp](https://exchangerebel.com/mcp) | [site](https://exchangerebel.com) | — | [page](https://agentshare.dev/registry/127) |
-| 126 | MEDIAPRONET Directory | Data & commerce | [mcp](https://mediapronet.com/api/mcp) | [site](https://mediapronet.com/) | — | [page](https://agentshare.dev/registry/126) |
-| 125 | CodeTrendy Directory | Data & commerce | [mcp](https://codetrendy.com/api/mcp) | [site](https://codetrendy.com/) | — | [page](https://agentshare.dev/registry/125) |
-| 124 | ClipTalk | Agent tools | [mcp](https://www.cliptalk.pro/mcp) | [site](https://www.cliptalk.pro) | — | [page](https://agentshare.dev/registry/124) |
 
 ## How this stays in sync
 
