@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-09T22:44:34Z`  
+- **Generated (UTC):** `2026-12-11T00:39:58Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,24 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 399 | ChronoMetricLock Vortex Tri-Rail Core (QDS Notary) | Agent tools | [mcp](https://api.thequantumdoughnutshop.org/mcp) | [site](https://thequantumdoughnutshop.org) | — | [page](https://agentshare.dev/registry/399) |
+| 398 | Social Data API | Data & commerce | [mcp](https://social-data-api-mcp.chideraezeudu2.workers.dev/mcp) | [site](https://socialdataapi.site) | — | [page](https://agentshare.dev/registry/398) |
+| 397 | LazyBooks MCP | Data & commerce | [mcp](https://lazybooks.com/mcp) | [site](https://lazybooks.com) | — | [page](https://agentshare.dev/registry/397) |
+| 396 | LoopCV MCP — AI job search & auto-apply | Agent tools | [mcp](https://api.loopcv.com/mcp) | [site](https://www.loopcv.pro/apply-with-claude/) | — | [page](https://agentshare.dev/registry/396) |
+| 395 | Leadsets | Data & commerce | [mcp](https://mcp.leadsets.ai) | [site](https://www.leadsets.ai) | [repo](https://github.com/leadsets/leadsets-mcp) | [page](https://agentshare.dev/registry/395) |
+| 394 | HIVE402 Futures | Data & commerce | [mcp](https://futures.hive402.scriptmasterlabs.com/mcp) | [site](https://futures.hive402.scriptmasterlabs.com/) | — | [page](https://agentshare.dev/registry/394) |
+| 393 | Core5 Systems & Services | Data & commerce | [mcp](https://www.core5.co.in/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.core5.co.in/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/393) |
+| 392 | Crestform | Data & commerce | [mcp](https://crestform.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://crestform.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/392) |
+| 391 | StaticBox MCP | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
+| 390 | OursMeme Perpetual DEX MCP | Data & commerce | [mcp](https://devapi.ours.meme/api/mcp) | [site](https://ours.meme) | [repo](https://github.com/muranwirebaugh-cmyk/ours-mcp) | [page](https://agentshare.dev/registry/390) |
+| 389 | ExpressNumber | Integrations | [mcp](https://www.expressnumber.com/api/mcp) | [site](https://www.expressnumber.com/mcp) | — | [page](https://agentshare.dev/registry/389) |
+| 388 | I ❤️ PETs | Data & commerce | [mcp](https://i-love-pets.github.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://i-love-pets.github.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/388) |
+| 387 | Bril | Data & commerce | [mcp](https://blog.brilindia.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://blog.brilindia.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/387) |
+| 386 | Finecure Pharmaceuticals | Data & commerce | [mcp](https://finecurepharma.com) | [site](https://finecurepharma.com) | — | [page](https://agentshare.dev/registry/386) |
+| 385 | Field Notes Workshop MCP | Agent tools | [mcp](https://fieldnotes.tyverse.dev/mcp/v2) | [site](https://fieldnotes.tyverse.dev/v2/tools) | — | [page](https://agentshare.dev/registry/385) |
+| 384 | Travel Vaidya | Data & commerce | [mcp](https://travelvaidya.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://travelvaidya.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/384) |
+| 383 | Gold Standard Analytics | Analytics | [mcp](https://www.goldstandardanalytics.com/api/mcp) | [site](https://www.goldstandardanalytics.com) | [repo](https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents) | [page](https://agentshare.dev/registry/383) |
+| 382 | Dr. Pritam Sahoo | Data & commerce | [mcp](https://pritamsahoo2027.netlify.app/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://pritamsahoo2027.netlify.app/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/382) |
 | 381 | Ek भारत.AI | Storage | [mcp](https://ekbharat.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://ekbharat.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/381) |
 | 380 | ToHuman — AI humanizer MCP | Agent tools | [mcp](https://tohuman.io/mcp) | [site](https://tohuman.io/ai-humanizer-api?ref=agentshare) | — | [page](https://agentshare.dev/registry/380) |
 | 379 | dLife HealthCare Pvt Ltd | Data & commerce | [mcp](https://dlifehealthcare.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://dlifehealthcare.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/379) |
@@ -31,11 +49,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 372 | PostDaily | Integrations | [mcp](https://mcp.postdaily.app/mcp) | [site](https://www.postdaily.app/ai-agents) | — | [page](https://agentshare.dev/registry/372) |
 | 371 | All AI Data API | Data & commerce | [mcp](https://allai-api.allaihq.workers.dev/mcp) | [site](https://allai-api.allaihq.workers.dev/) | [repo](https://github.com/aifusionone/allai-mcp) | [page](https://agentshare.dev/registry/371) |
 | 370 | Ripenly | Data & commerce | [mcp](https://ripenly.app/api/mcp) | [site](https://ripenly.app) | — | [page](https://agentshare.dev/registry/370) |
-| 369 | AGNCE | Analytics | [mcp](https://agnce.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://agnce.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/369) |
-| 368 | LogicByte | Data & commerce | [mcp](https://logicbyte.in/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://logicbyte.in/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/368) |
 | 367 | Movoa MCP — AI Video Generator with Sound | Agent tools | [mcp](https://movoa.ai/api/mcp) | [site](https://movoa.ai/) | — | [page](https://agentshare.dev/registry/367) |
-| 366 | WickIQ | Data & commerce | [mcp](https://wickiqsystem.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://wickiqsystem.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/366) |
-| 365 | Vedamoon | Data & commerce | [mcp](https://vedamoon.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://vedamoon.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/365) |
 | 364 | Budowa-AI.pl MCP | Data & commerce | [mcp](https://budowa-ai.pl/mcp) | [site](https://budowa-ai.pl/) | — | [page](https://agentshare.dev/registry/364) |
 | 363 | 500Toolbox MCP Server | Agent tools | [mcp](https://api.500toolbox.com/api/v1/mcp/connect) | [site](https://www.500toolbox.com/) | — | [page](https://agentshare.dev/registry/363) |
 | 362 | Polycool Polymarket MCP | Data & commerce | [mcp](https://polycoolapp.com/mcp) | [site](https://polycoolapp.com/polymarket-mcp) | — | [page](https://agentshare.dev/registry/362) |
@@ -204,20 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 164 | BRIJ | Data & commerce | [mcp](https://buy.espressocash.com/mcp) | [site](https://buy.espressocash.com) | — | [page](https://agentshare.dev/registry/164) |
 | 163 | OMOPHub | Data & commerce | [mcp](https://mcp.omophub.com) | [site](https://omophub.com) | [repo](https://github.com/OMOPHub/omophub-mcp) | [page](https://agentshare.dev/registry/163) |
 | 162 | Objective Trust | Agent tools | [mcp](https://agentshare.dev/mcp/objective-trust) | [site](https://agentshare.dev/docs#objective-trust) | [repo](https://github.com/anhmtk/agentshare-mcp) | [page](https://agentshare.dev/registry/162) |
-| 161 | Waveleta Market Data MCP | Data & commerce | [mcp](https://api.waveleta.com/mcp) | [site](https://waveleta.com) | — | [page](https://agentshare.dev/registry/161) |
-| 160 | Provider Trust — ScriptMasterLabs | Agent tools | [mcp](https://provider-trust-mcp.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/160) |
-| 159 | Triple-Trigger — ScriptMasterLabs | Analytics | [mcp](https://squeezeos-api.onrender.com/triple-trigger/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/159) |
-| 157 | x402 Gateway (OMNIGATE) — ScriptMasterLabs | Agent tools | [mcp](https://mcp-x402.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/157) |
-| 153 | MNEMOS — ScriptMasterLabs | Storage | [mcp](https://mnemos-agent.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/153) |
-| 152 | SqueezeOS — ScriptMasterLabs | Data & commerce | [mcp](https://squeezeos-api.onrender.com/mcp) | [site](https://scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/152) |
-| 151 | Verdict Protocol — ScriptMasterLabs | Agent tools | [mcp](https://verdict.scriptmasterlabs.com/mcp) | [site](https://scriptmasterlabs.com/verdict-protocol) | — | [page](https://agentshare.dev/registry/151) |
-| 150 | 402post MCP — classified listings for AI agents | Data & commerce | [mcp](https://402post.com/mcp) | [site](https://402post.com) | [repo](https://github.com/paranormalen2/402post-mcp) | [page](https://agentshare.dev/registry/150) |
-| 149 | 402registry MCP — check whether AI crawlers can see a website | Analytics | [mcp](https://402registry.com/mcp) | [site](https://402registry.com) | [repo](https://github.com/paranormalen2/402registry-mcp) | [page](https://agentshare.dev/registry/149) |
-| 148 | Tanatasa Beauty Shopping MCP | Data & commerce | [mcp](https://tanatasa.sg/mcp) | [site](https://tanatasa.sg/ai-agent-docs) | — | [page](https://agentshare.dev/registry/148) |
-| 147 | 402cron MCP — paid cron with signed webhooks for AI agents | Integrations | [mcp](https://402cron.com/mcp) | [site](https://402cron.com) | [repo](https://github.com/paranormalen2/402cron-mcp) | [page](https://agentshare.dev/registry/147) |
-| 146 | AISkills402 MCP — search and buy tested AI agent skill files | Agent tools | [mcp](https://mcp.aiskills402.com/mcp) | [site](https://aiskills402.com) | [repo](https://github.com/paranormalen2/aiskills402-mcp) | [page](https://agentshare.dev/registry/146) |
-| 145 | HeyReagent: LinkedIn MCP server | Integrations | [mcp](https://api.heyreagent.com/mcp) | [site](https://heyreagent.com/linkedin-mcp?utm_source=agentshare&utm_medium=listing) | [repo](https://github.com/linglistack/heyreagent-linkedin-mcp) | [page](https://agentshare.dev/registry/145) |
-| 144 | datawebot | Data & commerce | [mcp](https://mcp.datawebot.com/mcp) | [site](https://www.datawebot.com) | [repo](https://github.com/datawebot/datawebot-mcp) | [page](https://agentshare.dev/registry/144) |
 
 ## How this stays in sync
 
