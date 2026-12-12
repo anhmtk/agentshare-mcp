@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-11T00:39:58Z`  
+- **Generated (UTC):** `2026-12-12T00:48:17Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,20 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 391 | StaticBox MCP [Featured] | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
+| 413 | Skein | Agent tools | [mcp](https://app.skein.net/mcp) | [site](https://skein.net/) | — | [page](https://agentshare.dev/registry/413) |
+| 412 | Lead Scorer MCP | Integrations | [mcp](https://mcp.lead-scorer.com/mcp) | [site](https://lead-scorer.com/docs/mcp) | [repo](https://github.com/nymphar-ai/lead-scorer-plugin) | [page](https://agentshare.dev/registry/412) |
+| 411 | AppTierList | Data & commerce | [mcp](https://apptierlist.com/mcp) | [site](https://apptierlist.com/agents/) | [repo](https://github.com/apptierlist/mcp) | [page](https://agentshare.dev/registry/411) |
+| 410 | Enigma Vault | Agent tools | [mcp](https://www.enigmavault.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.enigmavault.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [repo](https://github.com/Enigma-Vault/NoPII) | [page](https://agentshare.dev/registry/410) |
+| 409 | Momento Camera | Agent tools | [mcp](https://www.momento.camera/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.momento.camera/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/409) |
+| 408 | Eventtia MCP | Integrations | [mcp](https://connect-mcp.eventtia.com/mcp) | [site](https://www.eventtia.com/mcp-server/) | [repo](https://github.com/Eventtia/connect-mcp-server) | [page](https://agentshare.dev/registry/408) |
+| 407 | Customable.ai | Agent tools | [mcp](https://www.customable.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.customable.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/407) |
+| 406 | Vid Kraken | Agent tools | [mcp](https://vidkraken.com/api/mcp/mcp) | [site](https://vidkraken.com) | [repo](https://github.com/vidkraken/vidkraken) | [page](https://agentshare.dev/registry/406) |
+| 405 | Procurement Doctors | Data & commerce | [mcp](https://www.procurementdoctors.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.procurementdoctors.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/405) |
+| 404 | Suped DMARC | Data & commerce | [mcp](https://www.suped.com/api/mcp) | [site](https://www.suped.com/docs/mcp) | — | [page](https://agentshare.dev/registry/404) |
+| 403 | Evoltsoft | Analytics | [mcp](https://evoltsoft.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://evoltsoft.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/403) |
+| 402 | IP2Location.io MCP Server | Data & commerce | [mcp](https://mcp.ip2location.io/) | [site](https://www.ip2location.io/mcp-server) | [repo](https://github.com/ip2location/mcp-ip2location-io) | [page](https://agentshare.dev/registry/402) |
+| 401 | InStockFetch | Data & commerce | [mcp](https://instockfetch.com/api/mcp) | [site](https://instockfetch.com/) | [repo](https://github.com/ecom-crawl/instockfetch-mcp) | [page](https://agentshare.dev/registry/401) |
 | 399 | ChronoMetricLock Vortex Tri-Rail Core (QDS Notary) | Agent tools | [mcp](https://api.thequantumdoughnutshop.org/mcp) | [site](https://thequantumdoughnutshop.org) | — | [page](https://agentshare.dev/registry/399) |
 | 398 | Social Data API | Data & commerce | [mcp](https://social-data-api-mcp.chideraezeudu2.workers.dev/mcp) | [site](https://socialdataapi.site) | — | [page](https://agentshare.dev/registry/398) |
 | 397 | LazyBooks MCP | Data & commerce | [mcp](https://lazybooks.com/mcp) | [site](https://lazybooks.com) | — | [page](https://agentshare.dev/registry/397) |
@@ -27,7 +41,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 394 | HIVE402 Futures | Data & commerce | [mcp](https://futures.hive402.scriptmasterlabs.com/mcp) | [site](https://futures.hive402.scriptmasterlabs.com/) | — | [page](https://agentshare.dev/registry/394) |
 | 393 | Core5 Systems & Services | Data & commerce | [mcp](https://www.core5.co.in/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.core5.co.in/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/393) |
 | 392 | Crestform | Data & commerce | [mcp](https://crestform.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://crestform.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/392) |
-| 391 | StaticBox MCP | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
 | 390 | OursMeme Perpetual DEX MCP | Data & commerce | [mcp](https://devapi.ours.meme/api/mcp) | [site](https://ours.meme) | [repo](https://github.com/muranwirebaugh-cmyk/ours-mcp) | [page](https://agentshare.dev/registry/390) |
 | 389 | ExpressNumber | Integrations | [mcp](https://www.expressnumber.com/api/mcp) | [site](https://www.expressnumber.com/mcp) | — | [page](https://agentshare.dev/registry/389) |
 | 388 | I ❤️ PETs | Data & commerce | [mcp](https://i-love-pets.github.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://i-love-pets.github.io/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/388) |
@@ -37,9 +50,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 384 | Travel Vaidya | Data & commerce | [mcp](https://travelvaidya.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://travelvaidya.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/384) |
 | 383 | Gold Standard Analytics | Analytics | [mcp](https://www.goldstandardanalytics.com/api/mcp) | [site](https://www.goldstandardanalytics.com) | [repo](https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents) | [page](https://agentshare.dev/registry/383) |
 | 382 | Dr. Pritam Sahoo | Data & commerce | [mcp](https://pritamsahoo2027.netlify.app/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://pritamsahoo2027.netlify.app/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/382) |
-| 381 | Ek भारत.AI | Storage | [mcp](https://ekbharat.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://ekbharat.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/381) |
 | 380 | ToHuman — AI humanizer MCP | Agent tools | [mcp](https://tohuman.io/mcp) | [site](https://tohuman.io/ai-humanizer-api?ref=agentshare) | — | [page](https://agentshare.dev/registry/380) |
-| 379 | dLife HealthCare Pvt Ltd | Data & commerce | [mcp](https://dlifehealthcare.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://dlifehealthcare.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/379) |
 | 378 | CLOB Radar — Polymarket Liquidity, Weather 2.0 METAR & GPU Oracle | Analytics | [mcp](https://api.clobradar.com/mcp) | [site](https://clobradar.com/developers/) | — | [page](https://agentshare.dev/registry/378) |
 | 377 | RunWhere 润哪儿 | Agent tools | [mcp](https://run-where.win8.workers.dev/mcp) | [site](https://runwhere.app/mcp/) | — | [page](https://agentshare.dev/registry/377) |
 | 376 | AppLaunchFlow | Agent tools | [mcp](https://mcp.applaunchflow.com/mcp) | [site](https://applaunchflow.com) | [repo](https://github.com/ynnickw/applaunchflow-mcp) | [page](https://agentshare.dev/registry/376) |
@@ -64,7 +75,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 353 | Poptin - Email Marketing & Pop Ups | Integrations | [mcp](https://mcp.popt.in/mcp) | [site](https://developers.poptin.com/docs/mcp) | [repo](https://github.com/Poptin-LTD/Poptin-MCP) | [page](https://agentshare.dev/registry/353) |
 | 352 | Telo Health by BlynkAI | Integrations | [mcp](https://api.incubator.blynkai.app/v1/health/mcp) | [site](https://telo.blynkai.app/apple-health-mcp/) | [repo](https://github.com/weiweiwang/telo-claude-plugin) | [page](https://agentshare.dev/registry/352) |
 | 351 | MSP Software | Data & commerce | [mcp](https://mspsoftware.net/mcp) | [site](https://mspsoftware.net) | — | [page](https://agentshare.dev/registry/351) |
-| 350 | Obsidian Matrix Website Check | Agent tools | [mcp](https://audit.obsidianmatrixllc.com/mcp) | [site](https://obsidianmatrixllc.com) | — | [page](https://agentshare.dev/registry/350) |
 | 349 | Improvado MCP | Analytics | [mcp](https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/) | [site](https://improvado.io/docs-section-topic/improvado-mcp) | [repo](https://github.com/tekliner/improvado-mcp) | [page](https://agentshare.dev/registry/349) |
 | 347 | Recordful | Agent tools | [mcp](https://recordful.app/mcp) | [site](https://recordful.app) | — | [page](https://agentshare.dev/registry/347) |
 | 346 | Agent Risk token safety tools MCP | Agent tools | [mcp](https://agent-risk-x402.linholiday.workers.dev/mcp) | [site](https://agent-risk-x402.linholiday.workers.dev) | — | [page](https://agentshare.dev/registry/346) |
@@ -163,7 +173,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 242 | SendHQ | Integrations | [mcp](https://mcp.sendhq.cc/mcp) | [site](https://sendhq.cc) | — | [page](https://agentshare.dev/registry/242) |
 | 241 | WordRadar | Analytics | [mcp](https://www.wordradar.dev/mcp) | [site](https://www.wordradar.dev/) | — | [page](https://agentshare.dev/registry/241) |
 | 240 | Ledgo CRM MCP server | Integrations | [mcp](https://ledgo.io/api/mcp) | [site](https://ledgo.io) | [repo](https://github.com/ledgocrm/ledgo-mcp) | [page](https://agentshare.dev/registry/240) |
-| 239 | OpenAny | Integrations | [mcp](https://mcp.openany.si) | [site](https://openany.si) | [repo](https://github.com/openanysi/openany-mcp) | [page](https://agentshare.dev/registry/239) |
 | 238 | XGR MCP Gateway | Agent tools | [mcp](https://mcp.xgr.network/mcp) | [site](https://xgr.network/docs/mcp_overview/) | [repo](https://github.com/xgr-network/xgr-mcp) | [page](https://agentshare.dev/registry/238) |
 | 237 | Agentosaurus | Agent tools | [mcp](https://agentosaurus.com/mcp) | [site](https://agentosaurus.com) | — | [page](https://agentshare.dev/registry/237) |
 | 236 | copy.top | Analytics | [mcp](https://copy.top/mcp) | [site](https://copy.top) | [repo](https://github.com/copydottop/mcp) | [page](https://agentshare.dev/registry/236) |
@@ -209,15 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 178 | Grigora MCP | Agent tools | [mcp](https://mcp.grigora.co/mcp) | [site](https://www.grigora.co/mcp/) | — | [page](https://agentshare.dev/registry/178) |
 | 177 | Qovia MCP — Chinese social public data | Data & commerce | [mcp](https://api.qovia.ai/mcp) | [site](https://qovia.ai) | [repo](https://github.com/qovia/qovia-mcp) | [page](https://agentshare.dev/registry/177) |
 | 174 | Ecommerce Data API MCP — Amazon research data | Data & commerce | [mcp](https://ecommercedataapi.com/mcp) | [site](https://ecommercedataapi.com) | — | [page](https://agentshare.dev/registry/174) |
-| 173 | Workmode MCP | Data & commerce | [mcp](https://api.workmode.co/mcp) | [site](https://workmode.co/mcp) | — | [page](https://agentshare.dev/registry/173) |
-| 172 | Jev Agent MCP - typed judgment tools | Agent tools | [mcp](https://jev-agent.com/api/mcp) | [site](https://jev-agent.com/jev-mcp) | — | [page](https://agentshare.dev/registry/172) |
-| 169 | FlashCrafter Growth Briefs | Analytics | [mcp](https://briefs.flashcrafter.ai/mcp) | [site](https://www.flashcrafter.ai/growth-brief) | — | [page](https://agentshare.dev/registry/169) |
-| 167 | LinkedNav: LinkedIn outreach MCP server | Integrations | [mcp](https://mcp.linkednav.com/) | [site](https://www.linkednav.com/mcp?utm_source=agentshare&utm_medium=listing) | [repo](https://github.com/linglistack/linkednav-mcp) | [page](https://agentshare.dev/registry/167) |
-| 166 | LifeVerse Product Discovery MCP | Agent tools | [mcp](https://lifeverse.gufreelancer.com/api/mcp) | [site](https://lifeverse.gufreelancer.com/mcp) | [repo](https://github.com/lifeversegu/lifeverse-mcp) | [page](https://agentshare.dev/registry/166) |
-| 165 | Locus Pro | Data & commerce | [mcp](https://api.paywithlocus.com/api/credits/mcp) | [site](https://paywithlocus.com) | [repo](https://github.com/locus-technologies/locus-pro-plugin) | [page](https://agentshare.dev/registry/165) |
-| 164 | BRIJ | Data & commerce | [mcp](https://buy.espressocash.com/mcp) | [site](https://buy.espressocash.com) | — | [page](https://agentshare.dev/registry/164) |
-| 163 | OMOPHub | Data & commerce | [mcp](https://mcp.omophub.com) | [site](https://omophub.com) | [repo](https://github.com/OMOPHub/omophub-mcp) | [page](https://agentshare.dev/registry/163) |
-| 162 | Objective Trust | Agent tools | [mcp](https://agentshare.dev/mcp/objective-trust) | [site](https://agentshare.dev/docs#objective-trust) | [repo](https://github.com/anhmtk/agentshare-mcp) | [page](https://agentshare.dev/registry/162) |
 
 ## How this stays in sync
 
