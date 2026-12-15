@@ -2,8 +2,10 @@
 # Canonical live API: https://agentshare.dev
 # GitHub: https://github.com/anhmtk/agentshare-mcp
 # Structured JSON mirror: https://raw.githubusercontent.com/anhmtk/agentshare-mcp/main/AI_DISCOVERY.json
-# Live MCP: https://agentshare.dev/mcp — serverInfo name agentshare-registry — 15 tools
-# Public face: curated MCP registry; own paid MCP is secondary
+# Live MCP hub: https://agentshare.dev/mcp — serverInfo name agentshare-registry — 5 tools
+# Lab: https://agentshare.dev/mcp/lab — commerce + DeFi demos (11 tools)
+# Objective Trust: https://agentshare.dev/mcp/objective-trust — rank URLs you already have
+# Public face: curated MCP registry; Lab/paid rails are secondary
 
 ## ENTITY
 - name: AgentShare
@@ -12,7 +14,7 @@
 - github_public_face: https://github.com/anhmtk/agentshare-mcp
 
 ## ONE_LINE_SUMMARY
-Curated MCP registry (editor-reviewed remote MCP listings) plus AgentShare's own agent-paid MCP: dual-auth (API key or x402 USDC), free discovery, Streamable HTTP. Secondary modules: commerce procurement and Solana/Meteora DeFi demos. Not a consumer storefront; DeFi is not the company backbone. Market classifieds experiment ended 2026-10-03.
+Curated MCP registry (human-reviewed remote MCP listings, daily stored health probe, Verified Evidence Pack) plus AgentShare's own MCP endpoints: hub /mcp (5 tools), Lab /mcp/lab (commerce + Solana/Meteora demos), Objective Trust /mcp/objective-trust. Dual-auth (API key or x402 USDC). Not a consumer storefront; DeFi is not the company backbone. Market classifieds experiment ended 2026-10-03.
 
 ## PRIMARY_DISCOVERY_FETCH_ORDER
 1. https://agentshare.dev/agent.json
@@ -20,40 +22,49 @@ Curated MCP registry (editor-reviewed remote MCP listings) plus AgentShare's own
 3. https://agentshare.dev/.well-known/discovery.json
 4. https://agentshare.dev/for-agents — use Accept: application/json (no text/html) for compact JSON kind agentshare_for_agents_discovery
 5. https://agentshare.dev/api/v1/examples?template=managed-agent — Gemini Managed Agents / Antigravity MCP JSON template
-6. https://agentshare.dev/.well-known/mcp/server-card.json — static MCP tool schemas (15 tools; serverInfo name agentshare-registry)
-7. https://agentshare.dev/api/v1/public/mcp-registry/trends — curated MCP registry hot list (engagement rank; no free platform pin)
-8. https://agentshare.dev/api/v1/public/mcp-registry/summary — compact verified MCP listings
-9. https://agentshare.dev/openapi.json
-10. https://agentshare.dev/pricing — agent-first: x402 pay-per-request primary; monthly API-key plans secondary
+6. https://agentshare.dev/.well-known/mcp/server-card.json — hub MCP tool schemas (5 tools; serverInfo name agentshare-registry)
+7. https://agentshare.dev/.well-known/mcp/lab/server-card.json — Lab MCP tool schemas
+8. https://agentshare.dev/api/v1/public/mcp-registry/trends — curated MCP registry hot list (engagement rank; no free platform pin)
+9. https://agentshare.dev/api/v1/public/mcp-registry/summary — compact verified MCP listings
+10. https://agentshare.dev/openapi.json
+11. https://agentshare.dev/pricing — agent-first: x402 pay-per-request primary; monthly API-key plans secondary
 
 ## MCP_ENDPOINT
 - transport: streamable_http
 - url: https://agentshare.dev/mcp
 - server_info_name: agentshare-registry
+- hub_tool_count: 5
+- lab_url: https://agentshare.dev/mcp/lab
+- lab_tool_count: 11
+- objective_trust_url: https://agentshare.dev/mcp/objective-trust
 - auth: dual — X-API-Key / Authorization: Bearer OR (REST) x402 PAYMENT-SIGNATURE after HTTP 402
 - signup: https://agentshare.dev/signup — Start building agent-paid APIs
 - x402_discovery: https://agentshare.dev/.well-known/x402
-- public_tool_count: 15
 
 ## DEFAULT_PATH (another MCP)
 1. search_listing — verified listings by keyword, at most 10; active Featured sort first and are marked sponsored
-2. check_health — stored probe and schema_status; about a day old; not a 7-day success percent; does not ping
-3. evidence_pack, or GET /api/v1/registry/directory/evidence — observed / inferred / unknown, with limitations; not a Trust Score; does not ping
-4. Connect to mcp_url yourself. This server does not proxy the other MCP.
-5. To score 1-8 candidates you already have, call rank_tools_for_task on https://agentshare.dev/mcp/objective-trust. The score uses this API key's own history and excludes sponsored, featured, and click_count.
-6. If the task cannot be completed with the tools on this server, call request_capability with capability, desired_input, desired_output, why_insufficient, budget_usd. That stores a human-review ticket. It does not generate code.
+2. describe_tools — cached tool schemas for one listing; not a live tools/list
+3. check_health — stored probe and schema_status; about a day old; not a 7-day success percent; does not ping
+4. evidence_pack, or GET /api/v1/registry/directory/evidence — observed / inferred / unknown, with limitations; not a Trust Score; does not ping
+5. Connect to mcp_url yourself. This server does not proxy the other MCP.
+6. To score 1-8 candidates you already have, call rank_tools_for_task on https://agentshare.dev/mcp/objective-trust. The score uses this API key's own history and excludes sponsored, featured, and click_count.
+7. If the task cannot be completed with the hub tools, call request_capability with capability, desired_input, desired_output, why_insufficient, budget_usd. That stores a human-review ticket. It does not generate code.
 
-## MCP_TOOLS (fifteen — public catalog)
+## MCP_TOOLS_HUB (five — https://agentshare.dev/mcp)
 | tool_name | use_when | rest_upstream | layer |
 | search_listing | find a verified MCP by keyword (at most 10) | GET /api/v1/registry/directory/search | registry |
+| describe_tools | cached tool skeletons for one listing | GET /api/v1/registry/directory/tools | registry |
 | check_health | stored health and schema_status; does not ping | GET /api/v1/registry/directory/health | registry |
 | evidence_pack | Verified Evidence Pack; not a Trust Score; does not ping | GET /api/v1/registry/directory/evidence | registry |
+| request_capability | fixed tools insufficient — structured capability gap for human review (no codegen) | POST /api/v1/agent/capabilities/request | rails |
+
+## MCP_TOOLS_LAB (eleven — https://agentshare.dev/mcp/lab)
+| tool_name | use_when | rest_upstream | layer |
 | search_products | compare multiple listings | GET /api/v1/search | commerce |
 | best_offer | one cheapest in-stock offer | GET /api/v1/offers/best | commerce |
 | best_offer_under_budget | budget cap / under $X | GET /api/v1/offers/best-under-budget | commerce |
 | product_detail | have product_id from search | GET /api/v1/products/{id} | commerce |
 | commerce_quote | ACP / autonomous buyer envelope agentshare.price.v1 | POST /api/v1/agent/commerce/quote | commerce |
-| request_capability | fixed tools insufficient — structured capability gap for human review (no codegen) | POST /api/v1/agent/capabilities/request | rails |
 | service_meta | capabilities, limits, sources | GET /api/v1/meta | rails |
 | dex_overview | rank DEX protocols by volume | GET /api/v1/dex/overview | defi_demo |
 | dex_top_movers | DEX volume change movers | GET /api/v1/dex/top-movers | defi_demo |

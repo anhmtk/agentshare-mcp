@@ -2,7 +2,7 @@
 
 Expose AgentShare as MCP tools for Cursor, Claude Desktop, etc.
 
-**Live catalog:** **15 tools** at `https://agentshare.dev/mcp`. serverInfo name `agentshare-registry`. Polymarket tools **not** on public MCP.  
+**Live hub:** **5 tools** at `https://agentshare.dev/mcp` (serverInfo `agentshare-registry`). Lab commerce/DeFi: `https://agentshare.dev/mcp/lab`. Polymarket tools **not** on public MCP.  
 This Python file is an older local subset. It is not the live server and it does not include `search_listing`, `check_health`, or `evidence_pack`. Prefer the remote URL.
 
 **AI agent onboarding (repo root):** see [`../../AGENTS.md`](../../AGENTS.md) and [`../../AI_DISCOVERY.json`](../../AI_DISCOVERY.json).

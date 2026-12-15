@@ -10,7 +10,7 @@ llms_txt=https://raw.githubusercontent.com/anhmtk/agentshare-mcp/main/llms.txt
 for_agents_json=GET https://agentshare.dev/for-agents Accept:application/json
 managed_agents_template=https://agentshare.dev/api/v1/examples?template=managed-agent
 antigravity_manifest=https://agentshare.dev/.well-known/antigravity-skills.json
-primary_focus=agent_paid_rails
+primary_focus=curated_mcp_registry
 -->
 
 <p align="center">
@@ -22,10 +22,21 @@ primary_focus=agent_paid_rails
 <h1 align="center">AgentShare MCP — public reference</h1>
 
 <p align="center">
-  <strong>Curated MCP registry</strong> — discover and list remote MCP servers (editor-reviewed, not a dump).
-  AgentShare also runs its <strong>own</strong> agent-paid MCP (15 tools, serverInfo name <code>agentshare-registry</code>): dual-auth (API key or x402).
-  Commerce and Solana/Meteora DeFi are <strong>Lab/secondary</strong> on those rails.
+  <strong>Problem:</strong> public MCP lists are easy to fill and hard to trust —
+  unreviewed entries, endpoints that go dark, and tool schemas that can change after you bookmarked a URL.
+  AgentShare is a <strong>curated MCP registry</strong>: a person reviews each listing before it is public,
+  and AgentShare stores a daily health probe plus a Verified Evidence Pack you can read before you connect.
 </p>
+
+<p align="center"><strong>In five seconds:</strong></p>
+
+<ul>
+  <li><strong>Curated registry</strong> — human review before a listing is public; not an unfiltered dump.</li>
+  <li><strong>Daily health + schema signals</strong> — stored <code>health_status</code> (~24h cadence); <code>check_health</code> does not live-ping.</li>
+  <li><strong>Verified Evidence Pack</strong> — observed / inferred / unknown claims with limits; not a Trust Score you can buy.</li>
+  <li><strong>Agent path on <code>/mcp</code></strong> — <code>search_listing</code> → <code>describe_tools</code> → <code>check_health</code> / <code>evidence_pack</code> → connect to <code>mcp_url</code> yourself (dual-auth: API key or x402). Five registry-hub tools; serverInfo name <code>agentshare-registry</code>.</li>
+  <li><strong>Lab stays Lab</strong> — commerce and Solana/Meteora demos live on <code>/mcp/lab</code>; ranking URLs you already have is on <code>/mcp/objective-trust</code>. Not the homepage story.</li>
+</ul>
 
 <!-- Primary CTAs: one job each. UTM tracks GitHub README → agentshare.dev. -->
 <p align="center">
@@ -85,39 +96,46 @@ primary_focus=agent_paid_rails
 | **GEO draft: Custom Request Tool** | [docs/GEO_REQUEST_CAPABILITY.md](./docs/GEO_REQUEST_CAPABILITY.md) |
 | **For-agents (JSON)** | `GET https://agentshare.dev/for-agents` + `Accept: application/json` |
 | **Managed Agents template** | https://agentshare.dev/api/v1/examples?template=managed-agent |
-| **MCP endpoint** | https://agentshare.dev/mcp |
+| **MCP hub** | https://agentshare.dev/mcp (5 tools · `agentshare-registry`) |
+| **MCP Lab** | https://agentshare.dev/mcp/lab (commerce + DeFi demos) |
+| **Objective Trust MCP** | https://agentshare.dev/mcp/objective-trust |
 | **MCP Registry (curated)** | https://agentshare.dev/registry?utm_source=github&utm_medium=agentshare-mcp&utm_campaign=readme |
 | **MCP Registry trends (JSON)** | https://agentshare.dev/api/v1/public/mcp-registry/trends |
 | **MCP Registry summary (JSON)** | https://agentshare.dev/api/v1/public/mcp-registry/summary |
-| **MCP server card (15 tools)** | https://agentshare.dev/.well-known/mcp/server-card.json |
+| **Hub server card (5 tools)** | https://agentshare.dev/.well-known/mcp/server-card.json |
+| **Lab server card** | https://agentshare.dev/.well-known/mcp/lab/server-card.json |
 | **Coverage (honest scope)** | https://agentshare.dev/coverage?utm_source=github&utm_medium=agentshare-mcp&utm_campaign=readme · [DEFI_POSITIONING.md](./docs/DEFI_POSITIONING.md) |
 | **Antigravity skill manifest** | https://agentshare.dev/.well-known/antigravity-skills.json |
 
 This repository is the **public, lightweight face** on GitHub. Production API implementation is private; behavior is defined by the live URLs above.
 
 **Public face:** curated MCP registry at [agentshare.dev/registry](https://agentshare.dev/registry).  
-**Own paid tools (not the homepage):** dual-auth rails + commerce · Solana/Meteora DeFi demos (Lab — not the company backbone).  
+**Own MCP (not the homepage story):** hub on `/mcp`, Lab on `/mcp/lab`, ranking on `/mcp/objective-trust` — dual-auth (API key or x402).  
 The Market classifieds experiment (`/market`, `market_browse` / `market_list`) was **removed 2026-10-03**.
 
 ---
 
-## MCP tools (15)
+## MCP tools (three endpoints)
 
-Live serverInfo name: `agentshare-registry`. Polymarket prediction-market tools are **not** on the public MCP catalog (legal review for Vietnam).
+Polymarket prediction-market tools are **not** on the public MCP catalog (legal review for Vietnam).
 
-**Default path when looking for another MCP:** `search_listing` → `check_health` → `evidence_pack` (or `GET /api/v1/registry/directory/evidence`) → connect to `mcp_url` yourself. This server does not proxy the other MCP. `check_health` and `evidence_pack` read the stored probe (about a day old). They do not ping. Evidence is observed, inferred, or unknown, with limitations. Not a Trust Score. To score 1–8 candidates you already have, call `rank_tools_for_task` on `https://agentshare.dev/mcp/objective-trust`. If the task cannot be completed with the tools on this server, call `request_capability` with a clear description (`capability`, `desired_input`, `desired_output`, `why_insufficient`, `budget_usd`). That stores a human-review ticket. It does not generate code.
+**Default path when looking for another MCP (hub):** `search_listing` → `describe_tools` → `check_health` / `evidence_pack` (or the REST twins below) → connect to `mcp_url` yourself. This server does not proxy the other MCP. `check_health` and `evidence_pack` read the stored probe (about a day old). They do not ping. Evidence is observed, inferred, or unknown, with limitations. Not a Trust Score. To score 1–8 candidates you already have, call `rank_tools_for_task` on `https://agentshare.dev/mcp/objective-trust`. If the task cannot be completed with the hub tools, call `request_capability`. That stores a human-review ticket. It does not generate code.
 
-### Registry
+### Hub — `https://agentshare.dev/mcp` (5 tools · serverInfo `agentshare-registry`)
 
 | Tool | Purpose |
 |------|---------|
 | `search_listing` | Verified listings by keyword, at most 10. Active Featured listings sort first and are marked sponsored. |
+| `describe_tools` | Cached tool names / inputSchema skeletons for one listing. Not a live `tools/list`. |
 | `check_health` | Stored `health_status`, `last_checked_at`, and `schema_status`. Does not ping. |
 | `evidence_pack` | Verified Evidence Pack. Not a Trust Score. Does not ping. |
+| `request_capability` | Custom Request Tool: structured capability gap → admin web inbox (no codegen). |
 
-REST twins: `GET /api/v1/registry/directory/search`, `GET /api/v1/registry/directory/health`, `GET /api/v1/registry/directory/evidence`.
+REST twins: `GET /api/v1/registry/directory/search`, `…/tools`, `…/health`, `…/evidence`.
 
-### Agent-paid rails & commerce (highlight)
+### Lab — `https://agentshare.dev/mcp/lab` (11 tools · commerce + DeFi demos)
+
+Reconnect to `/mcp/lab` for these. Calling a Lab tool name on `/mcp` does not run it.
 
 | Tool | Purpose |
 |------|---------|
@@ -127,19 +145,19 @@ REST twins: `GET /api/v1/registry/directory/search`, `GET /api/v1/registry/direc
 | `best_offer_under_budget` | Best offer under max price |
 | `product_detail` | Full product by id from search |
 | `commerce_quote` | ACP / agent-buyer listings envelope |
-| `request_capability` | Custom Request Tool: structured capability gap → admin web inbox (auth + stake; no codegen) |
-
-### DeFi demos (secondary)
-
-| Tool | Purpose |
-|------|---------|
 | `dex_overview` | DEX protocol rankings by 24h volume (DefiLlama) |
 | `dex_top_movers` | DEX protocols with largest 1d volume-change % (DefiLlama) |
 | `solana_dex_brief` | Solana DEX ecosystem brief (Raydium, Orca, Meteora, …) |
 | `meteora_brief` | Meteora DLMM pool brief (verdict, risk_score, top pools) |
 | `meteora_pool_detail` | Meteora DLMM pool detail (bin depth, liquidity curve proxy, current price) |
 
-Responses include `data_status`, freshness, and trust metadata — see [Docs](https://agentshare.dev/docs?utm_source=github&utm_medium=agentshare-mcp&utm_campaign=readme).
+### Objective Trust — `https://agentshare.dev/mcp/objective-trust`
+
+| Tool | Purpose |
+|------|---------|
+| `rank_tools_for_task` | Rank 1–8 MCP URLs you already have (per-key history; excludes sponsored / featured / click_count). |
+
+Responses include `data_status`, freshness, and trust metadata where applicable — see [Docs](https://agentshare.dev/docs?utm_source=github&utm_medium=agentshare-mcp&utm_campaign=readme).
 
 ---
 

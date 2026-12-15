@@ -3,7 +3,7 @@
   "name": "agentshare-price-mcp",
   "display_name": "AgentShare — curated MCP registry + own MCP",
   "version": "1.2.0",
-  "description": "Curated MCP registry. Live serverInfo name agentshare-registry, 15 tools at https://agentshare.dev/mcp. Default path: search_listing, check_health, evidence_pack, then connect to mcp_url yourself. Own tools on dual-auth rails (API key or x402): request_capability, commerce, secondary Solana/Meteora DeFi demos. Polymarket is not on the public catalog.",
+  "description": "Curated MCP registry. Hub at https://agentshare.dev/mcp (5 tools, serverInfo agentshare-registry): search_listing, describe_tools, check_health, evidence_pack, request_capability. Lab commerce/DeFi on /mcp/lab. Dual-auth (API key or x402). Polymarket is not on the public catalog.",
   "author": {
     "name": "AgentShare",
     "url": "https://agentshare.dev"

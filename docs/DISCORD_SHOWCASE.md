@@ -15,7 +15,7 @@ What it does:
 • Commerce when asked: search_products, best_offer, best_offer_under_budget, product_detail, commerce_quote (ACP)
 • Secondary DeFi demos when asked: dex_overview, solana_dex_brief, meteora_brief (+ pool detail)
 • request_capability when current tools cannot finish the task (human-review ticket, no codegen)
-• 15 tools on public MCP — Polymarket tools NOT on public catalog
+• Hub /mcp: 5 registry tools · Lab /mcp/lab: commerce + DeFi — Polymarket tools NOT on public catalog
 
 Connect:
 • Streamable HTTP: https://agentshare.dev/mcp (X-API-Key / Bearer or settle x402)

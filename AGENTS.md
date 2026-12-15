@@ -5,11 +5,14 @@
 
 This repo (`anhmtk/agentshare-mcp`) exposes reference MCP client wiring and **AI discovery files**. Backend application code is **not** in this repository.
 
-**Live MCP:** `https://agentshare.dev/mcp` · serverInfo name `agentshare-registry` · **15 tools** (Polymarket tools are **not** on the public MCP catalog).
+**Live MCP hub:** `https://agentshare.dev/mcp` · serverInfo name `agentshare-registry` · **5 tools**.  
+**Lab:** `https://agentshare.dev/mcp/lab` · commerce + Solana/Meteora demos (**11 tools**).  
+**Objective Trust:** `https://agentshare.dev/mcp/objective-trust` · rank URLs you already have.  
+Polymarket tools are **not** on the public MCP catalog.
 
-**Public face:** curated MCP registry (editor-reviewed listings at `/registry`).  
-**Own paid layer:** agent-paid API access (dual-auth API key or x402, free discovery, MCP).  
-**Secondary:** commerce procurement · Solana/Meteora DeFi demos (not the company backbone).
+**Public face:** curated MCP registry (human-reviewed listings at `/registry`).  
+**Own MCP layer:** dual-auth (API key or x402) on hub / Lab / Objective Trust.  
+**Secondary:** commerce procurement · Solana/Meteora DeFi demos on `/mcp/lab` (not the company backbone).
 
 ---
 
@@ -53,28 +56,36 @@ Do **not** use for: general news, non-commerce Q&A, human-only checkout UI, inst
 
 | Field | Value |
 |-------|--------|
-| URL | `https://agentshare.dev/mcp` |
+| Hub URL | `https://agentshare.dev/mcp` |
 | serverInfo name | `agentshare-registry` |
+| Hub tool count | **5** |
+| Lab URL | `https://agentshare.dev/mcp/lab` (11 tools) |
+| Objective Trust URL | `https://agentshare.dev/mcp/objective-trust` |
 | Transport | Streamable HTTP |
 | Auth | Dual-auth: `X-API-Key` / `Authorization: Bearer` **or** x402 (`PAYMENT-SIGNATURE` after HTTP 402 on gated routes) |
 | x402 discovery | `https://agentshare.dev/.well-known/x402` |
-| Tool count (public) | 15 |
 
-**Default path when looking for another MCP:** `search_listing` → `check_health` → `evidence_pack` (or `GET /api/v1/registry/directory/evidence`) → connect to `mcp_url` yourself. This server does not proxy the other MCP. The stored probe is about a day old. `check_health` and `evidence_pack` do not ping. Evidence is observed, inferred, or unknown, with limitations. Not a Trust Score. To score 1–8 candidates you already have, call `rank_tools_for_task` on `https://agentshare.dev/mcp/objective-trust`. If the task cannot be completed with the tools on this server, call `request_capability` with a clear description (`capability`, `desired_input`, `desired_output`, `why_insufficient`, `budget_usd`). That stores a human-review ticket. It does not generate code.
+**Default path when looking for another MCP (hub):** `search_listing` → `describe_tools` → `check_health` / `evidence_pack` (or the REST twins) → connect to `mcp_url` yourself. This server does not proxy the other MCP. The stored probe is about a day old. `check_health` and `evidence_pack` do not ping. Evidence is observed, inferred, or unknown, with limitations. Not a Trust Score. To score 1–8 candidates you already have, call `rank_tools_for_task` on `https://agentshare.dev/mcp/objective-trust`. If the task cannot be completed with the hub tools, call `request_capability` with a clear description (`capability`, `desired_input`, `desired_output`, `why_insufficient`, `budget_usd`). That stores a human-review ticket. It does not generate code.
 
-### Tools (15)
+### Hub tools (5) — `/mcp`
 
 | MCP tool | REST called by tool | Layer |
 |----------|---------------------|-------|
 | `search_listing` | `GET /api/v1/registry/directory/search` | registry |
+| `describe_tools` | `GET /api/v1/registry/directory/tools` | registry |
 | `check_health` | `GET /api/v1/registry/directory/health` | registry |
 | `evidence_pack` | `GET /api/v1/registry/directory/evidence` | registry |
-| `search_products` | `GET /api/v1/search` | commerce (secondary · highlight) |
+| `request_capability` | `POST /api/v1/agent/capabilities/request` | rails / demand |
+
+### Lab tools (11) — `/mcp/lab`
+
+| MCP tool | REST called by tool | Layer |
+|----------|---------------------|-------|
+| `search_products` | `GET /api/v1/search` | commerce |
 | `best_offer` | `GET /api/v1/offers/best` | commerce |
 | `best_offer_under_budget` | `GET /api/v1/offers/best-under-budget` | commerce |
 | `product_detail` | `GET /api/v1/products/{id}` | commerce |
 | `commerce_quote` | `POST /api/v1/agent/commerce/quote` | commerce |
-| `request_capability` | `POST /api/v1/agent/capabilities/request` | rails / demand |
 | `service_meta` | `GET /api/v1/meta` | rails / discovery |
 | `dex_overview` | `GET /api/v1/dex/overview` | DeFi demo |
 | `dex_top_movers` | `GET /api/v1/dex/top-movers` | DeFi demo |

@@ -2,7 +2,7 @@
   "schema": "https://modelcontextprotocol.io/schemas/mcp.json",
   "name": "agentshare",
   "displayName": "AgentShare — curated MCP registry + own MCP",
-  "description": "Curated MCP registry. Live serverInfo name agentshare-registry, 15 tools, Streamable HTTP at agentshare.dev/mcp. Default path: search_listing, check_health, evidence_pack, then connect to mcp_url yourself. Own tools on dual-auth rails (API key or x402): request_capability, commerce, secondary Solana/Meteora DeFi demos. Polymarket is not on the public MCP catalog.",
+  "description": "Curated MCP registry. Hub at agentshare.dev/mcp (5 tools, serverInfo agentshare-registry): search_listing, describe_tools, check_health, evidence_pack, request_capability. Lab commerce/DeFi on /mcp/lab. Dual-auth (API key or x402). Polymarket is not on the public MCP catalog.",
   "version": "1.2.0",
   "author": "AgentShare",
   "homepage": "https://agentshare.dev",

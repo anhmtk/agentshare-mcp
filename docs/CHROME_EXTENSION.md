@@ -96,7 +96,7 @@ Placeholder credentials only — start building at https://agentshare.dev/signup
 
 
 
-**MCP catalog:** 15 tools on live serverInfo `agentshare-registry`. Default path: `search_listing` → `check_health` → `evidence_pack` → connect to `mcp_url` yourself. See [agentshare-mcp README](../README.md).
+**MCP hub:** 5 tools on live serverInfo `agentshare-registry` at `/mcp`. Default path: `search_listing` → `describe_tools` → `check_health` / `evidence_pack` → connect to `mcp_url` yourself. Lab tools are on `/mcp/lab`. See [agentshare-mcp README](../README.md).
 
 
 

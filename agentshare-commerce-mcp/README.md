@@ -1,6 +1,6 @@
 # AgentShare — Agent-paid API MCP (Cursor plugin)
 
-Connect Cursor to the live MCP at [agentshare.dev/mcp](https://agentshare.dev/mcp). serverInfo name `agentshare-registry`. **15 tools**. Dual-auth (API key or x402). Polymarket tools are **not** on the public catalog.
+Connect Cursor to the live MCP hub at [agentshare.dev/mcp](https://agentshare.dev/mcp). serverInfo name `agentshare-registry`. **5 registry-hub tools** (Lab commerce/DeFi is on `/mcp/lab`). Dual-auth (API key or x402). Polymarket tools are **not** on the public catalog.
 
 **Default path when looking for another MCP:** `search_listing` → `check_health` → `evidence_pack` → connect to `mcp_url` yourself. `check_health` and `evidence_pack` do not ping. Evidence is not a Trust Score. If current tools cannot finish the task, call `request_capability` (human-review ticket, no codegen).
 

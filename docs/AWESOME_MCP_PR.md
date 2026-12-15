@@ -14,7 +14,7 @@
 4. Insert **one line** alphabetically after `[agentlux/agentlux-mcp]` and before `[BuyWhere/buywhere-mcp]`:
 
 ```markdown
-- [anhmtk/agentshare-mcp](https://github.com/anhmtk/agentshare-mcp) [![anhmtk/agentshare-mcp MCP server](https://glama.ai/mcp/servers/anhmtk/agentshare-mcp/badges/score.svg)](https://glama.ai/mcp/servers/anhmtk/agentshare-mcp) 📇 ☁️ 🍎 🪟 🐧 - Curated MCP registry. Live server `agentshare-registry`: `search_listing`, `check_health`, `evidence_pack`, then connect to `mcp_url` yourself. 15 tools at [agentshare.dev/mcp](https://agentshare.dev/mcp). Start building: [agentshare.dev/signup](https://agentshare.dev/signup).
+- [anhmtk/agentshare-mcp](https://github.com/anhmtk/agentshare-mcp) [![anhmtk/agentshare-mcp MCP server](https://glama.ai/mcp/servers/anhmtk/agentshare-mcp/badges/score.svg)](https://glama.ai/mcp/servers/anhmtk/agentshare-mcp) 📇 ☁️ 🍎 🪟 🐧 - Curated MCP registry. Live hub `agentshare-registry` (5 tools): `search_listing`, `describe_tools`, `check_health`, `evidence_pack`, `request_capability` at [agentshare.dev/mcp](https://agentshare.dev/mcp). Lab on `/mcp/lab`. Start building: [agentshare.dev/signup](https://agentshare.dev/signup).
 ```
 
 5. Open PR with title:
