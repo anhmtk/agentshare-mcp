@@ -88,12 +88,21 @@ if (!mcp.mcpServers?.agentshare?.args?.includes("server/bridge.mjs")) {
 }
 ok("plugin.json + mcp.json schema");
 
-// 6) Live server card (public, no key) — retry; soft-skip transient 5xx in CI
-async function fetchServerCard(retries = 3) {
+// 6) Live hub + Lab server cards (public, no key) — retry; soft-skip transient 5xx in CI
+// Hub /mcp exposes the registry tools only. Commerce/DeFi live on /mcp/lab.
+const HUB_TOOLS = [
+  "search_listing",
+  "describe_tools",
+  "check_health",
+  "evidence_pack",
+  "request_capability",
+];
+
+async function fetchJsonCard(url, retries = 3) {
   let lastStatus = 0;
   for (let i = 0; i < retries; i++) {
     try {
-      const cardRes = await fetch("https://agentshare.dev/.well-known/mcp/server-card.json", {
+      const cardRes = await fetch(url, {
         headers: { Accept: "application/json", "User-Agent": "agentshare-mcp-verify/1.0" },
       });
       lastStatus = cardRes.status;
@@ -105,34 +114,63 @@ async function fetchServerCard(retries = 3) {
       }
     } catch (e) {
       lastStatus = 0;
-      process.stderr.write(`WARN: server card fetch error (attempt ${i + 1}): ${e}\n`);
+      process.stderr.write(`WARN: card fetch error ${url} (attempt ${i + 1}): ${e}\n`);
     }
     await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
   }
   return { ok: false, status: lastStatus, fatal: false };
 }
 
-const cardProbe = await fetchServerCard();
-if (!cardProbe.ok) {
-  const soft =
-    process.env.CI === "true" ||
-    process.env.SKIP_LIVE_VERIFY === "1" ||
-    process.env.SKIP_LIVE_VERIFY === "true";
-  if (!cardProbe.fatal && soft) {
+function toolNames(card) {
+  const tools = card?.tools ?? card?.capabilities?.tools ?? [];
+  if (!Array.isArray(tools)) return [];
+  return tools
+    .map((t) => (typeof t === "string" ? t : t?.name))
+    .filter((n) => typeof n === "string" && n.length > 0);
+}
+
+const softSkip =
+  process.env.CI === "true" ||
+  process.env.SKIP_LIVE_VERIFY === "1" ||
+  process.env.SKIP_LIVE_VERIFY === "true";
+
+const hubProbe = await fetchJsonCard("https://agentshare.dev/.well-known/mcp/server-card.json");
+if (!hubProbe.ok) {
+  if (!hubProbe.fatal && softSkip) {
     process.stdout.write(
-      `SKIP: production server card HTTP ${cardProbe.status || "error"} (transient; CI soft-skip)\n`,
+      `SKIP: hub server card HTTP ${hubProbe.status || "error"} (transient; CI soft-skip)\n`,
     );
   } else {
-    fail(`server card HTTP ${cardProbe.status || "error"}`);
+    fail(`hub server card HTTP ${hubProbe.status || "error"}`);
   }
 } else {
-  const card = cardProbe.card;
-  const tools = card?.tools ?? card?.capabilities?.tools ?? [];
-  const toolCount = Array.isArray(tools) ? tools.length : 0;
-  if (toolCount < 10) {
-    fail(`expected >=10 tools on server card, got ${toolCount}`);
+  const names = toolNames(hubProbe.card);
+  if (names.length !== HUB_TOOLS.length) {
+    fail(`hub server card: expected ${HUB_TOOLS.length} tools, got ${names.length}`);
   }
-  ok(`production server card (${toolCount} tools)`);
+  for (const name of HUB_TOOLS) {
+    if (!names.includes(name)) {
+      fail(`hub server card missing tool: ${name}`);
+    }
+  }
+  ok(`hub server card (${names.length} tools)`);
+}
+
+const labProbe = await fetchJsonCard("https://agentshare.dev/.well-known/mcp/lab/server-card.json");
+if (!labProbe.ok) {
+  if (!labProbe.fatal && softSkip) {
+    process.stdout.write(
+      `SKIP: lab server card HTTP ${labProbe.status || "error"} (transient; CI soft-skip)\n`,
+    );
+  } else {
+    fail(`lab server card HTTP ${labProbe.status || "error"}`);
+  }
+} else {
+  const labNames = toolNames(labProbe.card);
+  if (labNames.length < 10) {
+    fail(`lab server card: expected >=10 tools, got ${labNames.length}`);
+  }
+  ok(`lab server card (${labNames.length} tools)`);
 }
 
 // 7) Optional: MCP POST initialize with API key
