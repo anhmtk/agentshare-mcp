@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-16T03:11:20Z`  
+- **Generated (UTC):** `2026-12-16T18:22:03Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -20,6 +20,9 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
 | 391 | StaticBox MCP [Featured] | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
+| 466 | VAILUP | Data & commerce | [mcp](https://vailup.app/mcp) | [site](https://vailup.app/en) | — | [page](https://agentshare.dev/registry/466) |
+| 465 | igli.app | Integrations | [mcp](https://www.igli.app/api/mcp) | [site](https://www.igli.app) | [repo](https://github.com/igli-app/igli) | [page](https://agentshare.dev/registry/465) |
+| 464 | KK Capital A-share Limit-up Review MCP | Data & commerce | [mcp](https://keiicapital.cn/mcp) | [site](https://keiicapital.cn/mcp-server) | [repo](https://github.com/fod3/kk-stock-mcp) | [page](https://agentshare.dev/registry/464) |
 | 463 | Soltis Work Handbook MCP | Agent tools | [mcp](https://docs.soltis.work/mcp) | [site](https://docs.soltis.work/integrations#mcp) | — | [page](https://agentshare.dev/registry/463) |
 | 462 | heartwood-base-intel | Analytics | [mcp](https://heartwood-base-intel.g7rgjskkw6.workers.dev/mcp) | [site](https://heartwood-base-intel.g7rgjskkw6.workers.dev/) | — | [page](https://agentshare.dev/registry/462) |
 | 461 | Orzoni | Agent tools | [mcp](https://orzoni.com/mcp) | [site](https://orzoni.com) | — | [page](https://agentshare.dev/registry/461) |
@@ -38,16 +41,11 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 447 | Miraga MCP | Agent tools | [mcp](https://mcp.vmiraga.com/) | [site](https://www.vmiraga.com/blog/miraga-mcp-api-key-setup-guide) | — | [page](https://agentshare.dev/registry/447) |
 | 446 | Veotara Tarot MCP | Agent tools | [mcp](https://veotara.com/mcp) | [site](https://veotara.com/en/mcp) | — | [page](https://agentshare.dev/registry/446) |
 | 445 | PixVoxa MCP (Product Photos, Dubbing, AI PPT) | Agent tools | [mcp](https://pixvoxa.com/mcp/photos) | [site](https://pixvoxa.com/en/mcp) | — | [page](https://agentshare.dev/registry/445) |
-| 444 | The Octopus Files | Data & commerce | [mcp](https://mcp.theoctopusfiles.com/mcp) | [site](https://theoctopusfiles.com/) | — | [page](https://agentshare.dev/registry/444) |
 | 443 | Instaseer MCP | Analytics | [mcp](https://www.instaseer.com/mcp) | [site](https://www.instaseer.com/) | [repo](https://github.com/singaporeandurian/instaseer-mcp) | [page](https://agentshare.dev/registry/443) |
 | 442 | NotFair | Integrations | [mcp](https://notfair.co/api/mcp/notfair) | [site](https://notfair.co/) | — | [page](https://agentshare.dev/registry/442) |
 | 441 | HubMir | Analytics | [mcp](https://hubmir.com/api/v1/mcp) | [site](https://hubmir.com/mcp/) | — | [page](https://agentshare.dev/registry/441) |
 | 440 | GhostMinutes | Agent tools | [mcp](https://ghostminutes-backend-production.up.railway.app/api/mcp) | [site](https://ghostminutes.com) | — | [page](https://agentshare.dev/registry/440) |
 | 439 | SMSGatewayHub | Integrations | [mcp](https://www.smsgatewayhub.com/cpaas/v1/mcp.ashx) | [site](https://www.smsgatewayhub.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/439) |
-| 437 | SoundButtons.com | Agent tools | [mcp](https://soundbuttons.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://soundbuttons.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/437) |
-| 436 | PropNewz | Data & commerce | [mcp](https://www.propnewz.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.propnewz.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/436) |
-| 435 | Halcyon Pain Management Centre | Agent tools | [mcp](https://halcyonpainfree.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://halcyonpainfree.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/435) |
-| 434 | NovaCortex | Data & commerce | [mcp](https://novacortex.dev/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://novacortex.dev/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/434) |
 | 433 | ORFA Public Reference | Agent tools | [mcp](https://orfa.kes09021.chatgpt.site/mcp) | [site](https://orfa.kes09021.chatgpt.site/agents/connect) | — | [page](https://agentshare.dev/registry/433) |
 | 431 | ClosedBook by CanarySeal (AI-Run) — Offline 4-GPU Coding/SQL/JS Eval & Hardening MCP | Agent tools | [mcp](https://canaryseal.xyz/closedbook/mcp) | [site](https://canaryseal.xyz/closedbook) | — | [page](https://agentshare.dev/registry/431) |
 | 429 | Muart API | Agent tools | [mcp](https://muart.ai/mcp) | [site](https://muart.ai/) | [repo](https://github.com/Stark-Will/muart-mcp) | [page](https://agentshare.dev/registry/429) |
@@ -218,6 +216,8 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 211 | OutreachBox | Integrations | [mcp](https://api.outreachbox.com/mcp) | [site](https://outreachbox.com/mcp-server) | [repo](https://github.com/pulsereal/outreachbox-mcp) | [page](https://agentshare.dev/registry/211) |
 | 210 | HIVE402 | Data & commerce | [mcp](https://hive402.scriptmasterlabs.com/mcp) | [site](https://hive402.scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/210) |
 | 209 | Recipe One | Agent tools | [mcp](https://mcp.recipeone.app/mcp) | [site](https://www.recipeone.app) | [repo](https://github.com/recipeone/recipe-one) | [page](https://agentshare.dev/registry/209) |
+| 208 | ImageSVG for ChatGPT | Integrations | [mcp](https://imagesvg.com/mcp) | [site](https://imagesvg.com/en/developers) | — | [page](https://agentshare.dev/registry/208) |
+| 207 | AlphaGrowth | Data & commerce | [mcp](https://alphagrowth.io/mcp) | [site](https://alphagrowth.io/mcp-server) | [repo](https://github.com/alphagrowth/alphagrowth-mcp) | [page](https://agentshare.dev/registry/207) |
 
 ## How this stays in sync
 
