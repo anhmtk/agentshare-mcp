@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-15T04:01:45Z`  
+- **Generated (UTC):** `2026-12-16T03:11:20Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -20,6 +20,10 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
 | 391 | StaticBox MCP [Featured] | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
+| 463 | Soltis Work Handbook MCP | Agent tools | [mcp](https://docs.soltis.work/mcp) | [site](https://docs.soltis.work/integrations#mcp) | — | [page](https://agentshare.dev/registry/463) |
+| 462 | heartwood-base-intel | Analytics | [mcp](https://heartwood-base-intel.g7rgjskkw6.workers.dev/mcp) | [site](https://heartwood-base-intel.g7rgjskkw6.workers.dev/) | — | [page](https://agentshare.dev/registry/462) |
+| 461 | Orzoni | Agent tools | [mcp](https://orzoni.com/mcp) | [site](https://orzoni.com) | — | [page](https://agentshare.dev/registry/461) |
+| 460 | Primetra | Analytics | [mcp](https://primetra.ai/api/mcp) | [site](https://primetra.ai) | — | [page](https://agentshare.dev/registry/460) |
 | 459 | ZenithClearing MCP | Analytics | [mcp](https://zenithclearing.com/api/mcp) | [site](https://zenithclearing.com) | — | [page](https://agentshare.dev/registry/459) |
 | 458 | ApexLiqRadar MCP | Analytics | [mcp](https://apexliqradar.com/api/mcp) | [site](https://apexliqradar.com) | [repo](https://github.com/apexliqradar/apexliqradar-mcp) | [page](https://agentshare.dev/registry/458) |
 | 457 | SaaS Facts | Analytics | [mcp](https://saasfacts.org/mcp) | [site](https://saasfacts.org/) | — | [page](https://agentshare.dev/registry/457) |
@@ -45,23 +49,18 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 435 | Halcyon Pain Management Centre | Agent tools | [mcp](https://halcyonpainfree.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://halcyonpainfree.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/435) |
 | 434 | NovaCortex | Data & commerce | [mcp](https://novacortex.dev/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://novacortex.dev/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/434) |
 | 433 | ORFA Public Reference | Agent tools | [mcp](https://orfa.kes09021.chatgpt.site/mcp) | [site](https://orfa.kes09021.chatgpt.site/agents/connect) | — | [page](https://agentshare.dev/registry/433) |
-| 432 | Dr. Vishwannath Hiremath | Integrations | [mcp](https://www.drvishwannathhiremath.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://www.drvishwannathhiremath.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/432) |
 | 431 | ClosedBook by CanarySeal (AI-Run) — Offline 4-GPU Coding/SQL/JS Eval & Hardening MCP | Agent tools | [mcp](https://canaryseal.xyz/closedbook/mcp) | [site](https://canaryseal.xyz/closedbook) | — | [page](https://agentshare.dev/registry/431) |
-| 430 | Cleanship Marine Services | Integrations | [mcp](https://cleanship.co/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://cleanship.co/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/430) |
 | 429 | Muart API | Agent tools | [mcp](https://muart.ai/mcp) | [site](https://muart.ai/) | [repo](https://github.com/Stark-Will/muart-mcp) | [page](https://agentshare.dev/registry/429) |
 | 428 | Klarr | Data & commerce | [mcp](https://www.klarr.net/mcp) | [site](https://www.klarr.net/en) | — | [page](https://agentshare.dev/registry/428) |
 | 427 | Jvlang AI Relay Monitor (Read-Only MCP) | Agent tools | [mcp](https://jvlangai.com/mcp) | [site](https://jvlangai.com/alive?utm_campaign=acq-17) | [repo](https://github.com/2EU55/remote-mcp-llm-relay-uptime) | [page](https://agentshare.dev/registry/427) |
 | 426 | Japan Financial Watch | Data & commerce | [mcp](https://x402-boj-macro-snapshot.vercel.app/mcp/x402) | [site](https://x402-boj-macro-snapshot.vercel.app/llms.txt) | [repo](https://github.com/andoseiryu-atlassupport/japan-financial-watch) | [page](https://agentshare.dev/registry/426) |
 | 425 | Drawago | Agent tools | [mcp](https://mcp.drawago.com/mcp) | [site](https://drawago.com/en/agents/) | — | [page](https://agentshare.dev/registry/425) |
-| 424 | SabrTrader | Analytics | [mcp](https://sabrtrader.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://sabrtrader.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/424) |
 | 423 | heartwood-verify | Agent tools | [mcp](https://heartwood-verify.g7rgjskkw6.workers.dev/mcp) | [site](https://heartwood-verify.g7rgjskkw6.workers.dev/) | — | [page](https://agentshare.dev/registry/423) |
-| 422 | SoundboardUp | Agent tools | [mcp](https://soundboardup.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://soundboardup.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/422) |
 | 421 | IOConnex Agent Trust | Agent tools | [mcp](https://trust.ioconnex.dev/mcp) | [site](https://ioconnex.dev) | [repo](https://github.com/Anon2052/agent-trust-mcp) | [page](https://agentshare.dev/registry/421) |
 | 420 | Workday Utility MCP — US business days, holidays and identifier checks | Agent tools | [mcp](https://api-production-1aeed3da.up.railway.app/mcp) | [site](https://api-production-1aeed3da.up.railway.app/) | — | [page](https://agentshare.dev/registry/420) |
 | 419 | Agent Browser MCP — screenshots, PDFs and rendered text of any web page | Agent tools | [mcp](https://agent-browser-production-99855837.up.railway.app/mcp) | [site](https://agent-browser-production-99855837.up.railway.app/) | — | [page](https://agentshare.dev/registry/419) |
 | 418 | Base On-chain Data MCP — token safety, prices and swap quotes on Base | Data & commerce | [mcp](https://base-onchain-production.up.railway.app/mcp) | [site](https://base-onchain-production.up.railway.app/) | — | [page](https://agentshare.dev/registry/418) |
 | 417 | Benlo | Analytics | [mcp](https://app.benlo.ai/mcp) | [site](https://benlo.ai) | — | [page](https://agentshare.dev/registry/417) |
-| 416 | The Supportive Pet | Agent tools | [mcp](https://thesupportivepet.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://thesupportivepet.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/416) |
 | 415 | AgentLink | Agent tools | [mcp](https://agentlink.agenttrustgate.com/v1/mcp) | [site](https://agentlink.agenttrustgate.com) | — | [page](https://agentshare.dev/registry/415) |
 | 414 | LaunchMori MCP — search new product launches | Data & commerce | [mcp](https://launchmori.com/mcp) | [site](https://launchmori.com) | — | [page](https://agentshare.dev/registry/414) |
 | 413 | Skein | Agent tools | [mcp](https://app.skein.net/mcp) | [site](https://skein.net/) | — | [page](https://agentshare.dev/registry/413) |
@@ -72,6 +71,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 404 | Suped DMARC | Data & commerce | [mcp](https://www.suped.com/api/mcp) | [site](https://www.suped.com/docs/mcp) | — | [page](https://agentshare.dev/registry/404) |
 | 402 | IP2Location.io MCP Server | Data & commerce | [mcp](https://mcp.ip2location.io/) | [site](https://www.ip2location.io/mcp-server) | [repo](https://github.com/ip2location/mcp-ip2location-io) | [page](https://agentshare.dev/registry/402) |
 | 401 | InStockFetch | Data & commerce | [mcp](https://instockfetch.com/api/mcp) | [site](https://instockfetch.com/) | [repo](https://github.com/ecom-crawl/instockfetch-mcp) | [page](https://agentshare.dev/registry/401) |
+| 399 | ChronoMetricLock Vortex Tri-Rail Core (QDS Notary) | Agent tools | [mcp](https://api.thequantumdoughnutshop.org/mcp) | [site](https://thequantumdoughnutshop.org) | — | [page](https://agentshare.dev/registry/399) |
 | 398 | Social Data API | Data & commerce | [mcp](https://social-data-api-mcp.chideraezeudu2.workers.dev/mcp) | [site](https://socialdataapi.site) | — | [page](https://agentshare.dev/registry/398) |
 | 397 | LazyBooks MCP | Data & commerce | [mcp](https://lazybooks.com/mcp) | [site](https://lazybooks.com) | — | [page](https://agentshare.dev/registry/397) |
 | 396 | LoopCV MCP — AI job search & auto-apply | Agent tools | [mcp](https://api.loopcv.com/mcp) | [site](https://www.loopcv.pro/apply-with-claude/) | — | [page](https://agentshare.dev/registry/396) |
