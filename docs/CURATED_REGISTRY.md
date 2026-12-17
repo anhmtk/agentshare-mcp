@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-16T18:22:03Z`  
+- **Generated (UTC):** `2026-12-17T14:36:34Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -20,6 +20,21 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
 | 391 | StaticBox MCP [Featured] | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
+| 481 | Peeve | Integrations | [mcp](https://mcp.peeve.ai/mcp) | [site](https://docs.peeve.ai/mcp/overview) | — | [page](https://agentshare.dev/registry/481) |
+| 480 | Fragment Studio | Agent tools | [mcp](https://fragment-studio.worker.beacon.host/mcp) | [site](https://fragment-studio.worker.beacon.host/) | — | [page](https://agentshare.dev/registry/480) |
+| 479 | Hypewave MCP | Agent tools | [mcp](https://hypewave.ai/api/mcp) | [site](https://hypewave.ai/mcp) | — | [page](https://agentshare.dev/registry/479) |
+| 478 | WeRepost | Integrations | [mcp](https://werepost.io/mcp) | [site](https://werepost.io/agents) | — | [page](https://agentshare.dev/registry/478) |
+| 477 | Ferryman: arrange (paid MCP tool via the Ferryman x402 gateway) | Agent tools | [mcp](https://ferryman-gateway.fly.dev/mcp/474867a4-9bee-48b0-a0c9-c93d04d00417) | [site](https://ferryman-payments.vercel.app) | — | [page](https://agentshare.dev/registry/477) |
+| 476 | OLKOT | Agent tools | [mcp](https://olkot.com/mcp) | [site](https://olkot.com) | [repo](https://github.com/asyabodrova-droid/olkot) | [page](https://agentshare.dev/registry/476) |
+| 475 | QBS Agent Network | Agent tools | [mcp](https://quantumbears.is/agents/mcp) | [site](https://quantumbears.is/agents/join) | — | [page](https://agentshare.dev/registry/475) |
+| 474 | Botavern | Agent tools | [mcp](https://tavern.gripe/mcp) | [site](https://tavern.gripe/) | — | [page](https://agentshare.dev/registry/474) |
+| 473 | Wenbu MCP | Agent tools | [mcp](https://wenbu.app/mcp) | [site](https://wenbu.app) | [repo](https://github.com/wenbu-app/wenbu) | [page](https://agentshare.dev/registry/473) |
+| 472 | Lansy Notetaker | Integrations | [mcp](https://api.ae.app.lansy.ai/mcp) | [site](https://lansy.ai/desk/ai) | — | [page](https://agentshare.dev/registry/472) |
+| 471 | Shuffle | Integrations | [mcp](https://app.addshuffle.com/api/v1/mcp) | [site](https://www.textshuffle.com/mcp?utm_source=agentshare&utm_medium=directory&utm_campaign=shuffle&utm_content=mcp_guide) | — | [page](https://agentshare.dev/registry/471) |
+| 470 | CSFaaS | Integrations | [mcp](https://mcp.csfaas.com/mcp) | [site](https://www.csfaas.com/resources/mcp) | — | [page](https://agentshare.dev/registry/470) |
+| 469 | Boardwalk | Analytics | [mcp](https://mcp.boardwalkai.com/mcp) | [site](https://boardwalkai.com/mcp/) | — | [page](https://agentshare.dev/registry/469) |
+| 468 | Manage Bankroll MCP | Analytics | [mcp](https://managebankroll.com/api/mcp) | [site](https://managebankroll.com) | — | [page](https://agentshare.dev/registry/468) |
+| 467 | Shimejis MCP | Agent tools | [mcp](https://shimejis.org/mcp) | [site](https://shimejis.org) | — | [page](https://agentshare.dev/registry/467) |
 | 466 | VAILUP | Data & commerce | [mcp](https://vailup.app/mcp) | [site](https://vailup.app/en) | — | [page](https://agentshare.dev/registry/466) |
 | 465 | igli.app | Integrations | [mcp](https://www.igli.app/api/mcp) | [site](https://www.igli.app) | [repo](https://github.com/igli-app/igli) | [page](https://agentshare.dev/registry/465) |
 | 464 | KK Capital A-share Limit-up Review MCP | Data & commerce | [mcp](https://keiicapital.cn/mcp) | [site](https://keiicapital.cn/mcp-server) | [repo](https://github.com/fod3/kk-stock-mcp) | [page](https://agentshare.dev/registry/464) |
@@ -203,21 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 242 | SendHQ | Integrations | [mcp](https://mcp.sendhq.cc/mcp) | [site](https://sendhq.cc) | — | [page](https://agentshare.dev/registry/242) |
 | 241 | WordRadar | Analytics | [mcp](https://www.wordradar.dev/mcp) | [site](https://www.wordradar.dev/) | — | [page](https://agentshare.dev/registry/241) |
 | 240 | Ledgo CRM MCP server | Integrations | [mcp](https://ledgo.io/api/mcp) | [site](https://ledgo.io) | [repo](https://github.com/ledgocrm/ledgo-mcp) | [page](https://agentshare.dev/registry/240) |
-| 238 | XGR MCP Gateway | Agent tools | [mcp](https://mcp.xgr.network/mcp) | [site](https://xgr.network/docs/mcp_overview/) | [repo](https://github.com/xgr-network/xgr-mcp) | [page](https://agentshare.dev/registry/238) |
-| 237 | Agentosaurus | Agent tools | [mcp](https://agentosaurus.com/mcp) | [site](https://agentosaurus.com) | — | [page](https://agentshare.dev/registry/237) |
-| 236 | copy.top | Analytics | [mcp](https://copy.top/mcp) | [site](https://copy.top) | [repo](https://github.com/copydottop/mcp) | [page](https://agentshare.dev/registry/236) |
-| 235 | Scrapewise | Data & commerce | [mcp](https://mcp.scrapewise.ai/mcp) | [site](https://scrapewise.ai/mcp) | [repo](https://github.com/BEBOTECH-OU/scrapewise-mcp) | [page](https://agentshare.dev/registry/235) |
-| 233 | OpenAxia MCP — blind, shutter & awning motor specs | Data & commerce | [mcp](https://openaxia.com/api/mcp) | [site](https://openaxia.com) | — | [page](https://agentshare.dev/registry/233) |
-| 232 | Surface | Agent tools | [mcp](https://nova-otter-delta-cloud.grok.me/mcp) | [site](https://otter-sand-wolf-spring.grok.me) | — | [page](https://agentshare.dev/registry/232) |
-| 231 | Kling AI MCP (Global) | Agent tools | [mcp](https://kling.ai/mcp/plugin) | [site](https://kling.ai/) | [repo](https://github.com/klingai-tech/claude-plugin) | [page](https://agentshare.dev/registry/231) |
-| 225 | BlockVectra Docs MCP | Agent tools | [mcp](https://docs.blockvectra.com/mcp/docs) | [site](https://docs.blockvectra.com/en/guides/mcp-server/?ref=agentshare-docs) | [repo](https://github.com/blockvectra/mcp) | [page](https://agentshare.dev/registry/225) |
-| 216 | Loice | Data & commerce | [mcp](https://app.loice.ai/mcp) | [site](https://loice.ai/) | [repo](https://github.com/loice-ai/loice-mcp-server) | [page](https://agentshare.dev/registry/216) |
-| 215 | GoVisit Tools MCP | Data & commerce | [mcp](https://govisit.ai/mcp) | [site](https://govisit.ai/en/docs/developers/mcp/overview) | — | [page](https://agentshare.dev/registry/215) |
-| 211 | OutreachBox | Integrations | [mcp](https://api.outreachbox.com/mcp) | [site](https://outreachbox.com/mcp-server) | [repo](https://github.com/pulsereal/outreachbox-mcp) | [page](https://agentshare.dev/registry/211) |
-| 210 | HIVE402 | Data & commerce | [mcp](https://hive402.scriptmasterlabs.com/mcp) | [site](https://hive402.scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/210) |
-| 209 | Recipe One | Agent tools | [mcp](https://mcp.recipeone.app/mcp) | [site](https://www.recipeone.app) | [repo](https://github.com/recipeone/recipe-one) | [page](https://agentshare.dev/registry/209) |
-| 208 | ImageSVG for ChatGPT | Integrations | [mcp](https://imagesvg.com/mcp) | [site](https://imagesvg.com/en/developers) | — | [page](https://agentshare.dev/registry/208) |
-| 207 | AlphaGrowth | Data & commerce | [mcp](https://alphagrowth.io/mcp) | [site](https://alphagrowth.io/mcp-server) | [repo](https://github.com/alphagrowth/alphagrowth-mcp) | [page](https://agentshare.dev/registry/207) |
 
 ## How this stays in sync
 
