@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-17T14:36:34Z`  
+- **Generated (UTC):** `2026-12-18T14:23:12Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,7 +19,19 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
-| 391 | StaticBox MCP [Featured] | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
+| 391 | StaticBox MCP | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
+| 493 | Vestigee Family Records | Data & commerce | [mcp](https://www.vestigee.com/api/mcp) | [site](https://www.vestigee.com) | [repo](https://github.com/joinfamilytree/vestigee-mcp) | [page](https://agentshare.dev/registry/493) |
+| 492 | MapMyApp.ai Control Plane | Agent tools | [mcp](https://beta.mapmyapp.ai/api/mcp) | [site](https://mapmyapp.ai) | [repo](https://github.com/Briver59/mapmyapp-control-plane) | [page](https://agentshare.dev/registry/492) |
+| 491 | Nansen MCP | Analytics | [mcp](https://mcp.nansen.ai/ra/mcp) | [site](https://docs.nansen.ai/mcp/overview) | — | [page](https://agentshare.dev/registry/491) |
+| 490 | Qodnai x402 Security Intelligence API | Agent tools | [mcp](https://x402.qodn.site/mcp) | [site](https://x402.qodn.site) | [repo](https://github.com/madele00000-commits/x402-paid-api) | [page](https://agentshare.dev/registry/490) |
+| 489 | Dryvn Pro | Integrations | [mcp](https://api.dryvn.ca/mcp) | [site](https://dryvn.ca/) | [repo](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) | [page](https://agentshare.dev/registry/489) |
+| 488 | heartwood-agent-utils | Agent tools | [mcp](https://heartwood-agent-utils.g7rgjskkw6.workers.dev/mcp) | — | [repo](https://github.com/heart100313-glitch/heartwood-agent-utils) | [page](https://agentshare.dev/registry/488) |
+| 487 | Kerox MCP | Agent tools | [mcp](https://kerox.ai/mcp) | [site](https://kerox.ai) | — | [page](https://agentshare.dev/registry/487) |
+| 486 | ioSENTRIX | Agent tools | [mcp](https://iosentrix.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://iosentrix.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/486) |
+| 485 | PinguProxy MCP: residential proxies and web scraping for agents | Data & commerce | [mcp](https://api.pinguproxy.com/mcp) | [site](https://pinguproxy.com) | — | [page](https://agentshare.dev/registry/485) |
+| 484 | copy.mom prompt library | Agent tools | [mcp](https://copy.mom/api/mcp) | [site](https://copy.mom) | — | [page](https://agentshare.dev/registry/484) |
+| 483 | Firefly | Data & commerce | [mcp](https://fireflyai.xyz/mcp) | [site](https://fireflyai.xyz/en.html) | — | [page](https://agentshare.dev/registry/483) |
+| 482 | Clinch | Integrations | [mcp](https://api.incubator.blynkai.app/v1/clinch/mcp) | [site](https://clinch.blynkai.app/) | — | [page](https://agentshare.dev/registry/482) |
 | 481 | Peeve | Integrations | [mcp](https://mcp.peeve.ai/mcp) | [site](https://docs.peeve.ai/mcp/overview) | — | [page](https://agentshare.dev/registry/481) |
 | 480 | Fragment Studio | Agent tools | [mcp](https://fragment-studio.worker.beacon.host/mcp) | [site](https://fragment-studio.worker.beacon.host/) | — | [page](https://agentshare.dev/registry/480) |
 | 479 | Hypewave MCP | Agent tools | [mcp](https://hypewave.ai/api/mcp) | [site](https://hypewave.ai/mcp) | — | [page](https://agentshare.dev/registry/479) |
@@ -206,18 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 254 | BRAINIAC Claims Assist | Agent tools | [mcp](https://www.brainiac.software/mcp/claims) | [site](https://www.brainiac.software/api/claims) | — | [page](https://agentshare.dev/registry/254) |
 | 253 | BRAINIAC Prevailing Wage | Agent tools | [mcp](https://www.brainiac.software/mcp/prevailing-wage) | [site](https://www.brainiac.software/api/prevailing-wage) | — | [page](https://agentshare.dev/registry/253) |
 | 252 | BRAINIAC OFAC & UK Sanctions Screening | Agent tools | [mcp](https://www.brainiac.software/mcp/exclusion) | [site](https://www.brainiac.software) | — | [page](https://agentshare.dev/registry/252) |
-| 251 | SwapGate | Data & commerce | [mcp](https://sml-swapgate.timothy-walton45.workers.dev/mcp) | [site](https://scriptmasterlabs.com/swapgate) | — | [page](https://agentshare.dev/registry/251) |
-| 250 | BRAINIAC Cybersecurity & CVE Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/cybersecurity-intelligence) | [site](https://www.brainiac.software/api/cybersecurity-intelligence) | — | [page](https://agentshare.dev/registry/250) |
-| 249 | BRAINIAC Wallet Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/wallet-intelligence) | [site](https://www.brainiac.software/api/wallet-intelligence) | — | [page](https://agentshare.dev/registry/249) |
-| 248 | BRAINIAC Token Security & Risk Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/token-security) | [site](https://www.brainiac.software/api/token-security) | — | [page](https://agentshare.dev/registry/248) |
-| 247 | BRAINIAC API Catalog MCP | Agent tools | [mcp](https://www.brainiac.software/mcp) | [site](https://www.brainiac.software) | — | [page](https://agentshare.dev/registry/247) |
-| 246 | Live Face Swap MCP | Integrations | [mcp](https://live-face-swap.net/api/mcp) | [site](https://live-face-swap.net/mcp) | — | [page](https://agentshare.dev/registry/246) |
-| 245 | EveryInfra MCP Server | Data & commerce | [mcp](https://api.everyinfra.com/mcp) | [site](https://everyinfra.com/en/mcp-server) | [repo](https://github.com/everyinfra/everyinfra-agent-plugins) | [page](https://agentshare.dev/registry/245) |
-| 244 | Wavegrain | Agent tools | [mcp](https://wavegrain.com/api/mcp) | [site](https://wavegrain.com/mcp?utm_source=agentshare) | [repo](https://github.com/wavegrain/wavegrain-mcp) | [page](https://agentshare.dev/registry/244) |
-| 243 | StalkChain Data | Analytics | [mcp](https://data.stalkchain.com/mcp/directory) | [site](https://data.stalkchain.com/) | [repo](https://github.com/StalkChain/fomo-mcp-api) | [page](https://agentshare.dev/registry/243) |
-| 242 | SendHQ | Integrations | [mcp](https://mcp.sendhq.cc/mcp) | [site](https://sendhq.cc) | — | [page](https://agentshare.dev/registry/242) |
-| 241 | WordRadar | Analytics | [mcp](https://www.wordradar.dev/mcp) | [site](https://www.wordradar.dev/) | — | [page](https://agentshare.dev/registry/241) |
-| 240 | Ledgo CRM MCP server | Integrations | [mcp](https://ledgo.io/api/mcp) | [site](https://ledgo.io) | [repo](https://github.com/ledgocrm/ledgo-mcp) | [page](https://agentshare.dev/registry/240) |
 
 ## How this stays in sync
 
