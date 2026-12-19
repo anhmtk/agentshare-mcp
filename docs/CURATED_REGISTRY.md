@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-18T14:23:12Z`  
+- **Generated (UTC):** `2026-12-19T13:34:48Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,15 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 502 | HandleHaul | Analytics | [mcp](https://api.handlehaul.com/mcp) | [site](https://handlehaul.com) | [repo](https://github.com/handlehaul/handlehaul-mcp) | [page](https://agentshare.dev/registry/502) |
+| 501 | Kavel | Agent tools | [mcp](https://www.kavel.ai/api/mcp) | [site](https://www.kavel.ai/) | [repo](https://github.com/CodeByJJ/animate-photos-mcp-studio) | [page](https://agentshare.dev/registry/501) |
+| 500 | Veida AI Image & MCP Server | Agent tools | [mcp](https://veida.ai/api/mcp) | [site](https://veida.ai/image/ai-flyer-generator) | [repo](https://github.com/Kirandai/veida-mcp-bridge) | [page](https://agentshare.dev/registry/500) |
+| 499 | AnimGen MCP — 2D game animation from character art | Agent tools | [mcp](https://api.animgen.com/mcp) | [site](https://animgen.com/developers) | — | [page](https://agentshare.dev/registry/499) |
+| 498 | PerpMeter | Data & commerce | [mcp](https://perpmeter.com/mcp) | [site](https://perpmeter.com) | — | [page](https://agentshare.dev/registry/498) |
+| 497 | ValorBrain | Agent tools | [mcp](https://mcpbrain.valor.digital/mcp) | [site](https://valorbrain.com.br/?utm_source=agentshare&utm_medium=diretorio&utm_campaign=autoridade) | [repo](https://github.com/ValorBrain/valorbrain-cli) | [page](https://agentshare.dev/registry/497) |
+| 496 | Financial Sales Insider Tax Help | Data & commerce | [mcp](https://www.financialsalesinsider.com/mcp) | [site](https://www.financialsalesinsider.com/mcp-server) | [repo](https://github.com/rippajohn/financial-sales-insider-mcp) | [page](https://agentshare.dev/registry/496) |
+| 495 | Maestro B2B Ad Library | Data & commerce | [mcp](https://library.maestrogtm.com/mcp) | [site](https://maestrogtm.com/b2b-ad-library/) | — | [page](https://agentshare.dev/registry/495) |
+| 494 | Temp Mail Agency MCP — disposable email inboxes | Integrations | [mcp](https://temp-mail.agency/mcp) | [site](https://temp-mail.agency) | — | [page](https://agentshare.dev/registry/494) |
 | 391 | StaticBox MCP | Agent tools | [mcp](https://staticbox.co/mcp) | [site](https://staticbox.co/start?ref=agentshare_registry#first-check-prompt) | [repo](https://github.com/staticbox-co/staticbox) | [page](https://agentshare.dev/registry/391) |
 | 493 | Vestigee Family Records | Data & commerce | [mcp](https://www.vestigee.com/api/mcp) | [site](https://www.vestigee.com) | [repo](https://github.com/joinfamilytree/vestigee-mcp) | [page](https://agentshare.dev/registry/493) |
 | 492 | MapMyApp.ai Control Plane | Agent tools | [mcp](https://beta.mapmyapp.ai/api/mcp) | [site](https://mapmyapp.ai) | [repo](https://github.com/Briver59/mapmyapp-control-plane) | [page](https://agentshare.dev/registry/492) |
@@ -209,15 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 263 | BRAINIAC Threat Intelligence & Public Signals | Agent tools | [mcp](https://www.brainiac.software/mcp/threat-intelligence) | [site](https://www.brainiac.software/api/threat-intelligence) | — | [page](https://agentshare.dev/registry/263) |
 | 262 | BRAINIAC Payload Safety & Architecture Control Checks | Agent tools | [mcp](https://www.brainiac.software/mcp/security) | [site](https://www.brainiac.software/api/security) | — | [page](https://agentshare.dev/registry/262) |
 | 261 | BRAINIAC SOAP Security | Agent tools | [mcp](https://www.brainiac.software/mcp/soap-security) | [site](https://www.brainiac.software/api/soap-security) | — | [page](https://agentshare.dev/registry/261) |
-| 260 | BRAINIAC Official Property & Energy Lookups | Agent tools | [mcp](https://www.brainiac.software/mcp/property-official) | [site](https://www.brainiac.software/api/property-official) | — | [page](https://agentshare.dev/registry/260) |
-| 259 | BRAINIAC Pay, Tax & Employment Calendars | Agent tools | [mcp](https://www.brainiac.software/mcp/labour-tax) | [site](https://www.brainiac.software/api/labour-tax) | — | [page](https://agentshare.dev/registry/259) |
-| 258 | BRAINIAC Company Registries & Supervision | Agent tools | [mcp](https://www.brainiac.software/mcp/registry-intelligence) | [site](https://www.brainiac.software/api/registry-intelligence) | — | [page](https://agentshare.dev/registry/258) |
-| 257 | BRAINIAC Regulatory Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/regulatory-intelligence) | [site](https://www.brainiac.software/api/regulatory-intelligence) | — | [page](https://agentshare.dev/registry/257) |
-| 256 | BRAINIAC Privacy Operations | Agent tools | [mcp](https://www.brainiac.software/mcp/privacy-operations) | [site](https://www.brainiac.software/api/privacy-operations) | — | [page](https://agentshare.dev/registry/256) |
-| 255 | BRAINIAC Vendor & Contractor Compliance | Agent tools | [mcp](https://www.brainiac.software/mcp/vendor-compliance) | [site](https://www.brainiac.software/api/vendor-compliance) | — | [page](https://agentshare.dev/registry/255) |
-| 254 | BRAINIAC Claims Assist | Agent tools | [mcp](https://www.brainiac.software/mcp/claims) | [site](https://www.brainiac.software/api/claims) | — | [page](https://agentshare.dev/registry/254) |
-| 253 | BRAINIAC Prevailing Wage | Agent tools | [mcp](https://www.brainiac.software/mcp/prevailing-wage) | [site](https://www.brainiac.software/api/prevailing-wage) | — | [page](https://agentshare.dev/registry/253) |
-| 252 | BRAINIAC OFAC & UK Sanctions Screening | Agent tools | [mcp](https://www.brainiac.software/mcp/exclusion) | [site](https://www.brainiac.software) | — | [page](https://agentshare.dev/registry/252) |
 
 ## How this stays in sync
 
