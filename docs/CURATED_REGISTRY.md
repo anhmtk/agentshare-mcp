@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-20T13:46:24Z`  
+- **Generated (UTC):** `2026-12-21T17:12:12Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,18 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 525 | Plutomis | Integrations | [mcp](https://mcp.plutomis.com/mcp) | [site](https://plutomis.com) | — | [page](https://agentshare.dev/registry/525) |
+| 524 | SiftingIO MCP: Market Data | Data & commerce | [mcp](https://x402.sifting.io/mcp) | [site](https://x402.sifting.io/llms.txt) | — | [page](https://agentshare.dev/registry/524) |
+| 523 | HutchDB | Data & commerce | [mcp](https://app.hutchdb.com/api/mcp) | [site](https://hutchdb.com) | [repo](https://github.com/ExpeditedProjects/hutchdb) | [page](https://agentshare.dev/registry/523) |
+| 522 | AI K-Stock Data (aikstockdata) | Data & commerce | [mcp](https://mcp.aikstockdata.com/mcp) | [site](https://aikstockdata.com/en) | [repo](https://github.com/na77tech-creator/aikstockdata) | [page](https://agentshare.dev/registry/522) |
+| 521 | RelayMCP — Temporary Email | Agent tools | [mcp](https://www.relaymcp.net/api/mcp) | [site](https://www.relaymcp.net/mcp) | — | [page](https://agentshare.dev/registry/521) |
+| 520 | Verified Deadlines MCP — source-checked deadline search | Data & commerce | [mcp](https://epoch-current-verified-deadlines.mcpize.run) | [site](https://mcpize.com/mcp/epoch-current-verified-deadlines) | — | [page](https://agentshare.dev/registry/520) |
+| 519 | Ingeniería Luz Verde | Agent tools | [mcp](https://www.ingenierialuzverde.com/mcp/) | [site](https://www.ingenierialuzverde.com) | — | [page](https://agentshare.dev/registry/519) |
+| 518 | Subgrow | Integrations | [mcp](https://subgrow.ai/mcp) | [site](https://subgrow.ai) | — | [page](https://agentshare.dev/registry/518) |
+| 517 | AIVane AI automation | Agent tools | [mcp](https://app.aivane.net/mcp) | [site](https://aivane.net) | — | [page](https://agentshare.dev/registry/517) |
+| 516 | Which AI Sent MCP — AI visibility check | Analytics | [mcp](https://whichaisent.com/mcp) | [site](https://whichaisent.com/mcp/) | — | [page](https://agentshare.dev/registry/516) |
+| 515 | Bitpont MCP | Integrations | [mcp](https://www.bitpont.com/api/v1/mcp) | [site](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) | — | [page](https://agentshare.dev/registry/515) |
+| 514 | Bits & Bobbers | Agent tools | [mcp](https://bitsandbobbers.com/mcp) | [site](https://bitsandbobbers.com) | — | [page](https://agentshare.dev/registry/514) |
 | 513 | RPG AI Selfie MCP — Fantasy RPG portrait generation | Agent tools | [mcp](https://rpgaiselfie.com/mcp) | [site](https://rpgaiselfie.com) | [repo](https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp) | [page](https://agentshare.dev/registry/513) |
 | 512 | TuneSizzle MCP — AI song & music video creation | Agent tools | [mcp](https://tunesizzle.com/mcp) | [site](https://tunesizzle.com) | [repo](https://github.com/PeacekeeperMCP/tunesizzle-mcp) | [page](https://agentshare.dev/registry/512) |
 | 511 | CyberStory AI MCP — Interactive fiction authoring & discovery | Agent tools | [mcp](https://cyberstory.ai/mcp) | [site](https://cyberstory.ai) | [repo](https://github.com/PeacekeeperMCP/cyberstory-ai-mcp) | [page](https://agentshare.dev/registry/511) |
@@ -46,7 +58,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 490 | Qodnai x402 Security Intelligence API | Agent tools | [mcp](https://x402.qodn.site/mcp) | [site](https://x402.qodn.site) | [repo](https://github.com/madele00000-commits/x402-paid-api) | [page](https://agentshare.dev/registry/490) |
 | 489 | Dryvn Pro | Integrations | [mcp](https://api.dryvn.ca/mcp) | [site](https://dryvn.ca/) | [repo](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) | [page](https://agentshare.dev/registry/489) |
 | 488 | heartwood-agent-utils | Agent tools | [mcp](https://heartwood-agent-utils.g7rgjskkw6.workers.dev/mcp) | — | [repo](https://github.com/heart100313-glitch/heartwood-agent-utils) | [page](https://agentshare.dev/registry/488) |
-| 487 | Kerox MCP | Agent tools | [mcp](https://kerox.ai/mcp) | [site](https://kerox.ai) | — | [page](https://agentshare.dev/registry/487) |
 | 485 | PinguProxy MCP: residential proxies and web scraping for agents | Data & commerce | [mcp](https://api.pinguproxy.com/mcp) | [site](https://pinguproxy.com) | — | [page](https://agentshare.dev/registry/485) |
 | 484 | copy.mom prompt library | Agent tools | [mcp](https://copy.mom/api/mcp) | [site](https://copy.mom) | — | [page](https://agentshare.dev/registry/484) |
 | 483 | Firefly | Data & commerce | [mcp](https://fireflyai.xyz/mcp) | [site](https://fireflyai.xyz/en.html) | — | [page](https://agentshare.dev/registry/483) |
@@ -207,17 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 284 | Token Verdict | Data & commerce | [mcp](https://token-verdict.scriptmasterlabs.com/mcp) | [site](https://token-verdict.scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/284) |
 | 283 | BRAINIAC Equity Analytics | Agent tools | [mcp](https://www.brainiac.software/mcp/equity-analytics) | [site](https://www.brainiac.software/api/equity-analytics) | — | [page](https://agentshare.dev/registry/283) |
 | 282 | BRAINIAC Bank Account Identifiers & Payment Files | Agent tools | [mcp](https://www.brainiac.software/mcp/bank-payments) | [site](https://www.brainiac.software/api/bank-payments) | — | [page](https://agentshare.dev/registry/282) |
-| 281 | BRAINIAC Financial Schedule & Credit Calculations | Agent tools | [mcp](https://www.brainiac.software/mcp/fintech) | [site](https://www.brainiac.software/api/fintech) | — | [page](https://agentshare.dev/registry/281) |
-| 280 | BRAINIAC Energy Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/energy-intelligence) | [site](https://www.brainiac.software/api/energy-intelligence) | — | [page](https://agentshare.dev/registry/280) |
-| 279 | BRAINIAC Data Quality Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/data-quality) | [site](https://www.brainiac.software/api/data-quality) | — | [page](https://agentshare.dev/registry/279) |
-| 278 | BRAINIAC CRM Data Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/crm-intelligence) | [site](https://www.brainiac.software/api/crm-intelligence) | — | [page](https://agentshare.dev/registry/278) |
-| 277 | BRAINIAC Content & Keyword Analytics | Agent tools | [mcp](https://www.brainiac.software/mcp/seo-content) | [site](https://www.brainiac.software/api/seo-content) | — | [page](https://agentshare.dev/registry/277) |
-| 276 | BRAINIAC Web & Page Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/web-intelligence) | [site](https://www.brainiac.software/api/web-intelligence) | — | [page](https://agentshare.dev/registry/276) |
-| 275 | BRAINIAC Indirect Tax Calculations | Agent tools | [mcp](https://www.brainiac.software/mcp/indirect-tax) | [site](https://www.brainiac.software/api/indirect-tax) | — | [page](https://agentshare.dev/registry/275) |
-| 274 | BRAINIAC Procurement Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/procurement-intelligence) | [site](https://www.brainiac.software/api/procurement-intelligence) | — | [page](https://agentshare.dev/registry/274) |
-| 273 | BRAINIAC Crypto Tax Computation | Agent tools | [mcp](https://www.brainiac.software/mcp/crypto-tax) | [site](https://www.brainiac.software/api/crypto-tax) | — | [page](https://agentshare.dev/registry/273) |
-| 272 | BRAINIAC DeFi Intelligence | Agent tools | [mcp](https://www.brainiac.software/mcp/defi-intelligence) | [site](https://www.brainiac.software/api/defi-intelligence) | — | [page](https://agentshare.dev/registry/272) |
-| 271 | BRAINIAC Tokenomics | Agent tools | [mcp](https://www.brainiac.software/mcp/tokenomics) | [site](https://www.brainiac.software/api/tokenomics) | — | [page](https://agentshare.dev/registry/271) |
 
 ## How this stays in sync
 
