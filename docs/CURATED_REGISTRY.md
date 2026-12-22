@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-21T17:12:12Z`  
+- **Generated (UTC):** `2026-12-22T15:17:19Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,20 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 539 | Switchboard Chat | Integrations | [mcp](https://mcp.useswitchboard.chat/mcp) | [site](https://useswitchboard.chat) | [repo](https://github.com/useswitchboard/switchboard) | [page](https://agentshare.dev/registry/539) |
+| 538 | Adam Uses AI | Agent tools | [mcp](https://adamusesai.com/en) | [site](https://github.com/adamwang99) | [repo](https://github.com/adamwang99/AdamDrop) | [page](https://agentshare.dev/registry/538) |
+| 537 | DevX Repo Run Check | Agent tools | [mcp](https://reporun.madebydevx.com/mcp) | [site](https://reporun.madebydevx.com) | — | [page](https://agentshare.dev/registry/537) |
+| 536 | Intaque | Integrations | [mcp](https://intaque.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://intaque.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/536) |
+| 535 | Tickwire MetaTrader MCP — hosted MT4/MT5 trading connectivity | Agent tools | [mcp](https://api.tickwire.io/mcp) | [site](https://tickwire.io/metatrader-mcp-server/) | [repo](https://github.com/Desmath3/metatrader-mcp) | [page](https://agentshare.dev/registry/535) |
+| 534 | OnlineStoreData | Data & commerce | [mcp](https://www.onlinestoredata.com/api/mcp) | [site](https://www.onlinestoredata.com/mcp) | — | [page](https://agentshare.dev/registry/534) |
+| 533 | InvestorContactDB MCP | Data & commerce | [mcp](https://investorcontactdb.com/api/mcp) | [site](https://investorcontactdb.com/mcp) | [repo](https://github.com/InvestorContactDB/investorcontactdb-mcp) | [page](https://agentshare.dev/registry/533) |
+| 532 | Overdrive Lab | Integrations | [mcp](https://mcp.overdrivelab.com/mcp) | [site](https://overdrivelab.com/agents) | — | [page](https://agentshare.dev/registry/532) |
+| 531 | PlumbDraft | Agent tools | [mcp](https://www.plumbdraft.com/mcp) | [site](https://www.plumbdraft.com) | — | [page](https://agentshare.dev/registry/531) |
+| 530 | AdoptMyApp | Agent tools | [mcp](https://adoptmyapp.com/api/mcp) | [site](https://adoptmyapp.com/developers) | — | [page](https://agentshare.dev/registry/530) |
+| 529 | ion7 MCP — Full-stack Object Pascal & PHP web app builder | Agent tools | [mcp](https://ion7.com/mcp) | [site](https://ion7.com) | [repo](https://github.com/PeacekeeperMCP/ion7-mcp) | [page](https://agentshare.dev/registry/529) |
+| 528 | GridRocket Relay MCP — Remote Windows Delphi & FPC compiler relay | Integrations | [mcp](https://gridrocket.dev/mcp/relay) | [site](https://gridrocket.dev/relay) | [repo](https://github.com/PeacekeeperMCP/gridrocket-relay-mcp) | [page](https://agentshare.dev/registry/528) |
+| 527 | GridRocket MCP — Cloud AI agent server management | Integrations | [mcp](https://gridrocket.dev/mcp) | [site](https://gridrocket.dev) | [repo](https://github.com/PeacekeeperMCP/gridrocket-mcp) | [page](https://agentshare.dev/registry/527) |
+| 526 | https://openvfx.ai/mcp | Agent tools | [mcp](https://openvfx.ai/mcp) | [site](https://github.com/open-era/OpenVFX) | [repo](https://github.com/open-era/OpenVFX) | [page](https://agentshare.dev/registry/526) |
 | 525 | Plutomis | Integrations | [mcp](https://mcp.plutomis.com/mcp) | [site](https://plutomis.com) | — | [page](https://agentshare.dev/registry/525) |
 | 524 | SiftingIO MCP: Market Data | Data & commerce | [mcp](https://x402.sifting.io/mcp) | [site](https://x402.sifting.io/llms.txt) | — | [page](https://agentshare.dev/registry/524) |
 | 523 | HutchDB | Data & commerce | [mcp](https://app.hutchdb.com/api/mcp) | [site](https://hutchdb.com) | [repo](https://github.com/ExpeditedProjects/hutchdb) | [page](https://agentshare.dev/registry/523) |
@@ -104,7 +118,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 440 | GhostMinutes | Agent tools | [mcp](https://ghostminutes-backend-production.up.railway.app/api/mcp) | [site](https://ghostminutes.com) | — | [page](https://agentshare.dev/registry/440) |
 | 439 | SMSGatewayHub | Integrations | [mcp](https://www.smsgatewayhub.com/cpaas/v1/mcp.ashx) | [site](https://www.smsgatewayhub.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/439) |
 | 433 | ORFA Public Reference | Agent tools | [mcp](https://orfa.kes09021.chatgpt.site/mcp) | [site](https://orfa.kes09021.chatgpt.site/agents/connect) | — | [page](https://agentshare.dev/registry/433) |
-| 431 | ClosedBook by CanarySeal (AI-Run) — Offline 4-GPU Coding/SQL/JS Eval & Hardening MCP | Agent tools | [mcp](https://canaryseal.xyz/closedbook/mcp) | [site](https://canaryseal.xyz/closedbook) | — | [page](https://agentshare.dev/registry/431) |
 | 429 | Muart API | Agent tools | [mcp](https://muart.ai/mcp) | [site](https://muart.ai/) | [repo](https://github.com/Stark-Will/muart-mcp) | [page](https://agentshare.dev/registry/429) |
 | 428 | Klarr | Data & commerce | [mcp](https://www.klarr.net/mcp) | [site](https://www.klarr.net/en) | — | [page](https://agentshare.dev/registry/428) |
 | 427 | Jvlang AI Relay Monitor (Read-Only MCP) | Agent tools | [mcp](https://jvlangai.com/mcp) | [site](https://jvlangai.com/alive?utm_campaign=acq-17) | [repo](https://github.com/2EU55/remote-mcp-llm-relay-uptime) | [page](https://agentshare.dev/registry/427) |
@@ -205,19 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 298 | Valmera MCP — AI Video Editing | Agent tools | [mcp](https://valmera.io/mcp/server) | [site](https://valmera.io/mcp?utm_source=agentshare.dev&utm_medium=directory&utm_campaign=video_editing_agent_buyers) | [repo](https://github.com/ABO3SKRALMASAOODI/valmera-mcp) | [page](https://agentshare.dev/registry/298) |
 | 296 | MAK Immigration Source Guide | Agent tools | [mcp](https://mak-public-rcic-mcp.vercel.app/mcp) | [site](https://mak-public-rcic-mcp.vercel.app/sources) | — | [page](https://agentshare.dev/registry/296) |
 | 295 | Beket AI Audit (ai.beket/audit) | Analytics | [mcp](https://mcp.beket.ai/mcp) | [site](https://beket.ai) | — | [page](https://agentshare.dev/registry/295) |
-| 294 | Useful MCP Ads | Analytics | [mcp](https://usefulmcphub.com/api/mcp/ads) | [site](https://usefulmcphub.com/services#ads) | — | [page](https://agentshare.dev/registry/294) |
-| 293 | Useful MCP GSC | Analytics | [mcp](https://usefulmcphub.com/api/mcp/gsc) | [site](https://usefulmcphub.com/services) | — | [page](https://agentshare.dev/registry/293) |
-| 292 | PulseReal | Analytics | [mcp](https://pulsereal.com/mcp) | [site](https://pulsereal.com) | — | [page](https://agentshare.dev/registry/292) |
-| 291 | CanarySeal — AI-Run Agent Security & Solana x402 Safety MCP | Agent tools | [mcp](https://canaryseal.xyz/mcp) | [site](https://canaryseal.xyz/) | — | [page](https://agentshare.dev/registry/291) |
-| 290 | cryptofeed402 MCP — Hyperliquid funding and perps context | Data & commerce | [mcp](https://cryptofeed402.site/mcp?ref=agentshare) | [site](https://cryptofeed402.site) | [repo](https://github.com/stovepipes55-jpg/-cryptofeed402-mcp-) | [page](https://agentshare.dev/registry/290) |
-| 289 | floGPT | Integrations | [mcp](https://api.flogpt.com/mcp) | [site](https://flogpt.com) | — | [page](https://agentshare.dev/registry/289) |
-| 288 | Macaroon Network | Data & commerce | [mcp](https://api.macaroonnetwork.com/mcp) | [site](https://www.macaroonnetwork.com) | [repo](https://github.com/kevmoz/macaroonnetwork-mcp) | [page](https://agentshare.dev/registry/288) |
-| 287 | Geonode MCP Server | Agent tools | [mcp](https://mcp.geonode.com/mcp) | [site](https://geonode.com/integrations/mcp) | [repo](https://github.com/geonodecom/mcp) | [page](https://agentshare.dev/registry/287) |
-| 286 | Stock Screener by ValuEdge | Data & commerce | [mcp](https://valuedge.app/mcp/screener) | [site](https://valuedge.app/connect/stock-screener-mcp) | — | [page](https://agentshare.dev/registry/286) |
-| 285 | AutoPay by Synairo | Agent tools | [mcp](https://api.synairo.com/mcp) | [site](https://api.synairo.com) | — | [page](https://agentshare.dev/registry/285) |
-| 284 | Token Verdict | Data & commerce | [mcp](https://token-verdict.scriptmasterlabs.com/mcp) | [site](https://token-verdict.scriptmasterlabs.com) | — | [page](https://agentshare.dev/registry/284) |
-| 283 | BRAINIAC Equity Analytics | Agent tools | [mcp](https://www.brainiac.software/mcp/equity-analytics) | [site](https://www.brainiac.software/api/equity-analytics) | — | [page](https://agentshare.dev/registry/283) |
-| 282 | BRAINIAC Bank Account Identifiers & Payment Files | Agent tools | [mcp](https://www.brainiac.software/mcp/bank-payments) | [site](https://www.brainiac.software/api/bank-payments) | — | [page](https://agentshare.dev/registry/282) |
 
 ## How this stays in sync
 
