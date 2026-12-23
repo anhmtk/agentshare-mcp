@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-22T15:17:19Z`  
+- **Generated (UTC):** `2026-12-23T15:11:19Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,15 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 548 | Email Validation LLC | Integrations | [mcp](https://api.email-validation.org/mcp) | [site](https://email-validation.org/?ref=agentshare.dev) | — | [page](https://agentshare.dev/registry/548) |
+| 547 | Enji Guard | Agent tools | [mcp](https://guard.enji.ai/mcp) | [site](https://guard.enji.ai/mcp/) | — | [page](https://agentshare.dev/registry/547) |
+| 546 | within | Data & commerce | [mcp](https://shopwithin.co/mcp) | [site](https://shopwithin.co/agents) | [repo](https://github.com/startupbuilders777/within-mcp) | [page](https://agentshare.dev/registry/546) |
+| 545 | API.market MCP Gateway | Integrations | [mcp](https://api.market/api/mcp/gateway) | [site](https://api.market/mcp) | — | [page](https://agentshare.dev/registry/545) |
+| 544 | Capxule : Capsule AI | Agent tools | [mcp](https://capxule.ai/mcp) | [site](https://capxule.com) | [repo](https://github.com/Capxule/capxule-ai) | [page](https://agentshare.dev/registry/544) |
+| 543 | DeedArc MCP Server | Integrations | [mcp](https://mcp.deedarc.com/mcp) | [site](https://deedarc.com/mcp/) | — | [page](https://agentshare.dev/registry/543) |
+| 542 | Browz | Agent tools | [mcp](https://mcp.gobrowz.com/mcp) | [site](https://gobrowz.com/docs/ai-agents?ref=dir-agentshare) | [repo](https://github.com/GoBrowz/browz-agent-recipes) | [page](https://agentshare.dev/registry/542) |
+| 541 | Pulado Arcade Studio MCP — HTML5 arcade game designer & publisher | Agent tools | [mcp](https://www.pulado.com/mcp) | [site](https://www.pulado.com) | [repo](https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp) | [page](https://agentshare.dev/registry/541) |
+| 540 | INKEEK | Agent tools | [mcp](https://inkeek.com/mcp) | [site](https://inkeek.com) | — | [page](https://agentshare.dev/registry/540) |
 | 539 | Switchboard Chat | Integrations | [mcp](https://mcp.useswitchboard.chat/mcp) | [site](https://useswitchboard.chat) | [repo](https://github.com/useswitchboard/switchboard) | [page](https://agentshare.dev/registry/539) |
 | 538 | Adam Uses AI | Agent tools | [mcp](https://adamusesai.com/en) | [site](https://github.com/adamwang99) | [repo](https://github.com/adamwang99/AdamDrop) | [page](https://agentshare.dev/registry/538) |
 | 537 | DevX Repo Run Check | Agent tools | [mcp](https://reporun.madebydevx.com/mcp) | [site](https://reporun.madebydevx.com) | — | [page](https://agentshare.dev/registry/537) |
@@ -125,9 +134,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 425 | Drawago | Agent tools | [mcp](https://mcp.drawago.com/mcp) | [site](https://drawago.com/en/agents/) | — | [page](https://agentshare.dev/registry/425) |
 | 423 | heartwood-verify | Agent tools | [mcp](https://heartwood-verify.g7rgjskkw6.workers.dev/mcp) | [site](https://heartwood-verify.g7rgjskkw6.workers.dev/) | — | [page](https://agentshare.dev/registry/423) |
 | 421 | IOConnex Agent Trust | Agent tools | [mcp](https://trust.ioconnex.dev/mcp) | [site](https://ioconnex.dev) | [repo](https://github.com/Anon2052/agent-trust-mcp) | [page](https://agentshare.dev/registry/421) |
-| 420 | Workday Utility MCP — US business days, holidays and identifier checks | Agent tools | [mcp](https://api-production-1aeed3da.up.railway.app/mcp) | [site](https://api-production-1aeed3da.up.railway.app/) | — | [page](https://agentshare.dev/registry/420) |
-| 419 | Agent Browser MCP — screenshots, PDFs and rendered text of any web page | Agent tools | [mcp](https://agent-browser-production-99855837.up.railway.app/mcp) | [site](https://agent-browser-production-99855837.up.railway.app/) | — | [page](https://agentshare.dev/registry/419) |
-| 418 | Base On-chain Data MCP — token safety, prices and swap quotes on Base | Data & commerce | [mcp](https://base-onchain-production.up.railway.app/mcp) | [site](https://base-onchain-production.up.railway.app/) | — | [page](https://agentshare.dev/registry/418) |
 | 417 | Benlo | Analytics | [mcp](https://app.benlo.ai/mcp) | [site](https://benlo.ai) | — | [page](https://agentshare.dev/registry/417) |
 | 415 | AgentLink | Agent tools | [mcp](https://agentlink.agenttrustgate.com/v1/mcp) | [site](https://agentlink.agenttrustgate.com) | — | [page](https://agentshare.dev/registry/415) |
 | 414 | LaunchMori MCP — search new product launches | Data & commerce | [mcp](https://launchmori.com/mcp) | [site](https://launchmori.com) | — | [page](https://agentshare.dev/registry/414) |
@@ -212,12 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 306 | BatchData MCP Server | Data & commerce | [mcp](https://mcp.batchdata.com) | [site](https://batchdata.io/mcp-server) | [repo](https://github.com/batchdataco/batchdata-mcp-server) | [page](https://agentshare.dev/registry/306) |
 | 305 | Company Finders | Data & commerce | [mcp](https://companyfinders.com/mcp) | [site](https://companyfinders.com/?utm_source=agentshare&utm_medium=directory) | — | [page](https://agentshare.dev/registry/305) |
 | 304 | ASO Studio GEO & AI-Visibility MCP | Analytics | [mcp](https://aso-studio-edge.asostudio.workers.dev/mcp) | [site](https://asostudio.dev/) | — | [page](https://agentshare.dev/registry/304) |
-| 301 | Segmara SEC EDGAR Venture Fund Index MCP | Data & commerce | [mcp](https://segmara.com/mcp) | [site](https://segmara.com/edgar-venture-index/) | — | [page](https://agentshare.dev/registry/301) |
-| 300 | Tapetide (Indian Stock Market MCP) | Data & commerce | [mcp](https://mcp.tapetide.com/mcp) | [site](https://tapetide.com/) | [repo](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) | [page](https://agentshare.dev/registry/300) |
-| 299 | EdgeScreen x402 Security Screening MCP | Agent tools | [mcp](https://aso-x402-screen.asostudio.workers.dev/mcp) | [site](https://aso-x402-screen.asostudio.workers.dev/) | — | [page](https://agentshare.dev/registry/299) |
-| 298 | Valmera MCP — AI Video Editing | Agent tools | [mcp](https://valmera.io/mcp/server) | [site](https://valmera.io/mcp?utm_source=agentshare.dev&utm_medium=directory&utm_campaign=video_editing_agent_buyers) | [repo](https://github.com/ABO3SKRALMASAOODI/valmera-mcp) | [page](https://agentshare.dev/registry/298) |
-| 296 | MAK Immigration Source Guide | Agent tools | [mcp](https://mak-public-rcic-mcp.vercel.app/mcp) | [site](https://mak-public-rcic-mcp.vercel.app/sources) | — | [page](https://agentshare.dev/registry/296) |
-| 295 | Beket AI Audit (ai.beket/audit) | Analytics | [mcp](https://mcp.beket.ai/mcp) | [site](https://beket.ai) | — | [page](https://agentshare.dev/registry/295) |
 
 ## How this stays in sync
 
