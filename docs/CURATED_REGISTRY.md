@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-23T15:11:19Z`  
+- **Generated (UTC):** `2026-12-24T15:06:41Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,21 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 563 | Frank AI Researcher | Integrations | [mcp](https://api.hifrank.ai/mcp) | [site](https://www.hifrank.ai/mcp) | [repo](https://github.com/nar-vardanyan/frank-mcp) | [page](https://agentshare.dev/registry/563) |
+| 562 | PSLScore MCP Server | Agent tools | [mcp](https://pslscore.ai/api/mcp) | [site](https://pslscore.ai/mcp) | [repo](https://github.com/pslscore/pslscore-mcp) | [page](https://agentshare.dev/registry/562) |
+| 561 | Indian Opinion | Data & commerce | [mcp](https://indianopinion.org/mcp) | [site](https://indianopinion.org) | [repo](https://github.com/IndianOpinion/mcp) | [page](https://agentshare.dev/registry/561) |
+| 560 | Ringtrove | Integrations | [mcp](https://api.ringtrove.com/mcp) | [site](https://www.ringtrove.com) | [repo](https://github.com/mawaisch78-spec/ringtrove-mcp) | [page](https://agentshare.dev/registry/560) |
+| 559 | Trawl MCP | Data & commerce | [mcp](https://mcp.trawlmcp.com) | [site](https://trawlmcp.com) | [repo](https://github.com/Artesiana/trawl-skills) | [page](https://agentshare.dev/registry/559) |
+| 558 | Groschen | Data & commerce | [mcp](https://groschen.dev/mcp) | [site](https://groschen.dev) | — | [page](https://agentshare.dev/registry/558) |
+| 557 | RPScripts FiveM Developer | Agent tools | [mcp](https://rpscripts.net/mcp) | [site](https://rpscripts.net) | — | [page](https://agentshare.dev/registry/557) |
+| 556 | DailyPlay.ai | Analytics | [mcp](https://dailyplay.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://dailyplay.ai/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/556) |
+| 555 | SmartLandlord | Integrations | [mcp](https://mcp.smartlandlord.de/mcp) | [site](https://www.smartlandlord.de/mcp/) | — | [page](https://agentshare.dev/registry/555) |
+| 554 | Vibe Shipped | Agent tools | [mcp](https://vibeshipped.io/api/mcp) | [site](https://vibeshipped.io) | [repo](https://github.com/sorindecu/vibeshipped-agent) | [page](https://agentshare.dev/registry/554) |
+| 553 | Rizamo | Agent tools | [mcp](https://mcp.rizamo.com/mcp) | [site](https://rizamo.com) | [repo](https://github.com/rizamohq/rizamo-mcp) | [page](https://agentshare.dev/registry/553) |
+| 552 | Clymena | Data & commerce | [mcp](https://clymena.com/mcp) | [site](https://clymena.com) | — | [page](https://agentshare.dev/registry/552) |
+| 551 | Macswarm | Agent tools | [mcp](https://mcp.macswarm.com/mcp) | [site](https://macswarm.com/) | [repo](https://github.com/MacSwarm/claude-plugin) | [page](https://agentshare.dev/registry/551) |
+| 550 | PNL Trader Data | Data & commerce | [mcp](https://pnl.meme/v1/mcp) | [site](https://pnl.social) | [repo](https://github.com/0motionguy/pnl-trader-kit) | [page](https://agentshare.dev/registry/550) |
+| 549 | Eloqra Live Chat | Integrations | [mcp](https://api.eloqra.app/mcp) | [site](https://eloqra.app) | — | [page](https://agentshare.dev/registry/549) |
 | 548 | Email Validation LLC | Integrations | [mcp](https://api.email-validation.org/mcp) | [site](https://email-validation.org/?ref=agentshare.dev) | — | [page](https://agentshare.dev/registry/548) |
 | 547 | Enji Guard | Agent tools | [mcp](https://guard.enji.ai/mcp) | [site](https://guard.enji.ai/mcp/) | — | [page](https://agentshare.dev/registry/547) |
 | 546 | within | Data & commerce | [mcp](https://shopwithin.co/mcp) | [site](https://shopwithin.co/agents) | [repo](https://github.com/startupbuilders777/within-mcp) | [page](https://agentshare.dev/registry/546) |
@@ -29,9 +44,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 541 | Pulado Arcade Studio MCP — HTML5 arcade game designer & publisher | Agent tools | [mcp](https://www.pulado.com/mcp) | [site](https://www.pulado.com) | [repo](https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp) | [page](https://agentshare.dev/registry/541) |
 | 540 | INKEEK | Agent tools | [mcp](https://inkeek.com/mcp) | [site](https://inkeek.com) | — | [page](https://agentshare.dev/registry/540) |
 | 539 | Switchboard Chat | Integrations | [mcp](https://mcp.useswitchboard.chat/mcp) | [site](https://useswitchboard.chat) | [repo](https://github.com/useswitchboard/switchboard) | [page](https://agentshare.dev/registry/539) |
-| 538 | Adam Uses AI | Agent tools | [mcp](https://adamusesai.com/en) | [site](https://github.com/adamwang99) | [repo](https://github.com/adamwang99/AdamDrop) | [page](https://agentshare.dev/registry/538) |
 | 537 | DevX Repo Run Check | Agent tools | [mcp](https://reporun.madebydevx.com/mcp) | [site](https://reporun.madebydevx.com) | — | [page](https://agentshare.dev/registry/537) |
-| 536 | Intaque | Integrations | [mcp](https://intaque.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | [site](https://intaque.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/536) |
 | 535 | Tickwire MetaTrader MCP — hosted MT4/MT5 trading connectivity | Agent tools | [mcp](https://api.tickwire.io/mcp) | [site](https://tickwire.io/metatrader-mcp-server/) | [repo](https://github.com/Desmath3/metatrader-mcp) | [page](https://agentshare.dev/registry/535) |
 | 534 | OnlineStoreData | Data & commerce | [mcp](https://www.onlinestoredata.com/api/mcp) | [site](https://www.onlinestoredata.com/mcp) | — | [page](https://agentshare.dev/registry/534) |
 | 533 | InvestorContactDB MCP | Data & commerce | [mcp](https://investorcontactdb.com/api/mcp) | [site](https://investorcontactdb.com/mcp) | [repo](https://github.com/InvestorContactDB/investorcontactdb-mcp) | [page](https://agentshare.dev/registry/533) |
@@ -205,19 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 323 | AgentMsgr | Agent tools | [mcp](https://app.agentmsgr.com/mcp/shared) | [site](https://agentmsgr.com) | [repo](https://github.com/agentmsgr/agentmsgr-mcp) | [page](https://agentshare.dev/registry/323) |
 | 321 | ClickPop | Agent tools | [mcp](https://clickpop.ai/api/mcp) | [site](https://clickpop.ai) | — | [page](https://agentshare.dev/registry/321) |
 | 320 | IPGeolocation.io MCP Server | Data & commerce | [mcp](https://mcp.ipgeolocation.io/mcp) | [site](https://ipgeolocation.io/integrations/ipgeolocation-io-mcp) | [repo](https://github.com/IPGeolocation/ipgeolocation-io-mcp) | [page](https://agentshare.dev/registry/320) |
-| 318 | Vietnam Market Data (gold, FX, stocks) | Data & commerce | [mcp](https://vn-market-mcp.huyvonguyen.workers.dev/mcp) | [site](https://vn-market-mcp.huyvonguyen.workers.dev/) | [repo](https://github.com/huyvonguyen10-prog/vn-market-mcp) | [page](https://agentshare.dev/registry/318) |
-| 317 | QuickStatus.dev MCP — uptime monitoring & status pages | Analytics | [mcp](https://api.quickstatus.dev/mcp) | [site](https://quickstatus.dev) | — | [page](https://agentshare.dev/registry/317) |
-| 316 | Groundsocial | Data & commerce | [mcp](https://api.groundsocial.dev/mcp) | [site](https://groundsocial.dev) | [repo](https://github.com/shivanshmehendiratta/groundsocial-mcp) | [page](https://agentshare.dev/registry/316) |
-| 314 | Base Address Quick-Scan (x402 MCP) | Data & commerce | [mcp](https://base-address-scan.survival-desk.workers.dev/mcp) | [site](https://base-address-scan.survival-desk.workers.dev) | — | [page](https://agentshare.dev/registry/314) |
-| 313 | Postqued | Integrations | [mcp](https://mcp.postqued.com/mcp) | [site](https://postqued.com/mcp) | [repo](https://github.com/postqued/postqued-agent) | [page](https://agentshare.dev/registry/313) |
-| 312 | Fork | Agent tools | [mcp](https://fork.zone/api/mcp/core) | [site](https://fork.zone/from/agentshare-registry) | [repo](https://github.com/moxclaw/fork-skill) | [page](https://agentshare.dev/registry/312) |
-| 311 | RungLab DevTools MCP | Agent tools | [mcp](https://mcp-server.runglab.dev/mcp) | [site](https://mcp-server.runglab.dev/) | — | [page](https://agentshare.dev/registry/311) |
-| 309 | TESI Agent Computer — 1–8 vCPU Linux + Chrome MCP ($2.50 Free Trial) | Agent tools | [mcp](https://toolsenabled.ai/mcp) | [site](https://toolsenabled.ai/agents/) | — | [page](https://agentshare.dev/registry/309) |
-| 308 | KeepBal | Agent tools | [mcp](https://keepbal.com/mcp) | [site](https://keepbal.com) | [repo](https://github.com/Digidai/keepbal-mcp) | [page](https://agentshare.dev/registry/308) |
-| 307 | ModernCV | Agent tools | [mcp](https://genedai.cv/mcp) | [site](https://genedai.cv) | [repo](https://github.com/Digidai/modern-ai-resume-builder) | [page](https://agentshare.dev/registry/307) |
-| 306 | BatchData MCP Server | Data & commerce | [mcp](https://mcp.batchdata.com) | [site](https://batchdata.io/mcp-server) | [repo](https://github.com/batchdataco/batchdata-mcp-server) | [page](https://agentshare.dev/registry/306) |
-| 305 | Company Finders | Data & commerce | [mcp](https://companyfinders.com/mcp) | [site](https://companyfinders.com/?utm_source=agentshare&utm_medium=directory) | — | [page](https://agentshare.dev/registry/305) |
-| 304 | ASO Studio GEO & AI-Visibility MCP | Analytics | [mcp](https://aso-studio-edge.asostudio.workers.dev/mcp) | [site](https://asostudio.dev/) | — | [page](https://agentshare.dev/registry/304) |
 
 ## How this stays in sync
 
