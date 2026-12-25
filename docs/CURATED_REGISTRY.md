@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-24T15:06:41Z`  
+- **Generated (UTC):** `2026-12-25T15:10:54Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -19,6 +19,18 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
 | 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 576 | Privaspot MCP | Data & commerce | [mcp](https://privaspot.com/mcp) | [site](https://privaspot.com/assistant-ia) | — | [page](https://agentshare.dev/registry/576) |
+| 575 | Genaya Connect MCP | Data & commerce | [mcp](https://api.genaya.com/mcp) | [site](https://developer.genaya.com/mcp) | [repo](https://github.com/genaya-app/genaya-claude-plugins) | [page](https://agentshare.dev/registry/575) |
+| 573 | SportScore MCP | Data & commerce | [mcp](https://mcp.sportscore.com/mcp) | [site](https://sportscore.com/developers/) | [repo](https://github.com/Backspace-me/sportscore-mcp) | [page](https://agentshare.dev/registry/573) |
+| 572 | pixzoo MCP for Nano Banana 2.1 | Agent tools | [mcp](https://pixzoo.ai/api/mcp/) | [site](https://pixzoo.ai/en/mcp/) | [repo](https://github.com/pixzoo/pixzoo-mcp) | [page](https://agentshare.dev/registry/572) |
+| 571 | RAEN Tool Worker | Agent tools | [mcp](https://serverless-worker-red.vercel.app/api/mcp) | [site](https://serverless-worker-red.vercel.app) | [repo](https://github.com/bshelby88/raen-tool-worker) | [page](https://agentshare.dev/registry/571) |
+| 570 | Idea Grasp | Agent tools | [mcp](https://app.ideagrasp.io/mcp) | [site](https://ideagrasp.io) | [repo](https://github.com/ideagrasp/idea-grasp-marketplace) | [page](https://agentshare.dev/registry/570) |
+| 569 | Freelancer OS Studio | Agent tools | [mcp](https://freelancerosstudio.com/mcp) | [site](https://freelancerosstudio.com/?utm_source=agentshare&utm_medium=directory&utm_campaign=freelancer_os_free_tools) | — | [page](https://agentshare.dev/registry/569) |
+| 568 | Mooncatcher Wire | Agent tools | [mcp](https://www.mooncatcherwire.com/mcp) | [site](https://www.mooncatcherwire.com/agents/) | [repo](https://github.com/TEA-Core/mooncatcherwire-mcp) | [page](https://agentshare.dev/registry/568) |
+| 567 | Tronergy TRON fees | Data & commerce | [mcp](https://docs.tronergy.io/mcp) | [site](https://docs.tronergy.io) | [repo](https://github.com/deuxego/tronergy-energy-price) | [page](https://agentshare.dev/registry/567) |
+| 566 | Dronacharya | Data & commerce | [mcp](https://dronacharya.ai/mcp) | [site](https://dronacharya.ai) | — | [page](https://agentshare.dev/registry/566) |
+| 565 | Ping a Place | Data & commerce | [mcp](https://pingaplace.com/mcp) | [site](https://pingaplace.com) | — | [page](https://agentshare.dev/registry/565) |
+| 564 | whichprogram | Data & commerce | [mcp](https://www.whichprogram.com/mcp) | [site](https://www.whichprogram.com/mcp/help) | [repo](https://github.com/blogmojo/whichprogram-connectors) | [page](https://agentshare.dev/registry/564) |
 | 563 | Frank AI Researcher | Integrations | [mcp](https://api.hifrank.ai/mcp) | [site](https://www.hifrank.ai/mcp) | [repo](https://github.com/nar-vardanyan/frank-mcp) | [page](https://agentshare.dev/registry/563) |
 | 562 | PSLScore MCP Server | Agent tools | [mcp](https://pslscore.ai/api/mcp) | [site](https://pslscore.ai/mcp) | [repo](https://github.com/pslscore/pslscore-mcp) | [page](https://agentshare.dev/registry/562) |
 | 561 | Indian Opinion | Data & commerce | [mcp](https://indianopinion.org/mcp) | [site](https://indianopinion.org) | [repo](https://github.com/IndianOpinion/mcp) | [page](https://agentshare.dev/registry/561) |
@@ -206,18 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 338 | Token Risk Score MCP (Base) | Data & commerce | [mcp](https://token-risk.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/338) |
 | 337 | x402 SEO API MCP (keyword ideas, SERP snippets) | Analytics | [mcp](https://x402-seo-api.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/337) |
 | 336 | Token Safety MCP (Base) - pay-per-call token risk & rug checks | Data & commerce | [mcp](https://token-safety-mcp.restockalarm.workers.dev/mcp) | [site](https://product-katalog.restockalarm.workers.dev) | — | [page](https://agentshare.dev/registry/336) |
-| 335 | Arteon Tools | Agent tools | [mcp](https://arteontools.com/mcp) | [site](https://arteontools.com/ai-assistants) | [repo](https://github.com/OskarWiktor/arteontools) | [page](https://agentshare.dev/registry/335) |
-| 334 | EffectHub MCP — search and compare 3,393 AI tools | Data & commerce | [mcp](https://effecthub.net/api/mcp) | [site](https://effecthub.net) | — | [page](https://agentshare.dev/registry/334) |
-| 333 | Photon: iMessage and messaging for agents | Integrations | [mcp](https://mcp.photon.codes/mcp) | [site](https://photon.codes) | [repo](https://github.com/photon-hq/mcp-server) | [page](https://agentshare.dev/registry/333) |
-| 330 | BrewPage MCP — publish HTML, Markdown and files to a link | Storage | [mcp](https://brewpage.app/mcp) | [site](https://brewpage.app) | [repo](https://github.com/kochetkov-ma/brewpage-openapi) | [page](https://agentshare.dev/registry/330) |
-| 329 | SignalSeek MCP - Reddit buyer-intent leads | Agent tools | [mcp](https://signalseek.cc/api/mcp) | [site](https://signalseek.cc/mcp) | [repo](https://github.com/jsifalda/signalseek-mcp) | [page](https://agentshare.dev/registry/329) |
-| 328 | EarnTao Agent Tools | Agent tools | [mcp](https://api.earntao.page/mcp) | [site](https://api.earntao.page) | — | [page](https://agentshare.dev/registry/328) |
-| 327 | Makify AI MCP | Agent tools | [mcp](https://makifyai.com/api/mcp) | [site](https://makifyai.com/mcp) | — | [page](https://agentshare.dev/registry/327) |
-| 326 | Lissin | Agent tools | [mcp](https://api.lissin.com/api/v1/mcp) | [site](https://lissin.com) | — | [page](https://agentshare.dev/registry/326) |
-| 324 | zato — wallet reports & crypto security | Data & commerce | [mcp](https://api.zato.org/mcp) | [site](https://api.zato.org) | — | [page](https://agentshare.dev/registry/324) |
-| 323 | AgentMsgr | Agent tools | [mcp](https://app.agentmsgr.com/mcp/shared) | [site](https://agentmsgr.com) | [repo](https://github.com/agentmsgr/agentmsgr-mcp) | [page](https://agentshare.dev/registry/323) |
-| 321 | ClickPop | Agent tools | [mcp](https://clickpop.ai/api/mcp) | [site](https://clickpop.ai) | — | [page](https://agentshare.dev/registry/321) |
-| 320 | IPGeolocation.io MCP Server | Data & commerce | [mcp](https://mcp.ipgeolocation.io/mcp) | [site](https://ipgeolocation.io/integrations/ipgeolocation-io-mcp) | [repo](https://github.com/IPGeolocation/ipgeolocation-io-mcp) | [page](https://agentshare.dev/registry/320) |
 
 ## How this stays in sync
 
