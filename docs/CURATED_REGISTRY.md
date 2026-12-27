@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-26T14:26:34Z`  
+- **Generated (UTC):** `2026-12-27T14:47:40Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -18,7 +18,27 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
-| 315 | Mirage Decomp [Featured] | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 625 | Luroa Studio MCP Server | Agent tools | [mcp](https://luroa.ai/api/mcp) | [site](https://luroa.ai/) | — | [page](https://agentshare.dev/registry/625) |
+| 624 | HProxy MCP | Agent tools | [mcp](https://mcp.hproxy.com/mcp) | [site](https://hproxy.com/proxies-for-ai-agents) | [repo](https://github.com/hproxy-com/hproxy-mcp) | [page](https://agentshare.dev/registry/624) |
+| 623 | doffice | Agent tools | [mcp](https://doffice.ai/mcp) | [site](https://doffice.ai) | [repo](https://github.com/YaakovTzedek/doffice) | [page](https://agentshare.dev/registry/623) |
+| 622 | Kuotia | Data & commerce | [mcp](https://kuotia.com/mcp) | [site](https://kuotia.com/servidor-mcp/) | — | [page](https://agentshare.dev/registry/622) |
+| 621 | PoYo MCP | Agent tools | [mcp](https://api.poyo.ai/mcp) | [site](https://poyo.ai/mcp) | [repo](https://github.com/PoyoAPI/poyo-devtools) | [page](https://agentshare.dev/registry/621) |
+| 620 | Vcc.io - Virtual Credit Cards | Data & commerce | [mcp](https://vcc.io/mcp) | [site](https://vcc.io/cli) | — | [page](https://agentshare.dev/registry/620) |
+| 619 | Creatide AI | Agent tools | [mcp](https://mcp.creatide.ai/mcp) | [site](https://creatide.ai/mcp) | — | [page](https://agentshare.dev/registry/619) |
+| 618 | Lanova MCP — token safety verdicts | Analytics | [mcp](https://lanovacrypto.com/mcp) | [site](https://lanovacrypto.com/developers/?utm_source=agentshare&utm_medium=directory&utm_campaign=traffic_now_20261227) | — | [page](https://agentshare.dev/registry/618) |
+| 617 | Fine Structure MCP | Agent tools | [mcp](https://finestructure.ai/api/mcp) | [site](https://finestructure.ai) | — | [page](https://agentshare.dev/registry/617) |
+| 315 | Mirage Decomp | Agent tools | [mcp](https://mirage.fyi/mcp) | [site](https://mirage.fyi) | — | [page](https://agentshare.dev/registry/315) |
+| 616 | x402 Weather Agent | Data & commerce | [mcp](https://x402-weather-agent.onrender.com/mcp?ref=agentshare) | [site](https://x402-weather-agent.onrender.com) | [repo](https://github.com/pedieth/x402-weather-agent) | [page](https://agentshare.dev/registry/616) |
+| 615 | FieldGrid | Data & commerce | [mcp](https://fg-api.viewcourier.com/mcp) | [site](https://fieldgrid-mcp.pages.dev) | [repo](https://github.com/fieldgridapi/fieldgrid-mcp) | [page](https://agentshare.dev/registry/615) |
+| 614 | Free Image to Video Remote MCP | Agent tools | [mcp](https://freeimagetovideo.ai/api/mcp) | [site](https://freeimagetovideo.ai/) | — | [page](https://agentshare.dev/registry/614) |
+| 613 | Taxley MCP Server | Agent tools | [mcp](https://taxley.co.uk/mcp) | [site](https://taxley.co.uk/developers) | — | [page](https://agentshare.dev/registry/613) |
+| 612 | Switchfrog | Analytics | [mcp](https://switchfrog.com/mcp) | [site](https://switchfrog.com/) | — | [page](https://agentshare.dev/registry/612) |
+| 610 | Donezo Inbox | Integrations | [mcp](https://donezoinbox.com/mcp) | [site](https://donezoinbox.com/) | — | [page](https://agentshare.dev/registry/610) |
+| 609 | TenderNation | Data & commerce | [mcp](https://tendernation.io/mcp) | [site](https://tendernation.io/developers) | — | [page](https://agentshare.dev/registry/609) |
+| 607 | WorkAB — KS-2 and KS-3 validation | Agent tools | [mcp](https://crm.workab.ru/api/mcp) | [site](https://workab.ru/proverka-ks/) | — | [page](https://agentshare.dev/registry/607) |
+| 606 | Webloov MCP — Website drafts and SEO | Agent tools | [mcp](https://webloov.com/api/mcp) | [site](https://webloov.com/mcp) | — | [page](https://agentshare.dev/registry/606) |
+| 603 | Koivo | Agent tools | [mcp](https://koivo.ai/api/mcp) | [site](https://koivo.ai/) | [repo](https://github.com/ember-sailor594/koivo-studio-mcp) | [page](https://agentshare.dev/registry/603) |
+| 601 | Fine Goods Gift Catalog | Data & commerce | [mcp](https://finegoods.io/api/mcp/) | [site](https://finegoods.io/ai/?utm_source=agentshare&utm_medium=referral&utm_campaign=mcp-launch-2026&utm_content=listing-finegoods-mcp) | [repo](https://github.com/enigma-1111/gift-catalog) | [page](https://agentshare.dev/registry/601) |
 | 600 | Finanz & SEO Tools API (finanz-seo-x402) | Data & commerce | [mcp](https://finanz-seo-x402.vercel.app/mcp) | [site](https://finanz-seo-x402.vercel.app) | — | [page](https://agentshare.dev/registry/600) |
 | 599 | WIMM.my MCP server for multi-currency personal finance | Analytics | [mcp](https://wimm.my/api/mcp) | [site](https://wimm.my/?utm_source=agentshare&utm_campaign=retailbox-pilot) | — | [page](https://agentshare.dev/registry/599) |
 | 598 | Moku Race Ratings | Data & commerce | [mcp](https://moku.coach/mcp) | [site](https://moku.coach/race-ratings/connect/) | — | [page](https://agentshare.dev/registry/598) |
@@ -51,7 +71,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 569 | Freelancer OS Studio | Agent tools | [mcp](https://freelancerosstudio.com/mcp) | [site](https://freelancerosstudio.com/?utm_source=agentshare&utm_medium=directory&utm_campaign=freelancer_os_free_tools) | — | [page](https://agentshare.dev/registry/569) |
 | 568 | Mooncatcher Wire | Agent tools | [mcp](https://www.mooncatcherwire.com/mcp) | [site](https://www.mooncatcherwire.com/agents/) | [repo](https://github.com/TEA-Core/mooncatcherwire-mcp) | [page](https://agentshare.dev/registry/568) |
 | 567 | Tronergy TRON fees | Data & commerce | [mcp](https://docs.tronergy.io/mcp) | [site](https://docs.tronergy.io) | [repo](https://github.com/deuxego/tronergy-energy-price) | [page](https://agentshare.dev/registry/567) |
-| 566 | Dronacharya | Data & commerce | [mcp](https://dronacharya.ai/mcp) | [site](https://dronacharya.ai) | — | [page](https://agentshare.dev/registry/566) |
+| 566 | Aback Jobs | Data & commerce | [mcp](https://dronacharya.ai/mcp) | [site](https://dronacharya.ai) | — | [page](https://agentshare.dev/registry/566) |
 | 565 | Ping a Place | Data & commerce | [mcp](https://pingaplace.com/mcp) | [site](https://pingaplace.com) | — | [page](https://agentshare.dev/registry/565) |
 | 564 | whichprogram | Data & commerce | [mcp](https://www.whichprogram.com/mcp) | [site](https://www.whichprogram.com/mcp/help) | [repo](https://github.com/blogmojo/whichprogram-connectors) | [page](https://agentshare.dev/registry/564) |
 | 563 | Frank AI Researcher | Integrations | [mcp](https://api.hifrank.ai/mcp) | [site](https://www.hifrank.ai/mcp) | [repo](https://github.com/nar-vardanyan/frank-mcp) | [page](https://agentshare.dev/registry/563) |
@@ -198,26 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 396 | LoopCV MCP — AI job search & auto-apply | Agent tools | [mcp](https://api.loopcv.com/mcp) | [site](https://www.loopcv.pro/apply-with-claude/) | — | [page](https://agentshare.dev/registry/396) |
 | 395 | Leadsets | Data & commerce | [mcp](https://mcp.leadsets.ai) | [site](https://www.leadsets.ai) | [repo](https://github.com/leadsets/leadsets-mcp) | [page](https://agentshare.dev/registry/395) |
 | 394 | HIVE402 Futures | Data & commerce | [mcp](https://futures.hive402.scriptmasterlabs.com/mcp) | [site](https://futures.hive402.scriptmasterlabs.com/) | — | [page](https://agentshare.dev/registry/394) |
-| 390 | OursMeme Perpetual DEX MCP | Data & commerce | [mcp](https://devapi.ours.meme/api/mcp) | [site](https://ours.meme) | [repo](https://github.com/muranwirebaugh-cmyk/ours-mcp) | [page](https://agentshare.dev/registry/390) |
-| 389 | ExpressNumber | Integrations | [mcp](https://www.expressnumber.com/api/mcp) | [site](https://www.expressnumber.com/mcp) | — | [page](https://agentshare.dev/registry/389) |
-| 385 | Field Notes Workshop MCP | Agent tools | [mcp](https://fieldnotes.tyverse.dev/mcp/v2) | [site](https://fieldnotes.tyverse.dev/v2/tools) | — | [page](https://agentshare.dev/registry/385) |
-| 383 | Gold Standard Analytics | Analytics | [mcp](https://www.goldstandardanalytics.com/api/mcp) | [site](https://www.goldstandardanalytics.com) | [repo](https://github.com/goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents) | [page](https://agentshare.dev/registry/383) |
-| 380 | ToHuman — AI humanizer MCP | Agent tools | [mcp](https://tohuman.io/mcp) | [site](https://tohuman.io/ai-humanizer-api?ref=agentshare) | — | [page](https://agentshare.dev/registry/380) |
-| 378 | CLOB Radar — Polymarket Liquidity, Weather 2.0 METAR & GPU Oracle | Analytics | [mcp](https://api.clobradar.com/mcp) | [site](https://clobradar.com/developers/) | — | [page](https://agentshare.dev/registry/378) |
-| 377 | RunWhere 润哪儿 | Agent tools | [mcp](https://run-where.win8.workers.dev/mcp) | [site](https://runwhere.app/mcp/) | — | [page](https://agentshare.dev/registry/377) |
-| 376 | AppLaunchFlow | Agent tools | [mcp](https://mcp.applaunchflow.com/mcp) | [site](https://applaunchflow.com) | [repo](https://github.com/ynnickw/applaunchflow-mcp) | [page](https://agentshare.dev/registry/376) |
-| 375 | PostCliq | Agent tools | [mcp](https://app.postcliq.com/v1/mcp) | [site](https://postcliq.com/?utm_source=agentshare&utm_medium=directory&utm_campaign=mcp) | — | [page](https://agentshare.dev/registry/375) |
-| 374 | Netra | Agent tools | [mcp](https://api.netraruntime.com/mcp) | [site](https://getnetra.ai/) | [repo](https://github.com/KeyValueSoftwareSystems/agent-opfor) | [page](https://agentshare.dev/registry/374) |
-| 373 | PlanCaliber Floor Plan CAD & US IRC Code Tools | Agent tools | [mcp](https://www.plancaliber.com/mcp) | [site](https://www.plancaliber.com) | — | [page](https://agentshare.dev/registry/373) |
-| 372 | PostDaily | Integrations | [mcp](https://mcp.postdaily.app/mcp) | [site](https://www.postdaily.app/ai-agents) | — | [page](https://agentshare.dev/registry/372) |
-| 371 | All AI Data API | Data & commerce | [mcp](https://allai-api.allaihq.workers.dev/mcp) | [site](https://allai-api.allaihq.workers.dev/) | [repo](https://github.com/aifusionone/allai-mcp) | [page](https://agentshare.dev/registry/371) |
-| 370 | Ripenly | Data & commerce | [mcp](https://ripenly.app/api/mcp) | [site](https://ripenly.app) | — | [page](https://agentshare.dev/registry/370) |
-| 367 | Movoa MCP — AI Video Generator with Sound | Agent tools | [mcp](https://movoa.ai/api/mcp) | [site](https://movoa.ai/) | — | [page](https://agentshare.dev/registry/367) |
-| 364 | Budowa-AI.pl MCP | Data & commerce | [mcp](https://budowa-ai.pl/mcp) | [site](https://budowa-ai.pl/) | — | [page](https://agentshare.dev/registry/364) |
-| 363 | 500Toolbox MCP Server | Agent tools | [mcp](https://api.500toolbox.com/api/v1/mcp/connect) | [site](https://www.500toolbox.com/) | — | [page](https://agentshare.dev/registry/363) |
-| 362 | Polycool Polymarket MCP | Data & commerce | [mcp](https://polycoolapp.com/mcp) | [site](https://polycoolapp.com/polymarket-mcp) | — | [page](https://agentshare.dev/registry/362) |
-| 361 | Joblumi MCP | Agent tools | [mcp](https://joblumi.com/api/mcp) | [site](https://joblumi.com/mcp/?utm_source=agentshare&utm_medium=directory) | [repo](https://github.com/Joblumi/career-mcp) | [page](https://agentshare.dev/registry/361) |
-| 360 | ABC Remonty Oleba MCP | Data & commerce | [mcp](https://oleba.pl/mcp) | [site](https://oleba.pl/) | — | [page](https://agentshare.dev/registry/360) |
 
 ## How this stays in sync
 
