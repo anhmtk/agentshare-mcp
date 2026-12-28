@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-27T14:47:40Z`  
+- **Generated (UTC):** `2026-12-28T18:10:24Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -18,6 +18,20 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
+| 639 | APIMaster MCP | Agent tools | [mcp](https://apimaster.ai/mcp) | [site](https://apimaster.ai/mcp/setup) | [repo](https://github.com/apimaster-ai/apimaster-mcp) | [page](https://agentshare.dev/registry/639) |
+| 638 | ZeroOracle | Agent tools | [mcp](https://zerooracle.com/mcp) | [site](https://zerooracle.com) | [repo](https://github.com/agcoreafrica/zerooracle-mcp) | [page](https://agentshare.dev/registry/638) |
+| 637 | Jigumbuy Price | Data & commerce | [mcp](https://jigumbuy.com/mcp) | [site](https://jigumbuy.com/mcp) | [repo](https://github.com/suhany558-cmd/jigumbuy1) | [page](https://agentshare.dev/registry/637) |
+| 636 | Zipline | Integrations | [mcp](https://zipline.fast/mcp) | [site](https://zipline.fast/docs/mcp) | — | [page](https://agentshare.dev/registry/636) |
+| 635 | AllInvestView | Data & commerce | [mcp](https://www.allinvestview.com/mcp) | [site](https://www.allinvestview.com/mcp/) | — | [page](https://agentshare.dev/registry/635) |
+| 634 | AlwaysRight | Analytics | [mcp](https://api.alwaysright.ai/mcp) | [site](https://alwaysright.ai) | — | [page](https://agentshare.dev/registry/634) |
+| 633 | CarsXE | Data & commerce | [mcp](https://mcp.carsxe.com/mcp) | [site](https://carsxe.com/) | [repo](https://github.com/carsxe/carsxe-mcp-server) | [page](https://agentshare.dev/registry/633) |
+| 632 | EveryNurseJob | Data & commerce | [mcp](https://everynursejob.com/mcp) | [site](https://everynursejob.com) | [repo](https://github.com/Udbhav8/everynursejob-mcp) | [page](https://agentshare.dev/registry/632) |
+| 631 | ArgenFields | Data & commerce | [mcp](https://www.argenfields.com/api/mcp) | [site](https://www.argenfields.com/en) | — | [page](https://agentshare.dev/registry/631) |
+| 630 | iArt | Agent tools | [mcp](https://app.iart.ai/api/mcp) | [site](https://www.iart.ai/) | — | [page](https://agentshare.dev/registry/630) |
+| 629 | Where's My Wire | Data & commerce | [mcp](https://whereismywire.com/mcp) | [site](https://whereismywire.com/docs/mcp) | — | [page](https://agentshare.dev/registry/629) |
+| 628 | Revternal | Data & commerce | [mcp](https://mcp.revternal.com/mcp) | [site](https://revternal.com) | — | [page](https://agentshare.dev/registry/628) |
+| 627 | BLIA: Bank Product Terms | Data & commerce | [mcp](https://mcp.bliahub.com/mcp/agentshare) | [site](https://www.bliahub.com/mcp-guide.html) | — | [page](https://agentshare.dev/registry/627) |
+| 626 | FlapJax x402 Wallet & Token Risk Checker | Agent tools | [mcp](https://flapjax-check.run402.com/mcp) | [site](https://flapjax-check.run402.com) | — | [page](https://agentshare.dev/registry/626) |
 | 625 | Luroa Studio MCP Server | Agent tools | [mcp](https://luroa.ai/api/mcp) | [site](https://luroa.ai/) | — | [page](https://agentshare.dev/registry/625) |
 | 624 | HProxy MCP | Agent tools | [mcp](https://mcp.hproxy.com/mcp) | [site](https://hproxy.com/proxies-for-ai-agents) | [repo](https://github.com/hproxy-com/hproxy-mcp) | [page](https://agentshare.dev/registry/624) |
 | 623 | doffice | Agent tools | [mcp](https://doffice.ai/mcp) | [site](https://doffice.ai) | [repo](https://github.com/YaakovTzedek/doffice) | [page](https://agentshare.dev/registry/623) |
@@ -204,20 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 417 | Benlo | Analytics | [mcp](https://app.benlo.ai/mcp) | [site](https://benlo.ai) | — | [page](https://agentshare.dev/registry/417) |
 | 415 | AgentLink | Agent tools | [mcp](https://agentlink.agenttrustgate.com/v1/mcp) | [site](https://agentlink.agenttrustgate.com) | — | [page](https://agentshare.dev/registry/415) |
 | 414 | LaunchMori MCP — search new product launches | Data & commerce | [mcp](https://launchmori.com/mcp) | [site](https://launchmori.com) | — | [page](https://agentshare.dev/registry/414) |
-| 413 | Skein | Agent tools | [mcp](https://app.skein.net/mcp) | [site](https://skein.net/) | — | [page](https://agentshare.dev/registry/413) |
-| 412 | Lead Scorer MCP | Integrations | [mcp](https://mcp.lead-scorer.com/mcp) | [site](https://lead-scorer.com/docs/mcp) | [repo](https://github.com/nymphar-ai/lead-scorer-plugin) | [page](https://agentshare.dev/registry/412) |
-| 411 | AppTierList | Data & commerce | [mcp](https://apptierlist.com/mcp) | [site](https://apptierlist.com/agents/) | [repo](https://github.com/apptierlist/mcp) | [page](https://agentshare.dev/registry/411) |
-| 408 | Eventtia MCP | Integrations | [mcp](https://connect-mcp.eventtia.com/mcp) | [site](https://www.eventtia.com/mcp-server/) | [repo](https://github.com/Eventtia/connect-mcp-server) | [page](https://agentshare.dev/registry/408) |
-| 406 | Vid Kraken | Agent tools | [mcp](https://vidkraken.com/api/mcp/mcp) | [site](https://vidkraken.com) | [repo](https://github.com/vidkraken/vidkraken) | [page](https://agentshare.dev/registry/406) |
-| 404 | Suped DMARC | Data & commerce | [mcp](https://www.suped.com/api/mcp) | [site](https://www.suped.com/docs/mcp) | — | [page](https://agentshare.dev/registry/404) |
-| 402 | IP2Location.io MCP Server | Data & commerce | [mcp](https://mcp.ip2location.io/) | [site](https://www.ip2location.io/mcp-server) | [repo](https://github.com/ip2location/mcp-ip2location-io) | [page](https://agentshare.dev/registry/402) |
-| 401 | InStockFetch | Data & commerce | [mcp](https://instockfetch.com/api/mcp) | [site](https://instockfetch.com/) | [repo](https://github.com/ecom-crawl/instockfetch-mcp) | [page](https://agentshare.dev/registry/401) |
-| 399 | ChronoMetricLock Vortex Tri-Rail Core (QDS Notary) | Agent tools | [mcp](https://api.thequantumdoughnutshop.org/mcp) | [site](https://thequantumdoughnutshop.org) | — | [page](https://agentshare.dev/registry/399) |
-| 398 | Social Data API | Data & commerce | [mcp](https://social-data-api-mcp.chideraezeudu2.workers.dev/mcp) | [site](https://socialdataapi.site) | — | [page](https://agentshare.dev/registry/398) |
-| 397 | LazyBooks MCP | Data & commerce | [mcp](https://lazybooks.com/mcp) | [site](https://lazybooks.com) | — | [page](https://agentshare.dev/registry/397) |
-| 396 | LoopCV MCP — AI job search & auto-apply | Agent tools | [mcp](https://api.loopcv.com/mcp) | [site](https://www.loopcv.pro/apply-with-claude/) | — | [page](https://agentshare.dev/registry/396) |
-| 395 | Leadsets | Data & commerce | [mcp](https://mcp.leadsets.ai) | [site](https://www.leadsets.ai) | [repo](https://github.com/leadsets/leadsets-mcp) | [page](https://agentshare.dev/registry/395) |
-| 394 | HIVE402 Futures | Data & commerce | [mcp](https://futures.hive402.scriptmasterlabs.com/mcp) | [site](https://futures.hive402.scriptmasterlabs.com/) | — | [page](https://agentshare.dev/registry/394) |
 
 ## How this stays in sync
 
