@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-28T18:10:24Z`  
+- **Generated (UTC):** `2026-12-29T15:57:08Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -18,6 +18,17 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
+| 650 | Cova Relay | Agent tools | [mcp](https://toolcova.com/api/agent/mcp/cova-relay) | [site](https://toolcova.com) | — | [page](https://agentshare.dev/registry/650) |
+| 649 | Warble | Integrations | [mcp](https://app.usewarble.com/mcp) | [site](https://usewarble.com) | — | [page](https://agentshare.dev/registry/649) |
+| 648 | Postomatic | Agent tools | [mcp](https://postomatic.io/api/mcp) | [site](https://postomatic.io/en/mcp) | — | [page](https://agentshare.dev/registry/648) |
+| 647 | Blazon Agency | Data & commerce | [mcp](https://blazonagency.com/mcp) | [site](https://blazonagency.com) | — | [page](https://agentshare.dev/registry/647) |
+| 646 | Jerusalem Center (JCFA) | Data & commerce | [mcp](https://raily.jcfa.org/mcp) | [site](https://raily.jcfa.org/) | — | [page](https://agentshare.dev/registry/646) |
+| 645 | KontragentPro — Russian company checks | Data & commerce | [mcp](https://kontragentpro.ru/mcp) | [site](https://kontragentpro.ru/) | [repo](https://github.com/kontragentpro/kontragentpro-mcp) | [page](https://agentshare.dev/registry/645) |
+| 644 | TryLock | Agent tools | [mcp](https://www.trylock.dev/mcp) | [site](https://www.trylock.dev) | — | [page](https://agentshare.dev/registry/644) |
+| 643 | PostSpan | Agent tools | [mcp](https://mcp.postspan.io/mcp) | [site](https://postspan.io) | [repo](https://github.com/Agent-X-AI/postspan-skills) | [page](https://agentshare.dev/registry/643) |
+| 642 | ReUI | Agent tools | [mcp](https://mcp.reui.io) | [site](https://reui.io/docs/mcp?utm_source=agentshare&utm_medium=directory&utm_campaign=reui-dec26) | [repo](https://github.com/keenthemes/reui) | [page](https://agentshare.dev/registry/642) |
+| 641 | XMG Food Procurement MCP | Data & commerce | [mcp](https://xmgfood.com/mcp) | [site](https://xmgfood.com/mcp/guide) | — | [page](https://agentshare.dev/registry/641) |
+| 640 | DogeSMS | Agent tools | [mcp](https://mcp.dogesms.com/mcp) | [site](https://dogesms.com) | — | [page](https://agentshare.dev/registry/640) |
 | 639 | APIMaster MCP | Agent tools | [mcp](https://apimaster.ai/mcp) | [site](https://apimaster.ai/mcp/setup) | [repo](https://github.com/apimaster-ai/apimaster-mcp) | [page](https://agentshare.dev/registry/639) |
 | 638 | ZeroOracle | Agent tools | [mcp](https://zerooracle.com/mcp) | [site](https://zerooracle.com) | [repo](https://github.com/agcoreafrica/zerooracle-mcp) | [page](https://agentshare.dev/registry/638) |
 | 637 | Jigumbuy Price | Data & commerce | [mcp](https://jigumbuy.com/mcp) | [site](https://jigumbuy.com/mcp) | [repo](https://github.com/suhany558-cmd/jigumbuy1) | [page](https://agentshare.dev/registry/637) |
@@ -207,17 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 441 | HubMir | Analytics | [mcp](https://hubmir.com/api/v1/mcp) | [site](https://hubmir.com/mcp/) | — | [page](https://agentshare.dev/registry/441) |
 | 440 | GhostMinutes | Agent tools | [mcp](https://ghostminutes-backend-production.up.railway.app/api/mcp) | [site](https://ghostminutes.com) | — | [page](https://agentshare.dev/registry/440) |
 | 439 | SMSGatewayHub | Integrations | [mcp](https://www.smsgatewayhub.com/cpaas/v1/mcp.ashx) | [site](https://www.smsgatewayhub.com/?utm_source=agentshare-dev&utm_medium=directory&utm_campaign=launch) | — | [page](https://agentshare.dev/registry/439) |
-| 433 | ORFA Public Reference | Agent tools | [mcp](https://orfa.kes09021.chatgpt.site/mcp) | [site](https://orfa.kes09021.chatgpt.site/agents/connect) | — | [page](https://agentshare.dev/registry/433) |
-| 429 | Muart API | Agent tools | [mcp](https://muart.ai/mcp) | [site](https://muart.ai/) | [repo](https://github.com/Stark-Will/muart-mcp) | [page](https://agentshare.dev/registry/429) |
-| 428 | Klarr | Data & commerce | [mcp](https://www.klarr.net/mcp) | [site](https://www.klarr.net/en) | — | [page](https://agentshare.dev/registry/428) |
-| 427 | Jvlang AI Relay Monitor (Read-Only MCP) | Agent tools | [mcp](https://jvlangai.com/mcp) | [site](https://jvlangai.com/alive?utm_campaign=acq-17) | [repo](https://github.com/2EU55/remote-mcp-llm-relay-uptime) | [page](https://agentshare.dev/registry/427) |
-| 426 | Japan Financial Watch | Data & commerce | [mcp](https://x402-boj-macro-snapshot.vercel.app/mcp/x402) | [site](https://x402-boj-macro-snapshot.vercel.app/llms.txt) | [repo](https://github.com/andoseiryu-atlassupport/japan-financial-watch) | [page](https://agentshare.dev/registry/426) |
-| 425 | Drawago | Agent tools | [mcp](https://mcp.drawago.com/mcp) | [site](https://drawago.com/en/agents/) | — | [page](https://agentshare.dev/registry/425) |
-| 423 | heartwood-verify | Agent tools | [mcp](https://heartwood-verify.g7rgjskkw6.workers.dev/mcp) | [site](https://heartwood-verify.g7rgjskkw6.workers.dev/) | — | [page](https://agentshare.dev/registry/423) |
-| 421 | IOConnex Agent Trust | Agent tools | [mcp](https://trust.ioconnex.dev/mcp) | [site](https://ioconnex.dev) | [repo](https://github.com/Anon2052/agent-trust-mcp) | [page](https://agentshare.dev/registry/421) |
-| 417 | Benlo | Analytics | [mcp](https://app.benlo.ai/mcp) | [site](https://benlo.ai) | — | [page](https://agentshare.dev/registry/417) |
-| 415 | AgentLink | Agent tools | [mcp](https://agentlink.agenttrustgate.com/v1/mcp) | [site](https://agentlink.agenttrustgate.com) | — | [page](https://agentshare.dev/registry/415) |
-| 414 | LaunchMori MCP — search new product launches | Data & commerce | [mcp](https://launchmori.com/mcp) | [site](https://launchmori.com) | — | [page](https://agentshare.dev/registry/414) |
 
 ## How this stays in sync
 
