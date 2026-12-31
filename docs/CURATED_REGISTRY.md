@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-30T15:33:35Z`  
+- **Generated (UTC):** `2026-12-31T15:44:17Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -18,6 +18,17 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
+| 678 | groas | Integrations | [mcp](https://mcp.groas.ai/mcp) | [site](https://groas.com/) | — | [page](https://agentshare.dev/registry/678) |
+| 677 | ThriveDesk | Integrations | [mcp](https://mcp.thrivedesk.com) | [site](https://www.thrivedesk.com) | [repo](https://github.com/thrivedesk/thrivedesk-mcp) | [page](https://agentshare.dev/registry/677) |
+| 676 | SingMyLyrics MCP | Data & commerce | [mcp](https://singmylyrics.com/mcp) | [site](https://singmylyrics.com/mcp-server) | [repo](https://github.com/qingcha1/singmylyrics-mcp) | [page](https://agentshare.dev/registry/676) |
+| 675 | GlobalDev MCP | Data & commerce | [mcp](https://globaldev.store/mcp) | [site](https://globaldev.store/mcp-server) | [repo](https://github.com/qingcha1/globaldev-mcp) | [page](https://agentshare.dev/registry/675) |
+| 674 | Dingyuejia MCP | Data & commerce | [mcp](https://dingyuejia.com/api/mcp) | [site](https://dingyuejia.com/mcp/prices) | [repo](https://github.com/qingcha1/dingyuejia-mcp) | [page](https://agentshare.dev/registry/674) |
+| 673 | Aback Tools MCP server | Agent tools | [mcp](https://abacktools.com/api/mcp) | [site](https://abacktools.com/developers) | — | [page](https://agentshare.dev/registry/673) |
+| 672 | Nakura MCP — edit your website by chat | Integrations | [mcp](https://www.nakura.ai/api/studio/mcp) | [site](https://www.nakura.ai/en/connector) | — | [page](https://agentshare.dev/registry/672) |
+| 671 | MySkill | Agent tools | [mcp](https://myskill.cloud/mcp) | [site](https://myskill.cloud/) | — | [page](https://agentshare.dev/registry/671) |
+| 670 | Jigumbuy Life | Data & commerce | [mcp](https://jigumbuy.com/mcp-life) | [site](https://jigumbuy.com) | — | [page](https://agentshare.dev/registry/670) |
+| 669 | Blotato | Integrations | [mcp](https://mcp.blotato.com/mcp) | [site](https://www.blotato.com) | [repo](https://github.com/blotato/blotato-mcp) | [page](https://agentshare.dev/registry/669) |
+| 668 | Outpass | Agent tools | [mcp](https://outpass.ai/mcp) | [site](https://outpass.ai) | — | [page](https://agentshare.dev/registry/668) |
 | 667 | SalesJobs.Now | Data & commerce | [mcp](https://salesjobs.now/api/mcp) | [site](https://salesjobs.now) | — | [page](https://agentshare.dev/registry/667) |
 | 665 | Ruby | Agent tools | [mcp](https://myruby.app/mcp) | [site](https://myruby.app) | — | [page](https://agentshare.dev/registry/665) |
 | 664 | Geulkkol (글꼴) | Agent tools | [mcp](https://font.ai.kr/mcp) | [site](https://font.ai.kr/) | — | [page](https://agentshare.dev/registry/664) |
@@ -207,17 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 470 | CSFaaS | Integrations | [mcp](https://mcp.csfaas.com/mcp) | [site](https://www.csfaas.com/resources/mcp) | — | [page](https://agentshare.dev/registry/470) |
 | 469 | Boardwalk | Analytics | [mcp](https://mcp.boardwalkai.com/mcp) | [site](https://boardwalkai.com/mcp/) | — | [page](https://agentshare.dev/registry/469) |
 | 468 | Manage Bankroll MCP | Analytics | [mcp](https://managebankroll.com/api/mcp) | [site](https://managebankroll.com) | — | [page](https://agentshare.dev/registry/468) |
-| 467 | Shimejis MCP | Agent tools | [mcp](https://shimejis.org/mcp) | [site](https://shimejis.org) | — | [page](https://agentshare.dev/registry/467) |
-| 466 | VAILUP | Data & commerce | [mcp](https://vailup.app/mcp) | [site](https://vailup.app/en) | — | [page](https://agentshare.dev/registry/466) |
-| 465 | igli.app | Integrations | [mcp](https://www.igli.app/api/mcp) | [site](https://www.igli.app) | [repo](https://github.com/igli-app/igli) | [page](https://agentshare.dev/registry/465) |
-| 464 | KK Capital A-share Limit-up Review MCP | Data & commerce | [mcp](https://keiicapital.cn/mcp) | [site](https://keiicapital.cn/mcp-server) | [repo](https://github.com/fod3/kk-stock-mcp) | [page](https://agentshare.dev/registry/464) |
-| 463 | Soltis Work Handbook MCP | Agent tools | [mcp](https://docs.soltis.work/mcp) | [site](https://docs.soltis.work/integrations#mcp) | — | [page](https://agentshare.dev/registry/463) |
-| 462 | heartwood-base-intel | Analytics | [mcp](https://heartwood-base-intel.g7rgjskkw6.workers.dev/mcp) | [site](https://heartwood-base-intel.g7rgjskkw6.workers.dev/) | — | [page](https://agentshare.dev/registry/462) |
-| 461 | Orzoni | Agent tools | [mcp](https://orzoni.com/mcp) | [site](https://orzoni.com) | — | [page](https://agentshare.dev/registry/461) |
-| 460 | Primetra | Analytics | [mcp](https://primetra.ai/api/mcp) | [site](https://primetra.ai) | — | [page](https://agentshare.dev/registry/460) |
-| 459 | ZenithClearing MCP | Analytics | [mcp](https://zenithclearing.com/api/mcp) | [site](https://zenithclearing.com) | — | [page](https://agentshare.dev/registry/459) |
-| 458 | ApexLiqRadar MCP | Analytics | [mcp](https://apexliqradar.com/api/mcp) | [site](https://apexliqradar.com) | [repo](https://github.com/apexliqradar/apexliqradar-mcp) | [page](https://agentshare.dev/registry/458) |
-| 457 | SaaS Facts | Analytics | [mcp](https://saasfacts.org/mcp) | [site](https://saasfacts.org/) | — | [page](https://agentshare.dev/registry/457) |
 
 ## How this stays in sync
 
