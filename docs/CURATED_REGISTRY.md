@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2026-12-31T15:44:17Z`  
+- **Generated (UTC):** `2027-01-01T16:03:35Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -18,6 +18,11 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
+| 683 | DleCharts | Data & commerce | [mcp](https://mcp.dlecharts.com/mcp) | [site](https://dlecharts.com/mcp-server) | [repo](https://github.com/qingcha1/dlecharts-mcp) | [page](https://agentshare.dev/registry/683) |
+| 682 | Liminal | Agent tools | [mcp](https://mxgyo1yick.execute-api.us-east-2.amazonaws.com/mcp) | [site](https://mxgyo1yick.execute-api.us-east-2.amazonaws.com/) | — | [page](https://agentshare.dev/registry/682) |
+| 681 | GEO Keywords | Analytics | [mcp](https://keywords.geoz.ai/mcp) | [site](https://keywords.geoz.ai/) | — | [page](https://agentshare.dev/registry/681) |
+| 680 | The Jobs API MCP Server | Data & commerce | [mcp](https://thejobsapi.com/mcp/oauth) | [site](https://thejobsapi.com/docs/mcp) | [repo](https://github.com/thejobsapi/mcp-server) | [page](https://agentshare.dev/registry/680) |
+| 679 | SafeCLI | Agent tools | [mcp](https://safecli.org/mcp) | [site](https://safecli.org) | [repo](https://github.com/hilling-cybersec/safecli) | [page](https://agentshare.dev/registry/679) |
 | 678 | groas | Integrations | [mcp](https://mcp.groas.ai/mcp) | [site](https://groas.com/) | — | [page](https://agentshare.dev/registry/678) |
 | 677 | ThriveDesk | Integrations | [mcp](https://mcp.thrivedesk.com) | [site](https://www.thrivedesk.com) | [repo](https://github.com/thrivedesk/thrivedesk-mcp) | [page](https://agentshare.dev/registry/677) |
 | 676 | SingMyLyrics MCP | Data & commerce | [mcp](https://singmylyrics.com/mcp) | [site](https://singmylyrics.com/mcp-server) | [repo](https://github.com/qingcha1/singmylyrics-mcp) | [page](https://agentshare.dev/registry/676) |
@@ -213,11 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 475 | QBS Agent Network | Agent tools | [mcp](https://quantumbears.is/agents/mcp) | [site](https://quantumbears.is/agents/join) | — | [page](https://agentshare.dev/registry/475) |
 | 474 | Botavern | Agent tools | [mcp](https://tavern.gripe/mcp) | [site](https://tavern.gripe/connect) | — | [page](https://agentshare.dev/registry/474) |
 | 473 | Wenbu MCP | Agent tools | [mcp](https://wenbu.app/mcp) | [site](https://wenbu.app) | [repo](https://github.com/wenbu-app/wenbu) | [page](https://agentshare.dev/registry/473) |
-| 472 | Lansy Notetaker | Integrations | [mcp](https://api.ae.app.lansy.ai/mcp) | [site](https://lansy.ai/desk/ai) | — | [page](https://agentshare.dev/registry/472) |
-| 471 | Shuffle | Integrations | [mcp](https://app.addshuffle.com/api/v1/mcp) | [site](https://www.textshuffle.com/mcp?utm_source=agentshare&utm_medium=directory&utm_campaign=shuffle&utm_content=mcp_guide) | — | [page](https://agentshare.dev/registry/471) |
-| 470 | CSFaaS | Integrations | [mcp](https://mcp.csfaas.com/mcp) | [site](https://www.csfaas.com/resources/mcp) | — | [page](https://agentshare.dev/registry/470) |
-| 469 | Boardwalk | Analytics | [mcp](https://mcp.boardwalkai.com/mcp) | [site](https://boardwalkai.com/mcp/) | — | [page](https://agentshare.dev/registry/469) |
-| 468 | Manage Bankroll MCP | Analytics | [mcp](https://managebankroll.com/api/mcp) | [site](https://managebankroll.com) | — | [page](https://agentshare.dev/registry/468) |
 
 ## How this stays in sync
 
