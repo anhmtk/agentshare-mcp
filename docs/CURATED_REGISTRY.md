@@ -10,7 +10,7 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 **This is a discovery mirror only.** It is **not** the AgentShare product MCP tool list (see [README](../README.md) § MCP tools). Third-party servers require their own auth; AgentShare does not proxy or custody them.
 
-- **Generated (UTC):** `2027-01-01T16:03:35Z`  
+- **Generated (UTC):** `2027-01-02T14:47:53Z`  
 - **Live JSON:** `https://agentshare.dev/api/v1/registry/entries?limit=200&sort=new`  
 - **Count:** 200 verified  
 
@@ -18,6 +18,19 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 
 | ID | Name | Category | MCP | Website | GitHub | Hub |
 |---:|------|----------|-----|---------|--------|-----|
+| 699 | Revy ASO — App Store review & keyword intelligence | Agent tools | [mcp](https://revy-aso.revyaso.workers.dev/mcp) | [site](https://revy-aso.revyaso.workers.dev/) | — | [page](https://agentshare.dev/registry/699) |
+| 698 | WEXTL | Integrations | [mcp](https://wextl.com/api/mcp) | [site](https://wextl.com) | — | [page](https://agentshare.dev/registry/698) |
+| 696 | XRPL.to | Data & commerce | [mcp](https://api.xrpl.to/v1/mcp) | [site](https://xrpl.to) | [repo](https://github.com/xrplto/cursor-plugin) | [page](https://agentshare.dev/registry/696) |
+| 695 | Refillo | Data & commerce | [mcp](https://app.refilloapp.com/mcp) | [site](https://refillo.store/inventory-mcp) | — | [page](https://agentshare.dev/registry/695) |
+| 694 | Converted | Analytics | [mcp](https://mcp.converted.com/mcp) | [site](https://converted.com) | — | [page](https://agentshare.dev/registry/694) |
+| 693 | Financial Data MCP | Data & commerce | [mcp](https://financialdatamcp.com/mcp) | [site](https://financialdatamcp.com/?ref=agentshare) | — | [page](https://agentshare.dev/registry/693) |
+| 692 | Federal Spend Signal - Fiscal Year Lookup | Analytics | [mcp](https://federal-spend-signal-fiscal-year-lookup.mcpize.run) | [site](https://mcpize.com/mcp/federal-spend-signal-fiscal-year-lookup) | — | [page](https://agentshare.dev/registry/692) |
+| 691 | PR Compatibility Gate | Agent tools | [mcp](https://pr-compatibility-gate.mcpize.run) | [site](https://mcpize.com/mcp/pr-compatibility-gate) | — | [page](https://agentshare.dev/registry/691) |
+| 690 | Propilot | Data & commerce | [mcp](https://propilot.ai/mcp) | [site](https://propilot.ai/en) | [repo](https://github.com/propilot-ai/chile-open-data-mcp) | [page](https://agentshare.dev/registry/690) |
+| 689 | Aguasto MCP Calculators | Agent tools | [mcp](https://www.aguasto.com/mcp/tools) | [site](https://www.aguasto.com/developers/mcp) | — | [page](https://agentshare.dev/registry/689) |
+| 688 | Pathmint | Agent tools | [mcp](https://pathmint.edge.report/mcp) | [site](https://pathmint.edge.report) | — | [page](https://agentshare.dev/registry/688) |
+| 687 | Edge Signals | Agent tools | [mcp](https://signals.edge.report/mcp) | [site](https://signals.edge.report) | — | [page](https://agentshare.dev/registry/687) |
+| 686 | Vouch | Agent tools | [mcp](https://vouch.edge.report/mcp) | [site](https://vouch.edge.report) | — | [page](https://agentshare.dev/registry/686) |
 | 683 | DleCharts | Data & commerce | [mcp](https://mcp.dlecharts.com/mcp) | [site](https://dlecharts.com/mcp-server) | [repo](https://github.com/qingcha1/dlecharts-mcp) | [page](https://agentshare.dev/registry/683) |
 | 682 | Liminal | Agent tools | [mcp](https://mxgyo1yick.execute-api.us-east-2.amazonaws.com/mcp) | [site](https://mxgyo1yick.execute-api.us-east-2.amazonaws.com/) | — | [page](https://agentshare.dev/registry/682) |
 | 681 | GEO Keywords | Analytics | [mcp](https://keywords.geoz.ai/mcp) | [site](https://keywords.geoz.ai/) | — | [page](https://agentshare.dev/registry/681) |
@@ -205,19 +218,6 @@ Editor-reviewed listings from [agentshare.dev/registry](https://agentshare.dev/r
 | 490 | Qodnai x402 Security Intelligence API | Agent tools | [mcp](https://x402.qodn.site/mcp) | [site](https://x402.qodn.site) | [repo](https://github.com/madele00000-commits/x402-paid-api) | [page](https://agentshare.dev/registry/490) |
 | 489 | Dryvn Pro | Integrations | [mcp](https://api.dryvn.ca/mcp) | [site](https://dryvn.ca/) | [repo](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) | [page](https://agentshare.dev/registry/489) |
 | 488 | heartwood-agent-utils | Agent tools | [mcp](https://heartwood-agent-utils.g7rgjskkw6.workers.dev/mcp) | — | [repo](https://github.com/heart100313-glitch/heartwood-agent-utils) | [page](https://agentshare.dev/registry/488) |
-| 485 | PinguProxy MCP: residential proxies and web scraping for agents | Data & commerce | [mcp](https://api.pinguproxy.com/mcp) | [site](https://pinguproxy.com) | — | [page](https://agentshare.dev/registry/485) |
-| 484 | copy.mom prompt library | Agent tools | [mcp](https://copy.mom/api/mcp) | [site](https://copy.mom) | — | [page](https://agentshare.dev/registry/484) |
-| 483 | Firefly | Data & commerce | [mcp](https://fireflyai.xyz/mcp) | [site](https://fireflyai.xyz/en.html) | — | [page](https://agentshare.dev/registry/483) |
-| 482 | Clinch | Integrations | [mcp](https://api.incubator.blynkai.app/v1/clinch/mcp) | [site](https://clinch.blynkai.app/) | — | [page](https://agentshare.dev/registry/482) |
-| 481 | Peeve | Integrations | [mcp](https://mcp.peeve.ai/mcp) | [site](https://docs.peeve.ai/mcp/overview) | — | [page](https://agentshare.dev/registry/481) |
-| 480 | Fragment Studio | Agent tools | [mcp](https://fragment-studio.worker.beacon.host/mcp) | [site](https://fragment-studio.worker.beacon.host/) | — | [page](https://agentshare.dev/registry/480) |
-| 479 | Hypewave MCP | Agent tools | [mcp](https://hypewave.ai/api/mcp) | [site](https://hypewave.ai/mcp) | — | [page](https://agentshare.dev/registry/479) |
-| 478 | WeRepost | Integrations | [mcp](https://werepost.io/mcp) | [site](https://werepost.io/agents) | — | [page](https://agentshare.dev/registry/478) |
-| 477 | Ferryman: arrange (paid MCP tool via the Ferryman x402 gateway) | Agent tools | [mcp](https://ferryman-gateway.fly.dev/mcp/474867a4-9bee-48b0-a0c9-c93d04d00417) | [site](https://ferryman-payments.vercel.app) | — | [page](https://agentshare.dev/registry/477) |
-| 476 | OLKOT | Agent tools | [mcp](https://olkot.com/mcp) | [site](https://olkot.com) | [repo](https://github.com/asyabodrova-droid/olkot) | [page](https://agentshare.dev/registry/476) |
-| 475 | QBS Agent Network | Agent tools | [mcp](https://quantumbears.is/agents/mcp) | [site](https://quantumbears.is/agents/join) | — | [page](https://agentshare.dev/registry/475) |
-| 474 | Botavern | Agent tools | [mcp](https://tavern.gripe/mcp) | [site](https://tavern.gripe/connect) | — | [page](https://agentshare.dev/registry/474) |
-| 473 | Wenbu MCP | Agent tools | [mcp](https://wenbu.app/mcp) | [site](https://wenbu.app) | [repo](https://github.com/wenbu-app/wenbu) | [page](https://agentshare.dev/registry/473) |
 
 ## How this stays in sync
 
